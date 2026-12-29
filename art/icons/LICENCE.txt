@@ -1,0 +1,16 @@
+Silhouettes from https://game-icons.net, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/).
+The game shows them as reliefs or with a golden gradient.
+
+carl-olsen: crossbow, flame
+caro-asercion: boar, medieval-village-01, philosopher-bust, spinning-wheel, water-mill
+cathelineau: holy-oak, swordman, swordwoman
+darkzaitzev: big-gear
+delapouite: amphora, ancient-columns, archive-research, basket, bookshelf, bow-arrow, box-unpacking, brick-pile, brick-wall, broken-pottery, caduceus, caesar, camel, camel-head, cardboard-box-closed, cavalry, centurion-helmet, charging-bull, chat-bubble, check-mark, classical-knowledge, clockwise-rotation, coins, cornucopia, crosshair, discussion, double-fish, egyptian-pyramids, elephant, entry-door, exit-door, eye-target, falling-rocks, family-tree, farmer, fast-forward-button, flag-objective, galley, gold-mine, greek-temple, guards, hamburger-menu, healing, horseshoe, hut, huts-village, ionic-column, keyboard, leather-armor, mine-wagon, miner, oak-leaf, olive, padlock-open, painted-pottery, palette, palisade, peace-dove, person, perspective-dice-six-faces-random, plain-arrow, plant-seed, plow, pschent-double-crown, ram-profile, rod-of-asclepius, rolled-cloth, roman-shield, save-arrow, shaking-hands, ship-bow, ship-wheel, sickle, siege-tower, spartan-helmet, spy, star-medal, stone-pile, stone-wall, sun-priest, sword-brandish, temple-door, tower-flag, trash-can, trireme, two-coins, upgrade, viking-longhouse, war-pick, watchtower, well, wheelbarrow, wood-pile
+faithtoken: ore
+guard13007: pause-button, play-button
+heavenly-dog: catapult
+lorc: anchor, ankh, anvil-impact, archery-target, arrow-cluster, axe-in-stump, bandage-roll, barbute, beams-aura, book-cover, boot-prints, breastplate, broadhead-arrow, broadsword, burning-embers, cartwheel, checked-shield, cloak-dagger, cog, compass, crested-helmet, cross-mark, crossed-swords, crown, dove, dragon-spiral, dripping-sword, eagle-emblem, eye-shield, fire-bomb, flat-hammer, flying-flag, gears, guarded-tower, hammer-nails, hazard-sign, horse-head, hourglass, lamellar, laurel-crown, laurels, light-thorny-triskelion, lotus-flower, lyre, magnifying-glass, mailed-fist, meat, metal-bar, mining, open-book, owl, padlock, poison-bottle, quill-ink, return-arrow, ringing-bell, scales, scroll-unfurled, skull-crossed-bones, sleepy, spears, spyglass, stone-block, stone-crafting, stone-tower, target-arrows, tattered-banner, tied-scroll, treasure-map, walking-boot, wheat, white-tower, winged-emblem, wood-axe
+sbed: hand, health-normal, shield, water-drop
+skoll: ballista, breaking-chain, fist, fruit-bowl, gladius, ham-shank, hearts, mounted-knight, open-treasure-chest, rank-2, rank-3, shield-disabled, siege-ram, stopwatch
+various-artists: infinity
+willdabeast: chain-mail, round-shield

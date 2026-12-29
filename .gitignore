@@ -1,0 +1,12 @@
+target-*/
+target/
+.godot/
+*.import.tmp
+reference/
+vorschau/
+/.build/
+*.blend
+*.blend1
+__pycache__/
+*.pyc
+/docs/intern/

@@ -1,0 +1,17 @@
+ZERO AETERNA
+Copyright (C) 2026. This program is free software; you can redistribute it and/or modify it under the terms of the
+GNU General Public License as published by the Free Software Foundation, version 2 or (at your option) any later version.
+It comes WITHOUT ANY WARRANTY. The text of the licence is in "Licence GPL 2.0.txt".
+
+Rules, values, maps and texts follow 0 A.D.: Empires Ascendant, (C) Wildfire Games, GPL 2.0 or later. https://play0ad.com
+
+Music: the original soundtrack of 0 A.D., (C) Wildfire Games, Creative Commons Attribution-ShareAlike 3.0,
+https://creativecommons.org/licenses/by-sa/3.0/ . One more piece, the sounds and the voices were made with ElevenLabs.
+
+Shapes of many signs: https://game-icons.net by Lorc, Delapouite, Skoll and others, Creative Commons Attribution 3.0,
+https://creativecommons.org/licenses/by/3.0/ , changed into reliefs of bronze and gold.
+
+Fonts: Alegreya, Alegreya Sans (Juan Pablo del Peral, Huerta Tipografica) and Cinzel (Natanael Gama), SIL Open Font License 1.1.
+
+godot-rust (https://godot-rust.github.io), Mozilla Public License 2.0. Other Rust libraries: MIT, Apache 2.0, BSD, Zlib or
+Unicode licence; the list with their sources is in rust/Cargo.lock of the source code.

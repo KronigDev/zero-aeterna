@@ -1,0 +1,352 @@
+{
+	"structures/iberians/fireship_fire": [
+		[
+			"burning.deck",
+			[
+				0.9,
+				2.2,
+				5.6
+			]
+		],
+		[
+			"burning.deck",
+			[
+				-0.6,
+				2.2,
+				0.8
+			]
+		],
+		[
+			"burning.deck",
+			[
+				0.8,
+				2.2,
+				-4.6
+			]
+		],
+		[
+			"fire.large",
+			[
+				-1.0,
+				2.0,
+				3.2
+			]
+		],
+		[
+			"fire.large",
+			[
+				0.6,
+				2.0,
+				-2.0
+			]
+		]
+	],
+	"structures/gauls/blacksmith": [
+		[
+			"smoke.forge",
+			[
+				-5.8,
+				11.0,
+				-7.8
+			]
+		]
+	],
+	"structures/*/blacksmith*": [
+		[
+			"smoke.forge",
+			"outlets"
+		]
+	],
+	"structures/*/forge*": [
+		[
+			"smoke.forge",
+			"outlets"
+		]
+	],
+	"structures/*/arsenal*": [
+		[
+			"smoke.forge",
+			"outlets"
+		]
+	],
+	"structures/britons/house*": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/gauls/house*": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/celts/house*": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/germans/house*": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/celts/homestead*": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/celts/tavern*": [
+		[
+			"smoke.hearth",
+			"summit"
+		]
+	],
+	"structures/*/tavern*": [
+		[
+			"smoke.hearth",
+			"summit"
+		]
+	],
+	"structures/britons/crannog": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/britons/market": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/gauls/market": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/britons/civic_centre": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/gauls/civic_centre": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/germans/civic_centre": [
+		[
+			"smoke.thatch",
+			"summit"
+		]
+	],
+	"structures/carthaginians/temple_big": [
+		[
+			"smoke.hearth",
+			"summit"
+		]
+	],
+	"structures/destruct_*": [
+		[
+			"rubble",
+			"middle"
+		]
+	],
+	"geology/metal*_small": [
+		[
+			"glint.small",
+			"middle"
+		]
+	],
+	"geology/metal*": [
+		[
+			"glint",
+			"middle"
+		]
+	],
+	"flora/trees/banyan": [
+		[
+			"leaves.dry",
+			"middle"
+		]
+	],
+	"flora/trees/baobab_new*": [
+		[
+			"leaves.dry",
+			"middle"
+		]
+	],
+	"flora/trees/oak_new_top_aut*": [
+		[
+			"leaves.dry",
+			"middle"
+		]
+	],
+	"flora/trees/oak_aut*": [
+		[
+			"leaves.dry",
+			"middle"
+		]
+	],
+	"flora/trees/strangler": [
+		[
+			"leaves.dry",
+			"middle"
+		]
+	],
+	"flora/trees/teak": [
+		[
+			"leaves.dry",
+			"middle"
+		]
+	],
+	"flora/trees/bamboo*": [
+		[
+			"leaves.green",
+			"middle"
+		]
+	],
+	"flora/trees/baobab": [
+		[
+			"leaves.green",
+			"middle"
+		]
+	],
+	"flora/trees/carob": [
+		[
+			"leaves.green",
+			"middle"
+		]
+	],
+	"flora/trees/cherryblossom": [
+		[
+			"leaves.blossom",
+			"middle"
+		]
+	],
+	"geology/geo_waterfall*": [
+		[
+			"spray.fall",
+			"middle"
+		]
+	],
+	"fauna/pig_flaming": [
+		[
+			"fire.pig",
+			[
+				0,
+				1.4,
+				0
+			]
+		]
+	],
+	"particle/cloud*": [
+		[
+			"cloud",
+			"middle"
+		]
+	],
+	"particle/blowing_sand": [
+		[
+			"veil.sand",
+			"middle"
+		]
+	],
+	"particle/blowing_snow": [
+		[
+			"veil.snow",
+			"middle"
+		]
+	],
+	"particle/dust_storm": [
+		[
+			"storm.sand",
+			"middle"
+		]
+	],
+	"particle/dust_storm_red*": [
+		[
+			"storm.red",
+			"middle"
+		]
+	],
+	"particle/flame_firepit_1": [
+		[
+			"fire.small",
+			"middle"
+		]
+	],
+	"particle/flame_firepit_2": [
+		[
+			"fire.camp",
+			"middle"
+		]
+	],
+	"particle/flame_jav": [
+		[
+			"fire.torch",
+			"middle"
+		]
+	],
+	"particle/flame_pig": [
+		[
+			"fire.pig",
+			"middle"
+		]
+	],
+	"particle/flame_catapult": [
+		[
+			"fire.camp",
+			"middle"
+		]
+	],
+	"particle/flame": [
+		[
+			"fire.camp",
+			"middle"
+		]
+	],
+	"particle/bigflame": [
+		[
+			"fire.large",
+			"middle"
+		]
+	],
+	"particle/flame_large": [
+		[
+			"fire.large",
+			"middle"
+		]
+	],
+	"particle/smoke": [
+		[
+			"smoke.column",
+			"middle"
+		]
+	],
+	"particle/smoke_curved": [
+		[
+			"smoke.column",
+			"middle"
+		]
+	],
+	"particle/smoke_volcano": [
+		[
+			"smoke.volcano",
+			"middle"
+		]
+	],
+	"particle/light_ray": [
+		[
+			"glint",
+			"middle"
+		]
+	]
+}

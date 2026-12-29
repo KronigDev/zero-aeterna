@@ -1,0 +1,1679 @@
+[
+	{
+		"name": "autoqueue",
+		"category": "Beginner",
+		"image": [
+			"autoqueue.png"
+		],
+		"en": {
+			"title": "AUTOQUEUE",
+			"text": [
+				"Enable the autoqueue feature to automatically train units.",
+				"Works as long as you have enough resources, then it will stop."
+			]
+		},
+		"de": {
+			"title": "DAUERAUSBILDUNG",
+			"text": [
+				"Schalte die Dauerausbildung ein, damit ein Gebäude von selbst immer weiter Einheiten ausbildet.",
+				"Das läuft, solange deine Rohstoffe reichen, und hört dann auf."
+			]
+		}
+	},
+	{
+		"name": "barracks",
+		"category": "Beginner",
+		"image": [
+			"barracks.png"
+		],
+		"en": {
+			"title": "BARRACKS",
+			"text": [
+				"Trains all Citizen Infantry. Some civilizations can unlock the training of Champions in it as well.",
+				"Units gain experience while garrisoned inside.",
+				"Build one early to train Citizen Soldiers while you phase up your settlement.",
+				"Build near the front lines to resupply your assault with fresh troops."
+			]
+		},
+		"de": {
+			"title": "KASERNE",
+			"text": [
+				"Bildet die gesamte Bürgerinfanterie aus. Manche Völker können hier auch Champions freischalten.",
+				"Einquartierte Einheiten sammeln Erfahrung.",
+				"Baue früh eine Kaserne, um schon beim Aufstieg in die nächste Phase Bürgersoldaten auszubilden.",
+				"Baue sie nahe der Front, damit dein Angriff schnell Nachschub bekommt."
+			]
+		}
+	},
+	{
+		"name": "barter",
+		"category": "Beginner",
+		"image": [
+			"barter.png"
+		],
+		"en": {
+			"title": "BARTER",
+			"text": [
+				"At the Market structure, a player can exchange a resource for another of a different type.",
+				"Rates are affected globally by all players. Turn this into an advantage by checking prices regularly."
+			]
+		},
+		"de": {
+			"title": "TAUSCHHANDEL",
+			"text": [
+				"Auf dem Markt kannst du einen Rohstoff gegen einen anderen tauschen.",
+				"Die Kurse hängen vom Tauschhandel aller Spieler ab. Sieh regelmäßig nach den Preisen und nutze sie zu deinem Vorteil."
+			]
+		}
+	},
+	{
+		"name": "batch_training",
+		"category": "Beginner",
+		"image": [
+			"batch_training.png"
+		],
+		"en": {
+			"title": "BATCH TRAINING",
+			"text": [
+				"Hold down the 'Batch Production' hotkey (by default SHIFT) while left-clicking on the desired unit on the training panel.",
+				"Left-click repeatedly to add the same number of units to the batch every time.",
+				"Customize the default batch size in the game options or scroll on the mousewheel while pressing the said hotkey to temporarily adjust it during a game.",
+				"Combine with the autoqueue for maximum efficiency."
+			]
+		},
+		"de": {
+			"title": "GRUPPENAUSBILDUNG",
+			"text": [
+				"Halte die Taste „Gruppenausbildung“ (normalerweise Umschalt) gedrückt und klicke im Ausbildungsfeld mit links auf die gewünschte Einheit.",
+				"Jeder weitere Linksklick vergrößert die Gruppe um dieselbe Anzahl.",
+				"Die Gruppengröße stellst du in den Optionen ein. Im Spiel kannst du sie vorübergehend mit dem Mausrad ändern, während du die Taste gedrückt hältst.",
+				"Am meisten bringt das zusammen mit der Dauerausbildung."
+			]
+		}
+	},
+	{
+		"name": "fruits",
+		"category": "Beginner",
+		"image": [
+			"bananas.png",
+			"berries.png",
+			"dates.png",
+			"grapes.png"
+		],
+		"en": {
+			"title": "FRUITS",
+			"text": [
+				"Apples, bananas, grapes, dates, and more...",
+				"Grow on specific bushes and trees found on nearly all maps and count towards the resource 'food'.",
+				"Are collected quickly and even slowly regrow over time as long as not fully depleted. But are usually only available in very small quantities.",
+				"Expert tip: For maximum yield, distribute your Workers evenly when collecting a patch."
+			]
+		},
+		"de": {
+			"title": "FRÜCHTE",
+			"text": [
+				"Äpfel, Bananen, Trauben, Datteln und mehr ...",
+				"Wachsen auf fast allen Karten an bestimmten Sträuchern und Bäumen und zählen zum Rohstoff „Nahrung“.",
+				"Lassen sich schnell sammeln und wachsen sogar langsam nach, solange noch etwas übrig ist. Meist gibt es aber nur sehr wenige.",
+				"Tipp für Könner: Am meisten erntest du, wenn du deine Arbeiter gleichmäßig auf die Sträucher verteilst."
+			]
+		}
+	},
+	{
+		"name": "cavalry_stable",
+		"category": "Beginner",
+		"image": [
+			"cavalry_stable.png"
+		],
+		"en": {
+			"title": "CAVALRY STABLE",
+			"text": [
+				"Trains Cavalry Units and lets you research cavalry-specific technologies.",
+				"Units gain experience while garrisoned inside the structure."
+			]
+		},
+		"de": {
+			"title": "STALL",
+			"text": [
+				"Bildet Kavallerie aus und erforscht Technologien für sie.",
+				"Einquartierte Einheiten sammeln Erfahrung."
+			]
+		}
+	},
+	{
+		"name": "civic_center",
+		"category": "Beginner",
+		"image": [
+			"civic_center.png"
+		],
+		"en": {
+			"title": "CIVIC CENTER",
+			"text": [
+				"The foundation of your new colony.",
+				"Claim large tracts of land by building them in previously unclaimed territory.",
+				"Trains all Workers: Civilians, Citizen Infantry, and Citizen Cavalry."
+			]
+		},
+		"de": {
+			"title": "STADTZENTRUM",
+			"text": [
+				"Der Grundstein deiner neuen Kolonie.",
+				"Baue Stadtzentren in herrenlosem Land, um große Gebiete zu beanspruchen.",
+				"Bildet alle Arbeiter aus: Zivilisten, Bürgerinfanterie und Bürgerkavallerie."
+			]
+		}
+	},
+	{
+		"name": "defense_tower",
+		"category": "Beginner",
+		"image": [
+			"defense_tower.png"
+		],
+		"en": {
+			"title": "DEFENSE TOWER",
+			"text": [
+				"Defend a vulnerable position by building these strong watchtowers.",
+				"Has a large vision range and shoots arrows at any enemy in sight.",
+				"Garrison Infantry inside to increase its firepower."
+			]
+		},
+		"de": {
+			"title": "WEHRTURM",
+			"text": [
+				"Schütze gefährdete Stellen mit diesen starken Türmen.",
+				"Hat eine große Sichtweite und beschießt jeden sichtbaren Feind mit Pfeilen.",
+				"Quartiere Infanterie ein, um die Feuerkraft zu erhöhen."
+			]
+		}
+	},
+	{
+		"name": "dock",
+		"category": "Beginner",
+		"image": [
+			"dock.png"
+		],
+		"en": {
+			"title": "DOCK",
+			"text": [
+				"Buildable in neutral and allied territory.",
+				"Constructs various Ships for economic and military needs.",
+				"Also serves as a resource dropsite.",
+				"Can be set up as a trade point for both naval and land Traders."
+			]
+		},
+		"de": {
+			"title": "HAFEN",
+			"text": [
+				"Kann auch in neutralem und verbündetem Gebiet gebaut werden.",
+				"Baut verschiedene Schiffe für Wirtschaft und Krieg.",
+				"Dient auch als Abgabestelle für Rohstoffe.",
+				"Kann Ziel einer Handelsroute sein, für Händler zu Land und zur See."
+			]
+		}
+	},
+	{
+		"name": "fishing",
+		"category": "Beginner",
+		"image": [
+			"fishing.png"
+		],
+		"en": {
+			"title": "FISHING",
+			"text": [
+				"Fish the seas for a bountiful harvest.",
+				"Fishing boats can carry a large amount of food and gather faster than Workers on fields.",
+				"Careful! Fish are not an infinite resource! Although they do slowly repopulate when left alone."
+			]
+		},
+		"de": {
+			"title": "FISCHFANG",
+			"text": [
+				"Das Meer hält reiche Beute für dich bereit.",
+				"Fischerboote fassen viel Nahrung und sammeln schneller als Arbeiter auf Feldern.",
+				"Vorsicht! Fische gibt es nicht unbegrenzt! Lässt du sie in Ruhe, vermehren sie sich aber langsam wieder."
+			]
+		}
+	},
+	{
+		"name": "forge",
+		"category": "Beginner",
+		"image": [
+			"forge_iber.png",
+			"forge_maur.png",
+			"forge_rome.png"
+		],
+		"en": {
+			"title": "FORGE",
+			"text": [
+				"Research structure for all civilizations.",
+				"Provides valuable weapon and armor upgrades for your units."
+			]
+		},
+		"de": {
+			"title": "SCHMIEDE",
+			"text": [
+				"Forschungsgebäude aller Völker.",
+				"Bietet wertvolle Verbesserungen für Waffen und Rüstung deiner Einheiten."
+			]
+		}
+	},
+	{
+		"name": "fortress",
+		"category": "Beginner",
+		"image": [
+			"fortress_han.png",
+			"fortress_iber.png",
+			"fortress_maur.png"
+		],
+		"en": {
+			"title": "FORTRESS",
+			"text": [
+				"Usually the strongest structure of a civilization.",
+				"Garrison soldiers inside to add more firepower to its defense."
+			]
+		},
+		"de": {
+			"title": "FESTUNG",
+			"text": [
+				"Meist das stärkste Gebäude eines Volkes.",
+				"Quartiere Soldaten ein, um ihre Feuerkraft zu erhöhen."
+			]
+		}
+	},
+	{
+		"name": "gathering",
+		"category": "Beginner",
+		"image": [
+			"gathering.png"
+		],
+		"en": {
+			"title": "RESOURCE GATHERING",
+			"text": [
+				"Use Workers to gather resources.",
+				"Civilians are best at gathering fruit and grain.",
+				"Citizen Infantry excel at gathering wood, stone, and metal.",
+				"Citizen Cavalry can only gather meat, but do so very quickly."
+			]
+		},
+		"de": {
+			"title": "ROHSTOFFE SAMMELN",
+			"text": [
+				"Lass deine Arbeiter Rohstoffe sammeln.",
+				"Zivilisten sammeln Früchte und Getreide am besten.",
+				"Bürgerinfanterie ist besonders gut bei Holz, Stein und Metall.",
+				"Bürgerkavallerie kann nur Fleisch sammeln, das aber sehr schnell."
+			]
+		}
+	},
+	{
+		"name": "outposts",
+		"category": "Beginner",
+		"image": [
+			"outposts.png"
+		],
+		"en": {
+			"title": "OUTPOSTS",
+			"text": [
+				"Build in neutral or own territory to monitor large areas of the map.",
+				"Cheap and quickly built, but weak and easily captured.",
+				"Garrison Infantry to extend the vision range, and to prevent losing control over it due to territory decay."
+			]
+		},
+		"de": {
+			"title": "AUSSENPOSTEN",
+			"text": [
+				"Baue sie in neutralem oder eigenem Gebiet, um große Teile der Karte zu überwachen.",
+				"Billig und schnell gebaut, aber schwach und leicht zu erobern.",
+				"Besetze sie mit Infanterie. Das erhöht die Sichtweite und verhindert, dass du sie durch Gebietsverfall verlierst."
+			]
+		}
+	},
+	{
+		"name": "palisades",
+		"category": "Beginner",
+		"image": [
+			"palisades.png"
+		],
+		"en": {
+			"title": "PALISADE WALLS",
+			"text": [
+				"A quick, cheap wooden wall for moderate defense.",
+				"Available to most civilizations in Village Phase."
+			]
+		},
+		"de": {
+			"title": "PALISADEN",
+			"text": [
+				"Ein schneller, billiger Holzwall für einfachen Schutz.",
+				"Die meisten Völker haben ihn schon in der Dorfphase."
+			]
+		}
+	},
+	{
+		"name": "resource_counter",
+		"category": "Beginner",
+		"image": [
+			"resource_counter.png"
+		],
+		"en": {
+			"title": "RESOURCE COUNTER",
+			"text": [
+				"Located in the top left corner of the screen.",
+				"Keep tabs on how much of each resource you've stockpiled in your treasury and how many units are currently gathering them.",
+				"Keep an eye on it while playing to avoid running out in crucial moments."
+			]
+		},
+		"de": {
+			"title": "ROHSTOFFANZEIGE",
+			"text": [
+				"Steht oben links auf dem Bildschirm.",
+				"Zeigt, wie viel du von jedem Rohstoff hast und wie viele Einheiten ihn gerade sammeln.",
+				"Behalte sie im Auge, damit dir im entscheidenden Moment nichts ausgeht."
+			]
+		}
+	},
+	{
+		"name": "spearmen",
+		"category": "Beginner",
+		"image": [
+			"spearmen.png"
+		],
+		"en": {
+			"title": "SPEARMEN",
+			"text": [
+				"The basic Melee Infantry available to every civilization in the game.",
+				"Use against Cavalry for an attack bonus.",
+				"Decent melee hack damage makes them good front line troops.",
+				"Countered by ranged units and Swordsmen, so support your Spearmen with those or Cavalry yourself."
+			]
+		},
+		"de": {
+			"title": "SPEERKÄMPFER",
+			"text": [
+				"Die einfache Nahkampfinfanterie, die jedes Volk im Spiel hat.",
+				"Setze sie gegen Kavallerie ein, dort haben sie einen Schadensbonus.",
+				"Mit ihrem ordentlichen Hiebschaden sind sie gut für die vorderste Reihe.",
+				"Schwach gegen Fernkämpfer und Schwertkämpfer. Unterstütze sie deshalb selbst mit solchen Einheiten oder mit Kavallerie."
+			]
+		}
+	},
+	{
+		"name": "storehouse",
+		"category": "Beginner",
+		"image": [
+			"storehouse_1.png",
+			"storehouse_2.png"
+		],
+		"en": {
+			"title": "STOREHOUSE",
+			"text": [
+				"A cheap dropsite for non-food resources (wood, stone, and metal).",
+				"Research technologies to improve the gathering rates of your Workers."
+			]
+		},
+		"de": {
+			"title": "LAGERHAUS",
+			"text": [
+				"Eine billige Abgabestelle für alles außer Nahrung (Holz, Stein und Metall).",
+				"Hier erforschst du Technologien, mit denen deine Arbeiter schneller sammeln."
+			]
+		}
+	},
+	{
+		"name": "temple",
+		"category": "Beginner",
+		"image": [
+			"temple_gaul.png",
+			"temple_greek.png",
+			"temple_pers.png"
+		],
+		"en": {
+			"title": "TEMPLE",
+			"text": [
+				"Town Phase structure available to all civilizations.",
+				"Trains Healers to heal your troops on the battlefield.",
+				"Offers a series of helpful healing technologies.",
+				"Its aura heals nearby units.",
+				"Garrison wounded units inside for even quicker healing."
+			]
+		},
+		"de": {
+			"title": "TEMPEL",
+			"text": [
+				"Gebäude der Stadtphase, das alle Völker haben.",
+				"Bildet Heiler aus, die deine Truppen auf dem Schlachtfeld heilen.",
+				"Bietet mehrere hilfreiche Technologien zum Heilen.",
+				"Seine Aura heilt Einheiten in der Nähe.",
+				"Quartiere verletzte Einheiten ein, dann heilen sie noch schneller."
+			]
+		}
+	},
+	{
+		"name": "town_bell",
+		"category": "Beginner",
+		"image": [
+			"town_bell.png"
+		],
+		"en": {
+			"title": "TOWN BELL",
+			"text": [
+				"When under attack use the gold bell to notify Civilians to garrison in structures.",
+				"Use the silver bell to notify units to return to work.",
+				"The bell is available in Civic Centers and Dropsites."
+			]
+		},
+		"de": {
+			"title": "ALARMGLOCKE",
+			"text": [
+				"Läute bei einem Angriff die goldene Glocke, damit sich deine Zivilisten in Gebäuden in Sicherheit bringen.",
+				"Mit der silbernen Glocke schickst du sie zurück an die Arbeit.",
+				"Die Glocke gibt es in Stadtzentren und Abgabestellen."
+			]
+		}
+	},
+	{
+		"name": "trading",
+		"category": "Beginner",
+		"image": [
+			"trading.png"
+		],
+		"en": {
+			"title": "TRADING",
+			"text": [
+				"Train Traders for trading on land at the Market and Merchantmen for seaborne trade at the Dock.",
+				"Create a trade route by selecting a Trader or Merchantman and right-clicking on two trade points (Dock or Market). Longer distances yield more profits!",
+				"Open the \"Barter & Trade\" dialog next to the menu in the top right corner to set how much of each resource type you want to trade for."
+			]
+		},
+		"de": {
+			"title": "HANDEL",
+			"text": [
+				"Bilde auf dem Markt Händler für den Handel an Land aus und baue im Hafen Handelsschiffe für den Seehandel.",
+				"Für eine Handelsroute wählst du einen Händler oder ein Handelsschiff aus und klickst mit rechts auf zwei Handelspunkte (Hafen oder Markt). Je weiter sie auseinanderliegen, desto höher der Gewinn!",
+				"Öffne oben rechts neben dem Menü das Fenster „Tausch und Handel“, um festzulegen, welche Rohstoffe deine Händler zu welchen Anteilen bringen."
+			]
+		}
+	},
+	{
+		"name": "treasure",
+		"category": "Beginner",
+		"image": [
+			"treasure.png"
+		],
+		"en": {
+			"title": "TREASURES",
+			"text": [
+				"Collectible chests, bare resources on land, and shipwrecks in the sea.",
+				"Provide you with an instant resource boost, so keep an eye out for them as you explore."
+			]
+		},
+		"de": {
+			"title": "SCHÄTZE",
+			"text": [
+				"Truhen und herumliegende Rohstoffe an Land sowie Schiffswracks im Meer.",
+				"Sie bringen dir sofort Rohstoffe, also halte beim Erkunden die Augen offen."
+			]
+		}
+	},
+	{
+		"name": "arrow_ship",
+		"category": "Intermediate",
+		"image": [
+			"arrow_ship.png"
+		],
+		"en": {
+			"title": "ARROW SHIPS",
+			"text": [
+				"The basic Warship for most civilizations.",
+				"Transports up to 30 troops across the water.",
+				"Good against melee Warships, such as Ramming Ships and Fire Ships.",
+				"Countered by Siege Ships and other Arrow Ships."
+			]
+		},
+		"de": {
+			"title": "PFEILSCHIFFE",
+			"text": [
+				"Das einfachste Kriegsschiff der meisten Völker.",
+				"Bringt bis zu 30 Soldaten über das Wasser.",
+				"Gut gegen Kriegsschiffe für den Nahkampf, also Rammschiffe und Brander.",
+				"Schwach gegen Belagerungsschiffe und andere Pfeilschiffe."
+			]
+		}
+	},
+	{
+		"name": "biomes",
+		"category": "Intermediate",
+		"image": [
+			"biomes.png"
+		],
+		"en": {
+			"title": "BIOMES",
+			"text": [
+				"Biomes can be used on some random maps to determine which region of the world the map represents.",
+				"They influence the appearance of the maps and also the available amount of different resources."
+			]
+		},
+		"de": {
+			"title": "LANDSCHAFTEN",
+			"text": [
+				"Bei manchen Zufallskarten kannst du die Landschaft wählen und so bestimmen, welche Gegend der Welt die Karte darstellt.",
+				"Sie beeinflusst das Aussehen der Karte und auch, wie viel es von den einzelnen Rohstoffen gibt."
+			]
+		}
+	},
+	{
+		"name": "battering_rams",
+		"category": "Intermediate",
+		"image": [
+			"battering_rams_athen.png",
+			"battering_rams_kush.png"
+		],
+		"en": {
+			"title": "BATTERING RAMS",
+			"text": [
+				"Heavy Siege Engines designed to breach fortifications.",
+				"Bulky and slow, but deal devastating amounts of Crush damage.",
+				"Garrison soldiers inside for a speed boost and to transport them under cover of enemy fire.",
+				"Almost invincible against arrows, but countered by Swordsmen and Catapults."
+			]
+		},
+		"de": {
+			"title": "RAMMBÖCKE",
+			"text": [
+				"Schwere Belagerungswaffen, die Befestigungen durchbrechen.",
+				"Sperrig und langsam, aber mit verheerendem Wuchtschaden.",
+				"Quartiere Soldaten ein, damit der Rammbock schneller fährt und sie geschützt durch den Beschuss kommen.",
+				"Fast unverwundbar gegen Pfeile, aber anfällig für Schwertkämpfer und Katapulte."
+			]
+		}
+	},
+	{
+		"name": "briton_war_dog",
+		"category": "Intermediate",
+		"image": [
+			"briton_war_dog.png"
+		],
+		"en": {
+			"title": "WAR DOG",
+			"text": [
+				"A unique dog unit that the Britons can train at the Cavalry Stable.",
+				"Has low health, but is fast and will fearlessly attack enemies.",
+				"Cannot capture or destroy structures.",
+				"Use them as support in your army or for quick raids."
+			]
+		},
+		"de": {
+			"title": "KRIEGSHUND",
+			"text": [
+				"Eine besondere Einheit, die nur die Britannier im Hundezwinger ausbilden.",
+				"Hat wenig Lebenspunkte, ist aber schnell und greift Feinde furchtlos an.",
+				"Kann Gebäude weder erobern noch zerstören.",
+				"Nutze Kriegshunde zur Unterstützung deines Heeres oder für schnelle Überfälle."
+			]
+		}
+	},
+	{
+		"name": "bolt_shooters",
+		"category": "Intermediate",
+		"image": [
+			"polybolos.png",
+			"scorpio.png"
+		],
+		"en": {
+			"title": "BOLT SHOOTERS",
+			"text": [
+				"Long-ranged Siege Engines effective against units.",
+				"Expensive and slow, but deal the most Pierce damage in the game.",
+				"Can be destroyed easily, so always keep some guards around them.",
+				"Use them to shatter tight infantry formations and to defend terrain choke points."
+			]
+		},
+		"de": {
+			"title": "BOLZENGESCHÜTZE",
+			"text": [
+				"Belagerungswaffen mit großer Reichweite, wirksam gegen Einheiten.",
+				"Teuer und langsam, aber mit dem höchsten Stichschaden im Spiel.",
+				"Leicht zu zerstören, stelle also immer ein paar Wachen daneben.",
+				"Sprenge damit dichte Infanterieformationen oder halte Engpässe."
+			]
+		}
+	},
+	{
+		"name": "catapults",
+		"category": "Intermediate",
+		"image": [
+			"catapults.png"
+		],
+		"en": {
+			"title": "CATAPULTS",
+			"text": [
+				"Long-ranged Siege Engines.",
+				"Devastating against structures, but also expensive and slow.",
+				"Pack up into carts for movement, and unpack into stationary engines for attack!"
+			]
+		},
+		"de": {
+			"title": "KATAPULTE",
+			"text": [
+				"Belagerungswaffen mit großer Reichweite.",
+				"Verheerend gegen Gebäude, aber teuer und langsam.",
+				"Zum Fahren werden sie auf Karren verpackt, zum Angriff als feste Geschütze aufgebaut!"
+			]
+		}
+	},
+	{
+		"name": "city_walls",
+		"category": "Intermediate",
+		"image": [
+			"city_walls.png"
+		],
+		"en": {
+			"title": "CITY WALLS",
+			"text": [
+				"Strong stone walls that help you protect your city.",
+				"Occupy the turrets with Ranged Infantry for increased defense and greater vision range.",
+				"Knock them down with Siege Engines like Catapults, Battering Rams, or War Elephants."
+			]
+		},
+		"de": {
+			"title": "STADTMAUERN",
+			"text": [
+				"Starke Steinmauern, die deine Stadt schützen helfen.",
+				"Stelle Fernkampfinfanterie auf die Mauern. Das verbessert die Verteidigung und die Sichtweite.",
+				"Einreißen kannst du sie mit Belagerungswaffen wie Katapulten und Rammböcken oder mit Kriegselefanten."
+			]
+		}
+	},
+	{
+		"name": "elephant_stable",
+		"category": "Intermediate",
+		"image": [
+			"elephant_stable.png"
+		],
+		"en": {
+			"title": "ELEPHANT STABLE",
+			"text": [
+				"Available to some civilizations to train Elephants.",
+				"Units gain experience while garrisoned inside."
+			]
+		},
+		"de": {
+			"title": "ELEFANTENSTALL",
+			"text": [
+				"Manche Völker bilden hier Elefanten aus.",
+				"Einquartierte Einheiten sammeln Erfahrung."
+			]
+		}
+	},
+	{
+		"name": "embassies",
+		"category": "Intermediate",
+		"image": [
+			"embassies.png"
+		],
+		"en": {
+			"title": "EMBASSIES AND MERCENARY CAMPS",
+			"text": [
+				"Special structures allowing you to hire Mercenaries for your army.",
+				"Mercenaries cannot gather resources, but only cost metal, are trained quickly, and start at Advanced rank."
+			]
+		},
+		"de": {
+			"title": "BOTSCHAFTEN UND SÖLDNERLAGER",
+			"text": [
+				"Besondere Gebäude, in denen du Söldner für dein Heer anwirbst.",
+				"Söldner können keine Rohstoffe sammeln, kosten dafür aber nur Metall, sind schnell ausgebildet und beginnen mit dem Rang „Erfahren“."
+			]
+		}
+	},
+	{
+		"name": "experience",
+		"category": "Intermediate",
+		"image": [
+			"ranks_pers.png",
+			"ranks_han.png"
+		],
+		"en": {
+			"title": "EXPERIENCE AND RANKS",
+			"text": [
+				"Soldiers gain experience while fighting or being garrisoned in their training facility.",
+				"Experience progresses them through a set of ranks, \"Basic\" => \"Advanced\" => \"Elite\", displayed by an icon above their healthbar.",
+				"Higher ranks increase a unit's damage and resistance, but lower its gather rates.",
+				"As they advance, they even change their visual appearance too - i.e. upgrading their equipment!"
+			]
+		},
+		"de": {
+			"title": "ERFAHRUNG UND RÄNGE",
+			"text": [
+				"Soldaten sammeln Erfahrung, wenn sie kämpfen oder in ihrem Ausbildungsgebäude einquartiert sind.",
+				"Mit genug Erfahrung steigen sie im Rang auf: „Einfach“ => „Erfahren“ => „Elite“. Ein Symbol über den Lebenspunkten zeigt den Rang.",
+				"Höhere Ränge machen mehr Schaden und halten mehr aus, sammeln aber langsamer.",
+				"Mit dem Rang ändert sich sogar das Aussehen, denn die Einheiten bekommen bessere Ausrüstung!"
+			]
+		}
+	},
+	{
+		"name": "idle_units",
+		"category": "Intermediate",
+		"image": [
+			"idle_units.png"
+		],
+		"en": {
+			"title": "SELECT IDLE UNITS",
+			"text": [
+				"Hold down the idle units hotkey ('I' by default) and drag to select only idle units."
+			]
+		},
+		"de": {
+			"title": "UNTÄTIGE EINHEITEN AUSWÄHLEN",
+			"text": [
+				"Halte die Taste für untätige Einheiten (normalerweise I) gedrückt und ziehe einen Rahmen, um nur untätige Einheiten auszuwählen."
+			]
+		}
+	},
+	{
+		"name": "formations",
+		"category": "Intermediate",
+		"image": [
+			"formations.png"
+		],
+		"en": {
+			"title": "FORMATIONS",
+			"text": [
+				"Arrange your soldiers in formations to keep them organized during battles.",
+				"Formations are selected as a whole by default, but that can be changed in the game settings."
+			]
+		},
+		"de": {
+			"title": "FORMATIONEN",
+			"text": [
+				"Stelle deine Soldaten in Formationen auf, damit sie in der Schlacht geordnet bleiben.",
+				"Normalerweise wählst du eine Formation immer als Ganzes aus. Das kannst du in den Optionen ändern."
+			]
+		}
+	},
+	{
+		"name": "heroes",
+		"category": "Intermediate",
+		"image": [
+			"heroes.png"
+		],
+		"en": {
+			"title": "HEROES",
+			"text": [
+				"Historical characters, such as Xerxes, Leonidas, Pericles, Hannibal, Scipio, and Boudicca.",
+				"A lot of health and very strong attacks.",
+				"Have auras which alter the stats of other units or structures.",
+				"Caution: Each hero can be recruited only once per match!"
+			]
+		},
+		"de": {
+			"title": "HELDEN",
+			"text": [
+				"Berühmte Gestalten der Geschichte wie Xerxes, Leonidas, Perikles, Hannibal, Scipio und Boudicca.",
+				"Sehr viele Lebenspunkte und sehr starke Angriffe.",
+				"Ihre Auren verändern die Werte anderer Einheiten oder Gebäude.",
+				"Achtung: Jeden Helden kannst du nur einmal pro Spiel ausbilden!"
+			]
+		}
+	},
+	{
+		"name": "loot",
+		"category": "Intermediate",
+		"image": [
+			"loot.png"
+		],
+		"en": {
+			"title": "LOOT",
+			"text": [
+				"When you kill units or destroy structures, you will gain a certain number of resources, plus what they are carrying."
+			]
+		},
+		"de": {
+			"title": "BEUTE",
+			"text": [
+				"Wenn du Einheiten tötest oder Gebäude zerstörst, erhältst du eine bestimmte Menge Rohstoffe und dazu alles, was sie bei sich tragen."
+			]
+		}
+	},
+	{
+		"name": "map_flare",
+		"category": "Intermediate",
+		"image": [
+			"map_flare.png"
+		],
+		"en": {
+			"title": "MAP FLARE",
+			"text": [
+				"Use this feature to let your team know where on the map something important happens.",
+				"They will also see the flare on their minimap."
+			]
+		},
+		"de": {
+			"title": "SIGNAL AUF DER KARTE",
+			"text": [
+				"Zeige deinem Team mit einem Signal, wo auf der Karte etwas Wichtiges passiert.",
+				"Deine Mitspieler sehen das Signal auch auf ihrer Minikarte."
+			]
+		}
+	},
+	{
+		"name": "pikemen",
+		"category": "Intermediate",
+		"image": [
+			"pikemen.png"
+		],
+		"en": {
+			"title": "PIKEMEN",
+			"text": [
+				"Available to the Kushites, Macedonians, Ptolemies, and Seleucids.",
+				"Heavily armored, but low attack damage.",
+				"Use against Cavalry or against other Melee Infantry to pin them in place."
+			]
+		},
+		"de": {
+			"title": "PIKENIERE",
+			"text": [
+				"Haben die Han-Chinesen, Kuschiten, Makedonen, Ptolemäer und Seleukiden.",
+				"Schwer gepanzert, machen aber wenig Schaden.",
+				"Setze sie gegen Kavallerie ein oder gegen andere Nahkampfinfanterie, um sie festzuhalten."
+			]
+		}
+	},
+	{
+		"name": "queue_orders",
+		"category": "Intermediate",
+		"image": [
+			"queue_orders.png"
+		],
+		"en": {
+			"title": "QUEUE ORDERS",
+			"text": [
+				"While holding the “Queue order” hotkey (by default SHIFT), queue multiple tasks for units by right-clicking.",
+				"Once a task is done they will automatically execute their next task.",
+				"The queue will be reset if the unit receives a manual order."
+			]
+		},
+		"de": {
+			"title": "BEFEHLE ANEINANDERREIHEN",
+			"text": [
+				"Halte die Taste „Befehl anhängen“ (normalerweise Umschalt) gedrückt und gib mit Rechtsklicks mehrere Befehle nacheinander.",
+				"Ist eine Aufgabe erledigt, beginnen die Einheiten von selbst mit der nächsten.",
+				"Ein gewöhnlicher Befehl löscht die ganze Reihe."
+			]
+		}
+	},
+	{
+		"name": "ramming_ship",
+		"category": "Intermediate",
+		"image": [
+			"ramming_ship.png"
+		],
+		"en": {
+			"title": "RAMMING SHIP",
+			"text": [
+				"Strong and fast melee ship available to Mediterranean civilizations.",
+				"Transports up to 30 troops swiftly across the water.",
+				"Good against Siege Ships due to its speed and strong ramming attack.",
+				"Countered by Arrow Ships and Defense Towers."
+			]
+		},
+		"de": {
+			"title": "RAMMSCHIFF",
+			"text": [
+				"Starkes und schnelles Nahkampfschiff der Mittelmeervölker.",
+				"Bringt bis zu 30 Soldaten rasch über das Wasser.",
+				"Dank Tempo und starkem Rammstoß gut gegen Belagerungsschiffe.",
+				"Schwach gegen Pfeilschiffe und Wehrtürme."
+			]
+		}
+	},
+	{
+		"name": "savanna_biome",
+		"category": "Intermediate",
+		"image": [
+			"savanna_biome.png"
+		],
+		"en": {
+			"title": "SAVANNA BIOME",
+			"text": [
+				"Generally flat, with a few watering holes and rocky outcrops.",
+				"Chock full of herd animals for plentiful hunting.",
+				"Rich in all types of mining.",
+				"Trees tend to be sparse, but include high-yield Baobab trees."
+			]
+		},
+		"de": {
+			"title": "SAVANNE",
+			"text": [
+				"Meist flach, mit ein paar Wasserlöchern und Felsen.",
+				"Voller Herdentiere, die sich gut jagen lassen.",
+				"Reich an Stein und Metall.",
+				"Bäume sind selten, darunter sind aber ergiebige Affenbrotbäume."
+			]
+		}
+	},
+	{
+		"name": "siege_ship",
+		"category": "Intermediate",
+		"image": [
+			"siege_ship.png"
+		],
+		"en": {
+			"title": "SIEGE WARSHIP",
+			"text": [
+				"The heaviest standard warship. Available to the Carthaginians, Ptolemies, Romans, Seleucids, and Han Chinese.",
+				"Strong crush damage and long range make it good against Arrow Ships and structures near the shore.",
+				"Countered by melee ships, such as Ramming Ships and Fire Ships, and other Siege Ships."
+			]
+		},
+		"de": {
+			"title": "BELAGERUNGSSCHIFF",
+			"text": [
+				"Das schwerste gewöhnliche Kriegsschiff. Haben die Karthager, Ptolemäer, Römer, Seleukiden und Han-Chinesen.",
+				"Dank starkem Wuchtschaden und großer Reichweite gut gegen Pfeilschiffe und Gebäude nahe der Küste.",
+				"Schwach gegen Nahkampfschiffe wie Rammschiffe und Brander sowie gegen andere Belagerungsschiffe."
+			]
+		}
+	},
+	{
+		"name": "siege_tower",
+		"category": "Intermediate",
+		"image": [
+			"siege_tower.png"
+		],
+		"en": {
+			"title": "SIEGE TOWER",
+			"text": [
+				"A mobile tower that shoots projectiles at any enemy in sight.",
+				"An empty siege tower fires no projectiles. Garrison up to 10 units to maximize firepower.",
+				"Up to 10 additional units can be garrisoned for protection, but they do not increase firepower.",
+				"Countered by Rams and Cavalry Swordsmen.",
+				"Available to the Han, Macedonians, Ptolemies, and Seleucids."
+			]
+		},
+		"de": {
+			"title": "BELAGERUNGSTURM",
+			"text": [
+				"Ein fahrbarer Turm, der jeden sichtbaren Feind beschießt.",
+				"Ein leerer Belagerungsturm schießt nicht. Quartiere 10 Einheiten ein, um die volle Feuerkraft zu erreichen.",
+				"Weitere 10 Einheiten finden darin Schutz, erhöhen die Feuerkraft aber nicht.",
+				"Schwach gegen Rammböcke und Schwertreiter.",
+				"Haben die Han-Chinesen, Kuschiten, Makedonen, Ptolemäer und Seleukiden."
+			]
+		}
+	},
+	{
+		"name": "snapping",
+		"category": "Intermediate",
+		"image": [
+			"snapping.png"
+		],
+		"en": {
+			"title": "SNAPPING",
+			"text": [
+				"Align structures by keeping the snap hotkey pressed during placement.",
+				"Conserves space for future construction, and comes in useful for obstructing raiding enemies."
+			]
+		},
+		"de": {
+			"title": "GEBÄUDE AUSRICHTEN",
+			"text": [
+				"Halte beim Platzieren die Taste „An Kanten ausrichten“ gedrückt, um Gebäude bündig aneinanderzusetzen.",
+				"Das spart Platz für später und versperrt Plünderern den Weg."
+			]
+		}
+	},
+	{
+		"name": "territory_decay",
+		"category": "Intermediate",
+		"image": [
+			"territory_decay.png"
+		],
+		"en": {
+			"title": "TERRITORY DECAY",
+			"text": [
+				"Structures too far off an allied territory root (usually a Civic Center) gradually lose capture points.",
+				"Slow down or reverse the decay process by garrisoning some units in the structure.",
+				"When the decay is completed, the structure will be given to the player owning the closest territory root or Gaia."
+			]
+		},
+		"de": {
+			"title": "GEBIETSVERFALL",
+			"text": [
+				"Gebäude ohne Verbindung zu einem verbündeten Gebietskern (meist ein Stadtzentrum) verlieren nach und nach Eroberungspunkte.",
+				"Quartiere Einheiten darin ein, um den Verfall zu bremsen oder umzukehren.",
+				"Ist der Verfall abgeschlossen, geht das Gebäude an den Spieler mit dem nächsten Gebietskern oder an Gaia."
+			]
+		}
+	},
+	{
+		"name": "territory_extend",
+		"category": "Intermediate",
+		"image": [
+			"territory_extend.png"
+		],
+		"en": {
+			"title": "EXTEND TERRITORY",
+			"text": [
+				"Build at the edge of your territory to reach resources slightly out of range.",
+				"Be careful though, since structures further from your Civic Center are more difficult to defend."
+			]
+		},
+		"de": {
+			"title": "GEBIET VERGRÖSSERN",
+			"text": [
+				"Baue am Rand deines Gebiets, um an Rohstoffe zu kommen, die knapp außerhalb liegen.",
+				"Aber Vorsicht: Je weiter ein Gebäude von deinem Stadtzentrum entfernt ist, desto schwerer lässt es sich verteidigen."
+			]
+		}
+	},
+	{
+		"name": "theater",
+		"category": "Intermediate",
+		"image": [
+			"theater.png"
+		],
+		"en": {
+			"title": "THEATER",
+			"text": [
+				"Special structures of the Hellenic civilizations to increase the size of your territory while you control it."
+			]
+		},
+		"de": {
+			"title": "THEATER",
+			"text": [
+				"Besonderes Gebäude der hellenischen Völker. Es vergrößert dein Gebiet, solange du es besitzt."
+			]
+		}
+	},
+	{
+		"name": "war_elephants",
+		"category": "Intermediate",
+		"image": [
+			"war_elephants.png"
+		],
+		"en": {
+			"title": "WAR ELEPHANTS",
+			"text": [
+				"Available to the Carthaginians, Kushites, Mauryas, Persians, Ptolemies, and Seleucids.",
+				"Huge beasts from Africa and India, trained for war.",
+				"High Food and Metal cost, but very powerful.",
+				"Attack individual units, but also deal splash damage to others nearby. Use them to break apart tight formations."
+			]
+		},
+		"de": {
+			"title": "KRIEGSELEFANTEN",
+			"text": [
+				"Haben die Karthager, Kuschiten, Maurya, Perser, Ptolemäer und Seleukiden.",
+				"Gewaltige Tiere aus Afrika und Indien, für den Krieg abgerichtet.",
+				"Kosten viel Nahrung und Metall, sind aber sehr stark.",
+				"Greifen einzelne Einheiten an, treffen dabei aber auch Feinde daneben. Brich mit ihnen dichte Formationen auf."
+			]
+		}
+	},
+	{
+		"name": "wonder",
+		"category": "Intermediate",
+		"image": [
+			"wonder_gaul.png",
+			"wonder_han.png"
+		],
+		"en": {
+			"title": "WONDER",
+			"text": [
+				"A powerful and expensive late-game structure available to all civilizations.",
+				"Represents an actual monumental structure built by that culture in antiquity.",
+				"Provides the technology “Glorious Expansion” which increases your maximum population capacity by 20%.",
+				"Enable the victory condition “Wonder” in the game setup and race to see who can build one first (and control it for a certain amount of time)!"
+			]
+		},
+		"de": {
+			"title": "WELTWUNDER",
+			"text": [
+				"Ein mächtiges und teures Gebäude für das späte Spiel, das alle Völker haben.",
+				"Stellt ein echtes Bauwerk dar, das dieses Volk in der Antike errichtet hat.",
+				"Bietet die Technologie „Ruhmreiche Ausdehnung“, die dein Bevölkerungslimit um 20 % erhöht.",
+				"Schalte in der Spieleinrichtung die Siegbedingung „Weltwunder“ ein und finde heraus, wer als Erster eins baut (und es eine bestimmte Zeit lang hält)!"
+			]
+		}
+	},
+	{
+		"name": "army_camp",
+		"category": "Advanced",
+		"image": [
+			"army_camp.png"
+		],
+		"en": {
+			"title": "ROMAN ARMY CAMP",
+			"text": [
+				"Buildable in neutral or enemy territory. Good for setting up a secret base behind enemy lines or to consolidate gains within enemy territory.",
+				"Constructs Rams and trains high-rank Citizen Soldiers.",
+				"Fires arrows at any enemies in sight.",
+				"Garrison units inside for protection and additional arrows."
+			]
+		},
+		"de": {
+			"title": "RÖMISCHES HEERLAGER",
+			"text": [
+				"Kann in neutralem oder feindlichem Gebiet gebaut werden. Gut für eine geheime Basis hinter den feindlichen Linien oder um erobertes Gebiet zu sichern.",
+				"Baut Rammböcke und Onager und bildet Bürgersoldaten mit dem Rang „Erfahren“ aus.",
+				"Beschießt alle Feinde in Sichtweite mit Pfeilen.",
+				"Quartiere Einheiten ein, um sie zu schützen und mehr Pfeile zu verschießen."
+			]
+		}
+	},
+	{
+		"name": "building_control",
+		"category": "Advanced",
+		"image": [
+			"building_control.png"
+		],
+		"en": {
+			"title": "CONTROLLING BUILDINGS",
+			"text": [
+				"You can control a building's arrows independently from its rally point:",
+				"Right-click with the hotkey \"Focus Fire\" (\"F\" by default) to direct all arrow fire to a target unit or building. (Left)",
+				"Right-click alone to set the rally point on a unit. (Right)"
+			]
+		},
+		"de": {
+			"title": "GEBÄUDE STEUERN",
+			"text": [
+				"Du kannst die Pfeile eines Gebäudes unabhängig von seinem Sammelpunkt lenken:",
+				"Rechtsklick mit der Taste „Gezielter Beschuss“ (normalerweise F) lenkt alle Pfeile auf eine Einheit oder ein Gebäude. (Links)",
+				"Ein einfacher Rechtsklick setzt den Sammelpunkt auf eine Einheit. (Rechts)"
+			]
+		}
+	},
+	{
+		"name": "carth_sacred_band",
+		"category": "Advanced",
+		"image": [
+			"carth_sacred_band.png"
+		],
+		"en": {
+			"title": "CARTHAGINIAN SACRED BAND",
+			"text": [
+				"Champion Spearmen and Champion Cavalry Spearmen for the Carthaginians.",
+				"Trainable from the Temple, unlike most other Champions.",
+				"Use the Spearmen to counter enemy Cavalry. Use the Cavalry as heavy shock against Siege Weapons and Ranged Infantry."
+			]
+		},
+		"de": {
+			"title": "HEILIGE SCHAR DER KARTHAGER",
+			"text": [
+				"Champion-Speerkämpfer und Champion-Speerreiter der Karthager.",
+				"Werden anders als die meisten Champions im Tempel ausgebildet.",
+				"Setze die Speerkämpfer gegen feindliche Kavallerie ein und die Reiter für wuchtige Angriffe auf Belagerungswaffen und Fernkampfinfanterie."
+			]
+		}
+	},
+	{
+		"name": "carth_shipyard",
+		"category": "Advanced",
+		"image": [
+			"carth_shipyard.png"
+		],
+		"en": {
+			"title": "CARTHAGINIAN NAVAL SHIPYARD",
+			"text": [
+				"Special Dock of the Carthaginians to construct Warships.",
+				"Garrison Ships inside to slowly repair them.",
+				"Much stronger than other Docks, but also more expensive."
+			]
+		},
+		"de": {
+			"title": "MARINEWERFT DER KARTHAGER",
+			"text": [
+				"Ein besonderer Hafen der Karthager, der Kriegsschiffe baut.",
+				"Quartiere Schiffe ein, um sie langsam zu reparieren.",
+				"Viel stärker als andere Häfen, aber auch teurer."
+			]
+		}
+	},
+	{
+		"name": "celtic_war_barge",
+		"category": "Advanced",
+		"image": [
+			"celtic_war_barge.png"
+		],
+		"en": {
+			"title": "CELTIC HEAVY ARROW SHIP",
+			"text": [
+				"The main Warship for the Britons, Gauls, and Iberians.",
+				"Can transport up to 40 units.",
+				"Research special technologies to improve them with greater health and garrison capacity."
+			]
+		},
+		"de": {
+			"title": "SCHWERES KELTISCHES PFEILSCHIFF",
+			"text": [
+				"Das wichtigste Kriegsschiff der Britannier, Gallier und Iberer.",
+				"Kann bis zu 40 Einheiten befördern.",
+				"Erforsche besondere Technologien, um den Schiffen mehr Lebenspunkte und mehr Platz für Einheiten zu geben."
+			]
+		}
+	},
+	{
+		"name": "control_groups",
+		"category": "Advanced",
+		"image": [
+			"control_groups.png"
+		],
+		"en": {
+			"title": "CONTROL GROUPS",
+			"text": [
+				"Save your current selection to a hotkey by pressing CTRL + a number from 0 to 9 (by default) simultaneously.",
+				"After the control group has been created, quickly select them again by pressing the assigned number.",
+				"A double click additionally centers the camera to the selection."
+			]
+		},
+		"de": {
+			"title": "KONTROLLGRUPPEN",
+			"text": [
+				"Drücke Strg und eine Zahl von 0 bis 9 (normalerweise), um deine aktuelle Auswahl unter dieser Zahl zu speichern.",
+				"Danach wählst du die Gruppe mit der Zahl sofort wieder aus.",
+				"Drückst du die Zahl zweimal, springt auch die Kamera zur Gruppe."
+			]
+		}
+	},
+	{
+		"name": "default_formation",
+		"category": "Advanced",
+		"image": [
+			"default_formation.png"
+		],
+		"en": {
+			"title": "DEFAULT FORMATION",
+			"text": [
+				"Right-click an icon to set the default formation: units that are ordered to walk or patrol will automatically use it.",
+				"Can be deactivated by choosing “no formation” as the default.",
+				"The “Formation control” option lets you choose whether formations disband for orders other than walking or patrolling."
+			]
+		},
+		"de": {
+			"title": "STANDARDFORMATION",
+			"text": [
+				"Klicke mit rechts auf ein Symbol, um die Standardformation festzulegen. Einheiten, die gehen oder patrouillieren sollen, nehmen sie von selbst ein.",
+				"Zum Abschalten wählst du „Keine Formation“ als Standard.",
+				"Mit der Option „Formationen steuern“ legst du fest, ob sich Formationen bei anderen Befehlen als Gehen und Patrouillieren auflösen."
+			]
+		}
+	},
+	{
+		"name": "tributes",
+		"category": "Advanced",
+		"image": [
+			"tributes.png"
+		],
+		"en": {
+			"title": "TRIBUTES",
+			"text": [
+				"In multiplayer games use the diplomacy panel (Ctrl-H) to tribute resources to allies.",
+				"By default, multiples of 100 units are sent. Holding Shift increases this to multiples of 500 units."
+			]
+		},
+		"de": {
+			"title": "TRIBUT",
+			"text": [
+				"In Mehrspielerpartien kannst du deinen Verbündeten über das Diplomatiefenster (Strg+H) Rohstoffe schicken.",
+				"Normalerweise schickst du je 100 Stück. Mit gedrückter Umschalttaste sind es je 500."
+			]
+		}
+	},
+	{
+		"name": "diplomacy_colors",
+		"category": "Advanced",
+		"image": [
+			"diplomacy_colors.png"
+		],
+		"en": {
+			"title": "DIPLOMACY COLORS",
+			"text": [
+				"Enable diplomacy colors by clicking the icon beside the minimap or pressing Alt+X.",
+				"Allies are shown in green, enemies in red, and your own units in blue."
+			]
+		},
+		"de": {
+			"title": "DIPLOMATIEFARBEN",
+			"text": [
+				"Schalte die Diplomatiefarben mit dem Symbol neben der Minikarte oder mit Alt+X ein.",
+				"Verbündete erscheinen grün, Feinde rot und deine eigenen Einheiten blau."
+			]
+		}
+	},
+	{
+		"name": "fire_ship",
+		"category": "Advanced",
+		"image": [
+			"fire_ship.png"
+		],
+		"en": {
+			"title": "FIRESHIP",
+			"text": [
+				"Available to the Britons, Gauls, and Iberians.",
+				"Causes fire damage to nearby Ships, but gradually loses health over time as well.",
+				"Construct a few, move them to the enemy fleet, then ignite them to set them ablaze.",
+				"Very good against Siege Ships."
+			]
+		},
+		"de": {
+			"title": "BRANDER",
+			"text": [
+				"Haben nur die Britannier, Gallier, Germanen und Iberer.",
+				"Setzt Schiffe in der Nähe in Brand, verliert dabei aber selbst nach und nach Lebenspunkte.",
+				"Baue ein paar Brander, fahre sie an die feindliche Flotte heran und zünde sie dann an.",
+				"Sehr gut gegen Belagerungsschiffe."
+			]
+		}
+	},
+	{
+		"name": "freehand_position",
+		"category": "Advanced",
+		"image": [
+			"freehand_position.png"
+		],
+		"en": {
+			"title": "FREEHAND POSITION",
+			"text": [
+				"Gain an advantage on the battleground by tactically positioning your units!",
+				"To do it, select some units, press and hold the right mouse button, draw any line, then release the button.",
+				"Your units will now spread out on this line."
+			]
+		},
+		"de": {
+			"title": "FREI AUFSTELLEN",
+			"text": [
+				"Verschaffe dir auf dem Schlachtfeld einen Vorteil, indem du deine Einheiten geschickt aufstellst!",
+				"Wähle ein paar Einheiten aus, halte die rechte Maustaste gedrückt, ziehe eine beliebige Linie und lass los.",
+				"Deine Einheiten verteilen sich dann entlang dieser Linie."
+			]
+		}
+	},
+	{
+		"name": "lighthouse",
+		"category": "Advanced",
+		"image": [
+			"lighthouse.png"
+		],
+		"en": {
+			"title": "LIGHTHOUSE",
+			"text": [
+				"Special structure solely available to the Ptolemies.",
+				"Increases your vision range when built on the shore."
+			]
+		},
+		"de": {
+			"title": "LEUCHTTURM",
+			"text": [
+				"Ein besonderes Gebäude, das nur die Ptolemäer haben.",
+				"Wird am Ufer gebaut und vergrößert deine Sichtweite."
+			]
+		}
+	},
+	{
+		"name": "mauryan_worker_elephant",
+		"category": "Advanced",
+		"image": [
+			"mauryan_worker_elephant.png"
+		],
+		"en": {
+			"title": "MAURYAN WORKER ELEPHANT",
+			"text": [
+				"Exclusively available to the Mauryas, right from the Village Phase.",
+				"Serves as a mobile dropsite, enabling you to efficiently gather resources outside of your territory.",
+				"Can also build structures."
+			]
+		},
+		"de": {
+			"title": "ARBEITSELEFANT DER MAURYA",
+			"text": [
+				"Haben nur die Maurya, und das schon ab der Dorfphase.",
+				"Dient als bewegliche Abgabestelle. So kannst du auch außerhalb deines Gebiets gut Rohstoffe sammeln.",
+				"Kann auch Gebäude bauen."
+			]
+		}
+	},
+	{
+		"name": "meroe_pyramids",
+		"category": "Advanced",
+		"image": [
+			"meroe_pyramids.png"
+		],
+		"en": {
+			"title": "PYRAMIDS OF MEROË",
+			"text": [
+				"Special structures available to the Kushites.",
+				"The small pyramids improve the gathering rate of workers around them.",
+				"The large pyramids increase the military capabilities of soldiers around them."
+			]
+		},
+		"de": {
+			"title": "PYRAMIDEN VON MEROE",
+			"text": [
+				"Besondere Gebäude der Kuschiten.",
+				"Die kleinen Pyramiden lassen Arbeiter in der Umgebung schneller sammeln.",
+				"Die großen Pyramiden machen Soldaten in der Umgebung stärker."
+			]
+		}
+	},
+	{
+		"name": "nomad_mode",
+		"category": "Advanced",
+		"image": [
+			"nomad_mode.png"
+		],
+		"en": {
+			"title": "NOMAD MODE",
+			"text": [
+				"Only available for the \"Random\" map type.",
+				"Players will be randomly dropped on the map without a Civic Center.",
+				"Requires the \"Medium\" starting resource setting in order for players to be able to build their first one.",
+				"Don't immediately start building the Civic Center, scout for a good location for your base first."
+			]
+		},
+		"de": {
+			"title": "NOMADENMODUS",
+			"text": [
+				"Gibt es nur beim Kartentyp „Zufallskarte“.",
+				"Die Spieler beginnen ohne Stadtzentrum an einer zufälligen Stelle der Karte.",
+				"Stelle die Startrohstoffe mindestens auf „Mittel“, damit jeder sein erstes Stadtzentrum bauen kann.",
+				"Baue nicht gleich drauflos, sondern suche erst einen guten Platz für deine Basis."
+			]
+		}
+	},
+	{
+		"name": "order_one_unit",
+		"category": "Advanced",
+		"image": [
+			"order_one_unit.png"
+		],
+		"en": {
+			"title": "ORDER ONE UNIT",
+			"text": [
+				"When right-clicking While holding the “Order one unit” hotkey (by default ALT), only one random unit from the current selection will perform the assigned task."
+			]
+		},
+		"de": {
+			"title": "EINZELNER EINHEIT BEFEHLEN",
+			"text": [
+				"Hältst du beim Rechtsklick die Taste „Einzelner Einheit befehlen“ (normalerweise Alt) gedrückt, führt nur eine zufällige Einheit der Auswahl den Befehl aus."
+			]
+		}
+	},
+	{
+		"name": "persian_architecture",
+		"category": "Advanced",
+		"image": [
+			"persian_architecture.png"
+		],
+		"en": {
+			"title": "ACHAEMENID ARCHITECTURE",
+			"text": [
+				"Special technology exclusive to the Persians.",
+				"Structures gain +25% health, but their build time lengthened by +20% as a consequence.",
+				"Persians also have access to a great number of other structural and defensive technologies."
+			]
+		},
+		"de": {
+			"title": "ACHÄMENIDISCHE ARCHITEKTUR",
+			"text": [
+				"Eine besondere Technologie, die nur die Perser haben.",
+				"Gebäude bekommen +25 % Lebenspunkte und Eroberungspunkte, ihre Bauzeit steigt dafür um 20 %.",
+				"Die Perser haben außerdem viele weitere Technologien für Gebäude und Verteidigung."
+			]
+		}
+	},
+	{
+		"name": "resource_lost",
+		"category": "Advanced",
+		"image": [
+			"resource_lost.png"
+		],
+		"en": {
+			"title": "LOST RESOURCES",
+			"text": [
+				"Workers cannot carry more than one type of resource at once:",
+				"Order them to drop off their current resources at a dropsite before sending them to a new one."
+			]
+		},
+		"de": {
+			"title": "VERLORENE ROHSTOFFE",
+			"text": [
+				"Arbeiter können immer nur eine Art Rohstoff tragen:",
+				"Lass sie erst alles an einer Abgabestelle abliefern, bevor du sie zu einem anderen Rohstoff schickst."
+			]
+		}
+	},
+	{
+		"name": "select_wounded_units",
+		"category": "Advanced",
+		"image": [
+			"select_wounded_units.png"
+		],
+		"en": {
+			"title": "SELECT WOUNDED UNITS",
+			"text": [
+				"Hold down the “Select only wounded units” hotkey ('O' by default) and drag to select only wounded units.",
+				"Customize the threshold in Settings > Game Session."
+			]
+		},
+		"de": {
+			"title": "VERLETZTE EINHEITEN AUSWÄHLEN",
+			"text": [
+				"Halte die Taste „Nur verletzte Einheiten auswählen“ (normalerweise O) gedrückt und ziehe einen Rahmen, um nur verletzte Einheiten auszuwählen.",
+				"Ab wann eine Einheit als verletzt gilt, stellst du unter Optionen > Spielablauf ein."
+			]
+		}
+	},
+	{
+		"name": "shrine",
+		"category": "Advanced",
+		"image": [
+			"shrine.png"
+		],
+		"en": {
+			"title": "SHRINES",
+			"text": [
+				"Capturable map objects. Cannot be built or destroyed.",
+				"Train Elite Healers and heal garrisoned units."
+			]
+		},
+		"de": {
+			"title": "SCHREINE",
+			"text": [
+				"Gebäude auf der Karte, die du erobern kannst. Sie lassen sich weder bauen noch zerstören.",
+				"Bilden Heiler mit dem Rang „Elite“ aus und heilen einquartierte Einheiten."
+			]
+		}
+	},
+	{
+		"name": "spartan_hoplites",
+		"category": "Advanced",
+		"image": [
+			"spartan_hoplites.png"
+		],
+		"en": {
+			"title": "SPARTIATES",
+			"text": [
+				"Champion Infantry Spearmen available to the Spartans.",
+				"One of the strongest units in the game.",
+				"Use them to slaughter enemy Cavalry or as a shock force to support your regular Infantry."
+			]
+		},
+		"de": {
+			"title": "SPARTIATEN",
+			"text": [
+				"Champion-Speerkämpfer der Spartaner.",
+				"Eine der stärksten Einheiten im Spiel.",
+				"Metzle mit ihnen feindliche Kavallerie nieder oder setze sie als Stoßtrupp zur Unterstützung deiner Infanterie ein."
+			]
+		}
+	},
+	{
+		"name": "syntagma",
+		"category": "Advanced",
+		"image": [
+			"syntagma.png"
+		],
+		"en": {
+			"title": "SYNTAGMA",
+			"text": [
+				"A unique historical formation formed by Macedonian Pikemen.",
+				"Forms the men into tight ranks and deep files, allowing a wall of forward-thrusting pikes to pierce any enemy soldier foolish enough launch a frontal assault.",
+				"Support them with more flexible units to prevent encirclement."
+			]
+		},
+		"de": {
+			"title": "SYNTAGMA",
+			"text": [
+				"Eine besondere historische Formation der makedonischen Pikeniere.",
+				"Die Männer stehen in engen, tief gestaffelten Reihen. Ihr Wald aus vorgestreckten Piken durchbohrt jeden Feind, der so töricht ist, von vorn anzugreifen.",
+				"Decke die Flanken mit beweglicheren Einheiten, damit niemand sie umzingelt."
+			]
+		}
+	},
+	{
+		"name": "whales",
+		"category": "Advanced",
+		"image": [
+			"whales.png"
+		],
+		"en": {
+			"title": "WHALES",
+			"text": [
+				"An oceanic resource providing 2000 food.",
+				"Gatherable by Fishing Boats after the whale is killed.",
+				"Roam around the oceans of the game and flee when attacked."
+			]
+		},
+		"de": {
+			"title": "WALE",
+			"text": [
+				"Ein Rohstoff im Meer, der 2000 Nahrung liefert.",
+				"Fischerboote können ihn sammeln, sobald der Wal erlegt ist.",
+				"Wale ziehen durch die Meere und fliehen, wenn sie angegriffen werden."
+			]
+		}
+	},
+	{
+		"name": "dont_cheat",
+		"category": "Multiplayer",
+		"image": [
+			"go_climb_a_mountain.png"
+		],
+		"en": {
+			"title": "DON'T CHEAT",
+			"text": [
+				"Cheating in multiplayer games ruins the experience for others and undermines your own accomplishments. Focus on improving your skills through practice rather than exploits."
+			]
+		},
+		"de": {
+			"title": "NICHT SCHUMMELN",
+			"text": [
+				"Wer in Mehrspielerpartien schummelt, verdirbt den anderen den Spaß und entwertet die eigenen Erfolge. Werde lieber durch Übung besser als durch Tricks."
+			]
+		}
+	}
+]

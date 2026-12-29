@@ -1,0 +1,13 @@
+[package]
+name = "sim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Deterministic game simulation, independent of the engine that displays it"
+
+[dependencies]
+data = { version = "1.0.0", path = "../data" }
+postcard = { version = "1", default-features = false, features = ["use-std"] }
+rayon = "1.12.0"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1.0.157"

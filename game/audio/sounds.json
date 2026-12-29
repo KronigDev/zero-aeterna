@@ -1,0 +1,1669 @@
+{
+"groups": {
+"sword_hit": {
+"files": [
+"sword_hit_1.wav",
+"sword_hit_2.wav",
+"sword_hit_3.wav",
+"sword_hit_4.wav",
+"sword_hit_5.wav",
+"sword_hit_6.wav",
+"sword_hit_7.wav",
+"sword_hit_8.wav"
+],
+"loud": 1.0,
+"most": 5,
+"pitch": 0.07
+},
+"axe_hit": {
+"files": [
+"axe_hit_1.wav",
+"axe_hit_2.wav",
+"axe_hit_3.wav",
+"axe_hit_4.wav"
+],
+"loud": 1.0,
+"most": 4,
+"pitch": 0.07
+},
+"mace_hit": {
+"files": [
+"mace_hit_1.wav",
+"mace_hit_2.wav",
+"mace_hit_3.wav",
+"mace_hit_4.wav"
+],
+"loud": 1.0,
+"most": 4,
+"pitch": 0.07
+},
+"spear_hit": {
+"files": [
+"spear_hit_1.wav",
+"spear_hit_2.wav",
+"spear_hit_3.wav",
+"spear_hit_4.wav",
+"spear_hit_5.wav",
+"spear_hit_6.wav",
+"spear_hit_7.wav"
+],
+"loud": 1.0,
+"most": 5,
+"pitch": 0.08
+},
+"pike_hit": {
+"files": [
+"pike_hit_1.wav",
+"pike_hit_2.wav",
+"pike_hit_3.wav",
+"pike_hit_4.wav"
+],
+"loud": 1.0,
+"most": 4,
+"pitch": 0.06
+},
+"knife_hit": {
+"files": [
+"knife_hit_1.wav",
+"knife_hit_2.wav",
+"knife_hit_3.wav",
+"knife_hit_4.wav"
+],
+"loud": 0.6,
+"most": 3,
+"pitch": 0.08
+},
+"bow_shot": {
+"files": [
+"bow_shot_1.wav",
+"bow_shot_2.wav",
+"bow_shot_3.wav",
+"bow_shot_4.wav",
+"bow_shot_5.wav",
+"bow_shot_6.wav"
+],
+"loud": 0.6,
+"most": 5,
+"pitch": 0.08
+},
+"crossbow_shot": {
+"files": [
+"crossbow_shot_1.wav",
+"crossbow_shot_2.wav",
+"crossbow_shot_3.wav",
+"crossbow_shot_4.wav"
+],
+"loud": 0.7,
+"most": 4,
+"pitch": 0.06
+},
+"javelin_throw": {
+"files": [
+"javelin_throw_1.wav",
+"javelin_throw_2.wav",
+"javelin_throw_3.wav",
+"javelin_throw_4.wav",
+"javelin_throw_5.wav"
+],
+"loud": 0.5,
+"most": 4,
+"pitch": 0.08
+},
+"sling_shot": {
+"files": [
+"sling_shot_1.wav",
+"sling_shot_2.wav",
+"sling_shot_3.wav",
+"sling_shot_4.wav"
+],
+"loud": 0.55,
+"most": 4,
+"pitch": 0.08
+},
+"volley": {
+"files": [
+"volley_1.wav",
+"volley_2.wav",
+"volley_3.wav"
+],
+"loud": 0.7,
+"most": 3,
+"pitch": 0.05
+},
+"bolt_shot": {
+"files": [
+"bolt_shot_1.wav",
+"bolt_shot_2.wav",
+"bolt_shot_3.wav",
+"bolt_shot_4.wav"
+],
+"loud": 1.0,
+"far": 1.4,
+"most": 4,
+"pitch": 0.05
+},
+"catapult_shot": {
+"files": [
+"catapult_shot_1.wav",
+"catapult_shot_2.wav",
+"catapult_shot_3.wav",
+"catapult_shot_4.wav"
+],
+"loud": 1.1,
+"far": 1.6,
+"most": 3,
+"pitch": 0.05
+},
+"ram_hit": {
+"files": [
+"ram_hit_1.wav",
+"ram_hit_2.wav",
+"ram_hit_3.wav",
+"ram_hit_4.wav",
+"ram_hit_5.wav"
+],
+"loud": 1.2,
+"far": 1.6,
+"most": 3,
+"pitch": 0.05
+},
+"arrow_impact": {
+"files": [
+"arrow_impact_1.wav",
+"arrow_impact_2.wav",
+"arrow_impact_3.wav",
+"arrow_impact_4.wav",
+"arrow_impact_5.wav",
+"arrow_impact_6.wav"
+],
+"loud": 0.5,
+"most": 5,
+"pitch": 0.1
+},
+"javelin_impact": {
+"files": [
+"javelin_impact_1.wav",
+"javelin_impact_2.wav",
+"javelin_impact_3.wav",
+"javelin_impact_4.wav"
+],
+"loud": 0.6,
+"most": 4,
+"pitch": 0.09
+},
+"bolt_impact": {
+"files": [
+"bolt_impact_1.wav",
+"bolt_impact_2.wav",
+"bolt_impact_3.wav"
+],
+"loud": 0.85,
+"most": 3,
+"pitch": 0.07
+},
+"sling_impact": {
+"files": [
+"sling_impact_1.wav",
+"sling_impact_2.wav",
+"sling_impact_3.wav"
+],
+"loud": 0.5,
+"most": 4,
+"pitch": 0.1
+},
+"stone_impact": {
+"files": [
+"stone_impact_1.wav",
+"stone_impact_2.wav",
+"stone_impact_3.wav",
+"stone_impact_4.wav",
+"stone_impact_5.wav"
+],
+"loud": 1.1,
+"far": 1.7,
+"most": 3,
+"pitch": 0.06
+},
+"building_collapse": {
+"files": [
+"building_collapse_1.wav",
+"building_collapse_2.wav",
+"building_collapse_3.wav",
+"building_collapse_4.wav"
+],
+"loud": 1.2,
+"far": 2.0,
+"most": 3,
+"pitch": 0.06
+},
+"ship_sinking": {
+"files": [
+"ship_sinking_1.wav",
+"ship_sinking_2.wav"
+],
+"loud": 1.0,
+"far": 1.8,
+"most": 2
+},
+"fire": {
+"files": [
+"fire_1.ogg",
+"fire_2.ogg"
+],
+"loud": 0.55,
+"far": 1.3,
+"most": 3
+},
+"chop": {
+"files": [
+"chop_1.wav",
+"chop_2.wav",
+"chop_3.wav",
+"chop_4.wav",
+"chop_5.wav",
+"chop_6.wav",
+"chop_7.wav"
+],
+"loud": 0.6,
+"most": 4,
+"pitch": 0.08
+},
+"tree_falls": {
+"files": [
+"tree_falls_1.wav",
+"tree_falls_2.wav",
+"tree_falls_3.wav"
+],
+"loud": 0.8,
+"far": 1.3,
+"most": 2,
+"pitch": 0.08
+},
+"mine_metal": {
+"files": [
+"mine_metal_1.wav",
+"mine_metal_2.wav",
+"mine_metal_3.wav",
+"mine_metal_4.wav",
+"mine_metal_5.wav",
+"mine_metal_6.wav"
+],
+"loud": 0.55,
+"most": 4,
+"pitch": 0.08
+},
+"mine_stone": {
+"files": [
+"mine_stone_1.wav",
+"mine_stone_2.wav",
+"mine_stone_3.wav",
+"mine_stone_4.wav",
+"mine_stone_5.wav",
+"mine_stone_6.wav"
+],
+"loud": 0.55,
+"most": 4,
+"pitch": 0.08
+},
+"farm": {
+"files": [
+"farm_1.wav",
+"farm_2.wav",
+"farm_3.wav",
+"farm_4.wav",
+"farm_5.wav"
+],
+"loud": 0.4,
+"most": 3,
+"pitch": 0.08
+},
+"forage": {
+"files": [
+"forage_1.wav",
+"forage_2.wav",
+"forage_3.wav",
+"forage_4.wav",
+"forage_5.wav"
+],
+"loud": 0.35,
+"most": 3,
+"pitch": 0.08
+},
+"butcher": {
+"files": [
+"butcher_1.wav",
+"butcher_2.wav",
+"butcher_3.wav",
+"butcher_4.wav"
+],
+"loud": 0.4,
+"most": 2,
+"pitch": 0.08
+},
+"fishing": {
+"files": [
+"fishing_1.wav",
+"fishing_2.wav",
+"fishing_3.wav"
+],
+"loud": 0.5,
+"most": 2,
+"pitch": 0.08
+},
+"hammer": {
+"files": [
+"hammer_1.wav",
+"hammer_2.wav",
+"hammer_3.wav",
+"hammer_4.wav",
+"hammer_5.wav",
+"hammer_6.wav",
+"hammer_7.wav"
+],
+"loud": 0.55,
+"most": 4,
+"pitch": 0.08
+},
+"heal": {
+"files": [
+"heal_1.wav",
+"heal_2.wav",
+"heal_3.wav"
+],
+"loud": 0.35,
+"most": 2,
+"pitch": 0.05
+},
+"treasure": {
+"files": [
+"treasure_1.wav",
+"treasure_2.wav"
+],
+"loud": 0.7,
+"most": 2
+},
+"pack": {
+"files": [
+"pack_1.wav",
+"pack_2.wav"
+],
+"loud": 0.7,
+"most": 2
+},
+"unpack": {
+"files": [
+"unpack_1.wav",
+"unpack_2.wav"
+],
+"loud": 0.7,
+"most": 2
+},
+"step": {
+"files": [
+"step_1.wav",
+"step_2.wav",
+"step_3.wav",
+"step_4.wav",
+"step_5.wav",
+"step_6.wav",
+"step_7.wav",
+"step_8.wav"
+],
+"loud": 0.22,
+"most": 5,
+"pitch": 0.12
+},
+"march": {
+"files": [
+"march_1.wav",
+"march_2.wav",
+"march_3.wav",
+"march_4.wav"
+],
+"loud": 0.35,
+"most": 3,
+"pitch": 0.06
+},
+"hooves": {
+"files": [
+"hooves_1.wav",
+"hooves_2.wav",
+"hooves_3.wav",
+"hooves_4.wav",
+"hooves_5.wav"
+],
+"loud": 0.3,
+"most": 4,
+"pitch": 0.08
+},
+"gallop": {
+"files": [
+"gallop_1.wav",
+"gallop_2.wav",
+"gallop_3.wav",
+"gallop_4.wav"
+],
+"loud": 0.4,
+"most": 4,
+"pitch": 0.08
+},
+"elephant_step": {
+"files": [
+"elephant_step_1.wav",
+"elephant_step_2.wav",
+"elephant_step_3.wav",
+"elephant_step_4.wav"
+],
+"loud": 0.5,
+"most": 3,
+"pitch": 0.08
+},
+"wheels": {
+"files": [
+"wheels_1.wav",
+"wheels_2.wav",
+"wheels_3.wav"
+],
+"loud": 0.5,
+"most": 3,
+"pitch": 0.06
+},
+"gate_open": {
+"files": [
+"gate_open_1.wav",
+"gate_open_2.wav"
+],
+"loud": 0.8,
+"far": 1.3,
+"most": 2
+},
+"gate_close": {
+"files": [
+"gate_close_1.wav",
+"gate_close_2.wav"
+],
+"loud": 0.8,
+"far": 1.3,
+"most": 2
+},
+"boat_order": {
+"files": [
+"boat_order_1.wav",
+"boat_order_2.wav",
+"boat_order_3.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"warship_order": {
+"files": [
+"warship_order_1.wav",
+"warship_order_2.wav",
+"warship_order_3.wav"
+],
+"loud": 0.7,
+"flat": true
+},
+"ship_select": {
+"files": [
+"ship_select_1.wav",
+"ship_select_2.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"siege_select": {
+"files": [
+"siege_select_1.wav",
+"siege_select_2.wav",
+"siege_select_3.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"siege_order": {
+"files": [
+"siege_order_1.wav",
+"siege_order_2.wav",
+"siege_order_3.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"death_male": {
+"files": [
+"death_male_1.wav",
+"death_male_2.wav",
+"death_male_3.wav",
+"death_male_4.wav",
+"death_male_5.wav",
+"death_male_6.wav",
+"death_male_7.wav",
+"death_male_8.wav",
+"death_male_9.wav",
+"death_male_10.wav"
+],
+"loud": 0.6,
+"most": 4,
+"pitch": 0.08
+},
+"death_female": {
+"files": [
+"death_female_1.wav",
+"death_female_2.wav",
+"death_female_3.wav",
+"death_female_4.wav",
+"death_female_5.wav",
+"death_female_6.wav"
+],
+"loud": 0.6,
+"most": 3,
+"pitch": 0.06
+},
+"death_horse": {
+"files": [
+"death_horse_1.wav",
+"death_horse_2.wav",
+"death_horse_3.wav"
+],
+"loud": 0.7,
+"most": 3,
+"pitch": 0.06
+},
+"death_elephant": {
+"files": [
+"death_elephant_1.wav",
+"death_elephant_2.wav"
+],
+"loud": 0.95,
+"far": 1.5,
+"most": 2
+},
+"death_camel": {
+"files": [
+"death_camel_1.wav",
+"death_camel_2.wav"
+],
+"loud": 0.7,
+"most": 2
+},
+"death_animal": {
+"files": [
+"death_animal_1.wav",
+"death_animal_2.wav",
+"death_animal_3.wav"
+],
+"loud": 0.55,
+"most": 3,
+"pitch": 0.1
+},
+"bear": {
+"files": [
+"bear_1.wav",
+"bear_2.wav",
+"bear_3.wav"
+],
+"loud": 0.75,
+"most": 2,
+"pitch": 0.06
+},
+"lion": {
+"files": [
+"lion_1.wav",
+"lion_2.wav",
+"lion_3.wav"
+],
+"loud": 0.8,
+"far": 1.3,
+"most": 2,
+"pitch": 0.06
+},
+"wolf": {
+"files": [
+"wolf_1.wav",
+"wolf_2.wav",
+"wolf_3.wav"
+],
+"loud": 0.65,
+"most": 2,
+"pitch": 0.06
+},
+"crocodile": {
+"files": [
+"crocodile_1.wav",
+"crocodile_2.wav"
+],
+"loud": 0.65,
+"most": 2
+},
+"hippo": {
+"files": [
+"hippo_1.wav",
+"hippo_2.wav"
+],
+"loud": 0.8,
+"most": 2
+},
+"boar": {
+"files": [
+"boar_1.wav",
+"boar_2.wav"
+],
+"loud": 0.65,
+"most": 2
+},
+"bite": {
+"files": [
+"bite_1.wav",
+"bite_2.wav",
+"bite_3.wav",
+"bite_4.wav"
+],
+"loud": 0.7,
+"most": 3,
+"pitch": 0.08
+},
+"dog_attack": {
+"files": [
+"dog_attack_1.wav",
+"dog_attack_2.wav",
+"dog_attack_3.wav",
+"dog_attack_4.wav"
+],
+"loud": 0.65,
+"most": 3,
+"pitch": 0.08
+},
+"dog": {
+"files": [
+"dog_1.wav",
+"dog_2.wav",
+"dog_3.wav",
+"dog_4.wav"
+],
+"loud": 0.6,
+"most": 2,
+"pitch": 0.06
+},
+"horn_attack": {
+"files": [
+"horn_attack_1.wav",
+"horn_attack_2.wav",
+"horn_attack_3.wav"
+],
+"loud": 0.7,
+"most": 2
+},
+"elephant": {
+"files": [
+"elephant_1.wav",
+"elephant_2.wav",
+"elephant_3.wav",
+"elephant_4.wav"
+],
+"loud": 0.8,
+"far": 1.4,
+"most": 2,
+"pitch": 0.05
+},
+"elephant_rumble": {
+"files": [
+"elephant_rumble_1.wav",
+"elephant_rumble_2.wav",
+"elephant_rumble_3.wav"
+],
+"loud": 0.65,
+"most": 2
+},
+"elephant_attack": {
+"files": [
+"elephant_attack_1.wav",
+"elephant_attack_2.wav",
+"elephant_attack_3.wav",
+"elephant_attack_4.wav"
+],
+"loud": 0.95,
+"far": 1.4,
+"most": 2,
+"pitch": 0.06
+},
+"camel": {
+"files": [
+"camel_1.wav",
+"camel_2.wav",
+"camel_3.wav"
+],
+"loud": 0.6,
+"most": 2
+},
+"cattle": {
+"files": [
+"cattle_1.wav",
+"cattle_2.wav",
+"cattle_3.wav",
+"cattle_4.wav"
+],
+"loud": 0.55,
+"most": 2,
+"pitch": 0.08
+},
+"chicken": {
+"files": [
+"chicken_1.wav",
+"chicken_2.wav",
+"chicken_3.wav",
+"chicken_4.wav"
+],
+"loud": 0.45,
+"most": 2,
+"pitch": 0.08
+},
+"chicken_panic": {
+"files": [
+"chicken_panic_1.wav",
+"chicken_panic_2.wav",
+"chicken_panic_3.wav"
+],
+"loud": 0.55,
+"most": 2,
+"pitch": 0.08
+},
+"goat": {
+"files": [
+"goat_1.wav",
+"goat_2.wav",
+"goat_3.wav",
+"goat_4.wav"
+],
+"loud": 0.5,
+"most": 2,
+"pitch": 0.08
+},
+"sheep": {
+"files": [
+"sheep_1.wav",
+"sheep_2.wav",
+"sheep_3.wav",
+"sheep_4.wav"
+],
+"loud": 0.5,
+"most": 2,
+"pitch": 0.08
+},
+"horse": {
+"files": [
+"horse_1.wav",
+"horse_2.wav",
+"horse_3.wav",
+"horse_4.wav"
+],
+"loud": 0.55,
+"most": 2,
+"pitch": 0.05
+},
+"peacock": {
+"files": [
+"peacock_1.wav",
+"peacock_2.wav",
+"peacock_3.wav"
+],
+"loud": 0.5,
+"most": 2
+},
+"pig": {
+"files": [
+"pig_1.wav",
+"pig_2.wav",
+"pig_3.wav",
+"pig_4.wav"
+],
+"loud": 0.5,
+"most": 2,
+"pitch": 0.08
+},
+"pig_squeal": {
+"files": [
+"pig_squeal_1.wav",
+"pig_squeal_2.wav",
+"pig_squeal_3.wav"
+],
+"loud": 0.6,
+"most": 2
+},
+"whale": {
+"files": [
+"whale_1.wav",
+"whale_2.wav"
+],
+"loud": 0.7,
+"far": 1.4,
+"most": 1
+},
+"ui_click": {
+"files": [
+"ui_click_1.wav",
+"ui_click_2.wav",
+"ui_click_3.wav"
+],
+"loud": 0.35,
+"flat": true
+},
+"ui_open": {
+"files": [
+"ui_open_1.wav"
+],
+"loud": 0.35,
+"flat": true
+},
+"ui_close": {
+"files": [
+"ui_close_1.wav"
+],
+"loud": 0.35,
+"flat": true
+},
+"ui_denied": {
+"files": [
+"ui_denied_1.wav",
+"ui_denied_2.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"ui_chat": {
+"files": [
+"ui_chat_1.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"ui_called": {
+"files": [
+"ui_called_1.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"ui_pause": {
+"files": [
+"ui_pause_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"ui_flare": {
+"files": [
+"ui_flare_1.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"alarm_attack": {
+"files": [
+"alarm_attack_1.wav",
+"alarm_attack_2.wav",
+"alarm_attack_3.wav"
+],
+"loud": 0.8,
+"flat": true
+},
+"alarm_animal": {
+"files": [
+"alarm_animal_1.wav",
+"alarm_animal_2.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"alarm_raise": {
+"files": [
+"alarm_raise_1.wav",
+"alarm_raise_2.wav"
+],
+"loud": 0.9,
+"far": 2.5,
+"most": 2
+},
+"alarm_end": {
+"files": [
+"alarm_end_1.wav",
+"alarm_end_2.wav"
+],
+"loud": 0.8,
+"far": 2.5,
+"most": 2
+},
+"researched": {
+"files": [
+"researched_1.wav",
+"researched_2.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"new_age": {
+"files": [
+"new_age_1.wav",
+"new_age_2.wav"
+],
+"loud": 0.85,
+"flat": true
+},
+"ally_defeated": {
+"files": [
+"ally_defeated_1.wav"
+],
+"loud": 0.75,
+"flat": true
+},
+"enemy_defeated": {
+"files": [
+"enemy_defeated_1.wav"
+],
+"loud": 0.8,
+"flat": true
+},
+"trained_infantry": {
+"files": [
+"trained_infantry_1.wav",
+"trained_infantry_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"trained_cavalry": {
+"files": [
+"trained_cavalry_1.wav",
+"trained_cavalry_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"trained_civilian": {
+"files": [
+"trained_civilian_1.wav",
+"trained_civilian_2.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"trained_priest": {
+"files": [
+"trained_priest_1.wav",
+"trained_priest_2.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"trained_ship": {
+"files": [
+"trained_ship_1.wav",
+"trained_ship_2.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"trained_siege": {
+"files": [
+"trained_siege_1.wav",
+"trained_siege_2.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"placed": {
+"files": [
+"placed_1.wav",
+"placed_2.wav",
+"placed_3.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"sel_tree": {
+"files": [
+"sel_tree_1.wav",
+"sel_tree_2.wav"
+],
+"loud": 0.4,
+"flat": true
+},
+"sel_fruit": {
+"files": [
+"sel_fruit_1.wav",
+"sel_fruit_2.wav"
+],
+"loud": 0.4,
+"flat": true
+},
+"sel_stone": {
+"files": [
+"sel_stone_1.wav",
+"sel_stone_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_metal": {
+"files": [
+"sel_metal_1.wav",
+"sel_metal_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_treasure": {
+"files": [
+"sel_treasure_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_house": {
+"files": [
+"sel_house_1.wav",
+"sel_house_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_centre": {
+"files": [
+"sel_centre_1.wav",
+"sel_centre_2.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"sel_barracks": {
+"files": [
+"sel_barracks_1.wav",
+"sel_barracks_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_arsenal": {
+"files": [
+"sel_arsenal_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_stable": {
+"files": [
+"sel_stable_1.wav",
+"sel_stable_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_elephants": {
+"files": [
+"sel_elephants_1.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"sel_corral": {
+"files": [
+"sel_corral_1.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"sel_kennel": {
+"files": [
+"sel_kennel_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_dock": {
+"files": [
+"sel_dock_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_farmstead": {
+"files": [
+"sel_farmstead_1.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"sel_field": {
+"files": [
+"sel_field_1.wav",
+"sel_field_2.wav"
+],
+"loud": 0.4,
+"flat": true
+},
+"sel_storehouse": {
+"files": [
+"sel_storehouse_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_forge": {
+"files": [
+"sel_forge_1.wav",
+"sel_forge_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_market": {
+"files": [
+"sel_market_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_temple": {
+"files": [
+"sel_temple_1.wav",
+"sel_temple_2.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_tower": {
+"files": [
+"sel_tower_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_wall": {
+"files": [
+"sel_wall_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_palisade": {
+"files": [
+"sel_palisade_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_fortress": {
+"files": [
+"sel_fortress_1.wav",
+"sel_fortress_2.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"sel_gate": {
+"files": [
+"sel_gate_1.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"sel_wonder": {
+"files": [
+"sel_wonder_1.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"sel_theatre": {
+"files": [
+"sel_theatre_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_library": {
+"files": [
+"sel_library_1.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"sel_gymnasium": {
+"files": [
+"sel_gymnasium_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_mill": {
+"files": [
+"sel_mill_1.wav"
+],
+"loud": 0.5,
+"flat": true
+},
+"sel_shrine": {
+"files": [
+"sel_shrine_1.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"sel_ruins": {
+"files": [
+"sel_ruins_1.wav"
+],
+"loud": 0.45,
+"flat": true
+},
+"done_small": {
+"files": [
+"done_small_1.wav",
+"done_small_2.wav"
+],
+"loud": 0.55,
+"flat": true
+},
+"done_large": {
+"files": [
+"done_large_1.wav",
+"done_large_2.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"done_war": {
+"files": [
+"done_war_1.wav",
+"done_war_2.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"done_holy": {
+"files": [
+"done_holy_1.wav"
+],
+"loud": 0.6,
+"flat": true
+},
+"done_wonder": {
+"files": [
+"done_wonder_1.wav"
+],
+"loud": 0.9,
+"flat": true
+},
+"air_meadow": {
+"files": [
+"air_meadow_1.ogg"
+],
+"loud": 0.35
+},
+"air_mediterranean": {
+"files": [
+"air_mediterranean_1.ogg"
+],
+"loud": 0.35
+},
+"air_desert": {
+"files": [
+"air_desert_1.ogg"
+],
+"loud": 0.35
+},
+"air_savanna": {
+"files": [
+"air_savanna_1.ogg"
+],
+"loud": 0.35
+},
+"air_jungle": {
+"files": [
+"air_jungle_1.ogg"
+],
+"loud": 0.35
+},
+"air_winter": {
+"files": [
+"air_winter_1.ogg"
+],
+"loud": 0.35
+},
+"air_mountain": {
+"files": [
+"air_mountain_1.ogg"
+],
+"loud": 0.35
+},
+"air_shore": {
+"files": [
+"air_shore_1.ogg"
+],
+"loud": 0.4
+},
+"air_town": {
+"files": [
+"air_town_1.ogg"
+],
+"loud": 0.3
+},
+"air_waterfall": {
+"files": [
+"air_waterfall_1.ogg"
+],
+"loud": 0.5
+},
+"air_rain": {
+"files": [
+"air_rain_1.ogg"
+],
+"loud": 0.4
+}
+},
+"names": {
+"attack/weapon/sword": "dog_attack",
+"attack/weapon/sword_attack": "sword_hit",
+"attack/weapon/spear_attack": "spear_hit",
+"attack/weapon/pike_attack": "pike_hit",
+"attack/weapon/knife_attack": "knife_hit",
+"attack/weapon/arrowfly": "volley",
+"attack/weapon/bow_attack": "bow_shot",
+"attack/weapon/bow_launch_building": "volley",
+"attack/weapon/javelin_attack": "javelin_throw",
+"attack/weapon/sling_attack": "sling_shot",
+"attack/siege/ballist_attack": "catapult_shot",
+"attack/siege/ballist_rome_attack": "catapult_shot",
+"attack/siege/ram_attack": "ram_hit",
+"attack/siege/ram_attack_order": "siege_order",
+"attack/siege/ram_move": "siege_order",
+"attack/siege/ram_trained": "trained_siege",
+"attack/siege/siege_select": "siege_select",
+"attack/impact/arrow_all": "arrow_impact",
+"attack/impact/arrow_impact": "arrow_impact",
+"attack/impact/arrow_metal": "bolt_impact",
+"attack/impact/javelin_impact": "javelin_impact",
+"attack/impact/siegeprojectilehit": "stone_impact",
+"attack/destruction/building_collapse_large": "building_collapse",
+"actor/fauna/animal/cattle_attack": "horn_attack",
+"actor/fauna/animal/elephant_attack": "elephant_attack",
+"actor/fauna/attack/lion": "bite",
+"actor/fauna/animal/cattle_death": "cattle",
+"actor/fauna/animal/chickens": "chicken_panic",
+"actor/fauna/animal/elephant_death": "death_elephant",
+"actor/fauna/animal/horse_death": "death_horse",
+"actor/fauna/animal/lion_death": "death_animal",
+"actor/fauna/animal/peacock_call": "peacock",
+"actor/fauna/animal/pig": "pig_squeal",
+"actor/fauna/animal/pig_death": "pig_squeal",
+"actor/fauna/animal/sheep": "sheep",
+"actor/fauna/death/death_animal_gen": "death_animal",
+"actor/fauna/death/death_camel": "death_camel",
+"actor/fauna/death/death_horse": "death_horse",
+"actor/fauna/death/goat": "goat",
+"actor/human/death/male_death": "death_male",
+"actor/human/death/female_death": "death_female",
+"actor/ship/warship_death": "ship_sinking",
+"actor/gate/stonegate_close": "gate_close",
+"actor/gate/stonegate_open": "gate_open",
+"interface/select/building/sel_gate": "sel_gate",
+"actor/ship/boat_move": "boat_order",
+"actor/ship/warship_move_01": "warship_order",
+"actor/ship/ship_select_01": "ship_select",
+"actor/human/movement/run": "step",
+"actor/human/movement/walk": "step",
+"actor/mounted/movement/walk": "hooves",
+"actor/singlesteps/steps_grass": "wheels",
+"actor/singlesteps/steps_grass_order": "siege_order",
+"actor/singlesteps/steps_gravel_trained": "trained_civilian",
+"resource/construction/con_wood": "hammer",
+"resource/foraging/forage_leaves": "forage",
+"resource/farming/farm": "farm",
+"resource/gathering/gather_meat": "butcher",
+"resource/mining/mining": "mine_metal",
+"resource/mining/pickaxe": "mine_stone",
+"resource/lumbering/lumbering": "chop",
+"interface/alarm/alarm_alert_0": "alarm_raise",
+"interface/alarm/alarm_alert_1": "alarm_end",
+"interface/alarm/alarm_attackplayer": "alarm_attack",
+"interface/alarm/alarm_attacked_gaia": "alarm_animal",
+"interface/alarm/alarm_defeated": "ally_defeated",
+"interface/alarm/alarm_defeated_ally": "ally_defeated",
+"interface/alarm/alarm_defeated_enemy": "enemy_defeated",
+"interface/alarm/alarm_invalid_building_placement": "ui_denied",
+"interface/alarm/alarm_no_idle_unit": "ui_denied",
+"interface/alarm/alarm_create_cav": "trained_cavalry",
+"interface/alarm/alarm_create_female": "trained_civilian",
+"interface/alarm/alarm_create_infantry": "trained_infantry",
+"interface/alarm/alarm_create_priest": "trained_priest",
+"interface/alarm/alarm_create_warship": "trained_ship",
+"interface/alarm/alarm_create_worker": "trained_civilian",
+"interface/alarm/alarm_phase": "new_age",
+"interface/alarm/alarm_upgradearmory": "researched",
+"interface/select/resource/sel_fruit": "sel_fruit",
+"interface/select/resource/sel_metal": "sel_metal",
+"interface/select/resource/sel_stone": "sel_stone",
+"interface/select/resource/sel_tree": "sel_tree",
+"actor/fauna/animal/camel_select": "camel",
+"actor/fauna/animal/camel_order": "camel",
+"actor/fauna/animal/camel_trained": "camel",
+"actor/fauna/animal/cattle_select": "cattle",
+"actor/fauna/animal/cattle_order": "cattle",
+"actor/fauna/animal/cattle_trained": "cattle",
+"actor/fauna/animal/chickens_select": "chicken",
+"actor/fauna/animal/chickens_order": "chicken",
+"actor/fauna/animal/chickens_trained": "chicken",
+"actor/fauna/animal/elephant_select": "elephant_rumble",
+"actor/fauna/animal/elephant_order": "elephant",
+"actor/fauna/animal/elephant_trained": "elephant",
+"actor/fauna/animal/goat_select": "goat",
+"actor/fauna/animal/goat_order": "goat",
+"actor/fauna/animal/goat_trained": "goat",
+"actor/fauna/animal/horse_select": "horse",
+"actor/fauna/animal/horse_order": "horse",
+"actor/fauna/animal/horse_trained": "horse",
+"actor/fauna/animal/lion_select": "lion",
+"actor/fauna/animal/lion_order": "lion",
+"actor/fauna/animal/lion_trained": "lion",
+"actor/fauna/animal/peacock_select": "peacock",
+"actor/fauna/animal/peacock_order": "peacock",
+"actor/fauna/animal/peacock_trained": "peacock",
+"actor/fauna/animal/pig_select": "pig",
+"actor/fauna/animal/pig_order": "pig",
+"actor/fauna/animal/pig_trained": "pig",
+"actor/fauna/animal/pig_flaming_select": "pig_squeal",
+"actor/fauna/animal/pig_flaming_order": "pig_squeal",
+"actor/fauna/animal/pig_flaming_trained": "pig_squeal",
+"actor/fauna/animal/sheep_select": "sheep",
+"actor/fauna/animal/sheep_order": "sheep",
+"actor/fauna/animal/sheep_trained": "sheep",
+"actor/fauna/animal/camel": "camel",
+"actor/fauna/movement/camel_order": "camel",
+"actor/fauna/animal/elephant_attack_order": "elephant",
+"voice/global/civ_dog_bark": "dog",
+"voice/global/civ_dog_move": "dog",
+"interface/select/building/sel_barracks": "sel_barracks",
+"interface/complete/building/complete_barracks": "done_war",
+"interface/select/building/sel_broch": "sel_ruins",
+"interface/complete/building/complete_broch": "done_large",
+"interface/select/building/sel_civ_center": "sel_centre",
+"interface/complete/building/complete_civ_center": "done_large",
+"interface/select/building/sel_corral": "sel_corral",
+"interface/complete/building/complete_corral": "done_small",
+"interface/select/building/sel_dock": "sel_dock",
+"interface/complete/building/complete_dock": "done_large",
+"interface/select/building/sel_elephant_stable": "sel_elephants",
+"interface/complete/building/complete_elephant_stable": "done_war",
+"interface/select/building/sel_farmstead": "sel_farmstead",
+"interface/complete/building/complete_farmstead": "done_small",
+"interface/select/building/sel_ffactri": "sel_mill",
+"interface/complete/building/complete_ffactri": "done_small",
+"interface/select/building/sel_field": "sel_field",
+"interface/complete/building/complete_field": "done_small",
+"interface/select/building/sel_forge": "sel_forge",
+"interface/complete/building/complete_forge": "done_small",
+"interface/select/building/sel_fortress": "sel_fortress",
+"interface/complete/building/complete_fortress": "done_war",
+"interface/complete/building/complete_gate": "done_war",
+"interface/select/building/sel_greek_theater": "sel_theatre",
+"interface/complete/building/complete_greek_theater": "done_large",
+"interface/select/building/sel_gymnasium": "sel_gymnasium",
+"interface/complete/building/complete_gymnasium": "done_large",
+"interface/select/building/sel_house": "sel_house",
+"interface/complete/building/complete_house": "done_small",
+"interface/select/building/sel_iber_monument": "sel_shrine",
+"interface/complete/building/complete_iber_monument": "done_holy",
+"interface/select/building/sel_kennel": "sel_kennel",
+"interface/complete/building/complete_kennel": "done_war",
+"interface/select/building/sel_library": "sel_library",
+"interface/complete/building/complete_library": "done_large",
+"interface/select/building/sel_market": "sel_market",
+"interface/complete/building/complete_market": "done_large",
+"interface/select/building/sel_range": "sel_tower",
+"interface/complete/building/complete_range": "done_war",
+"interface/select/building/sel_stable": "sel_stable",
+"interface/complete/building/complete_stable": "done_war",
+"interface/select/building/sel_storehouse": "sel_storehouse",
+"interface/complete/building/complete_storehouse": "done_small",
+"interface/select/building/sel_temple": "sel_temple",
+"interface/complete/building/complete_temple": "done_holy",
+"interface/select/building/sel_temple_10": "sel_temple",
+"interface/complete/building/complete_temple_10": "done_holy",
+"interface/select/building/sel_theater": "sel_theatre",
+"interface/complete/building/complete_theater": "done_large",
+"interface/select/building/sel_tholos": "sel_shrine",
+"interface/complete/building/complete_tholos": "done_large",
+"interface/select/building/sel_tower": "sel_tower",
+"interface/complete/building/complete_tower": "done_war",
+"interface/select/building/sel_universal": "sel_house",
+"interface/complete/building/complete_universal": "done_small",
+"interface/select/building/sel_wall": "sel_wall",
+"interface/complete/building/complete_wall": "done_small",
+"interface/select/building/sel_wonder": "sel_wonder",
+"interface/complete/building/complete_wonder": "done_wonder"
+},
+"kinds": [
+[
+"axeman",
+"sword_hit",
+"axe_hit"
+],
+[
+"maceman",
+"sword_hit",
+"mace_hit"
+],
+[
+"crossbow",
+"bow_shot",
+"crossbow_shot"
+],
+[
+"bolt",
+"volley",
+"bolt_shot"
+],
+[
+"polybolos",
+"volley",
+"bolt_shot"
+],
+[
+"scorpio",
+"volley",
+"bolt_shot"
+],
+[
+"slinger",
+"arrow_impact",
+"sling_impact"
+],
+[
+"champion",
+"step",
+"march"
+],
+[
+"hero",
+"step",
+"march"
+],
+[
+"elephant",
+"wheels",
+"elephant_step"
+],
+[
+"arsenal",
+"sel_barracks",
+"sel_arsenal"
+],
+[
+"palisade",
+"sel_wall",
+"sel_palisade"
+],
+[
+"ruins",
+"sel_house",
+"sel_ruins"
+],
+[
+"treasure",
+"sel_house",
+"sel_treasure"
+],
+[
+"bear",
+"lion",
+"bear"
+],
+[
+"wolf",
+"lion",
+"wolf"
+],
+[
+"crocodile",
+"lion",
+"crocodile"
+],
+[
+"hippopotamus",
+"lion",
+"hippo"
+],
+[
+"boar",
+"lion",
+"boar"
+],
+[
+"whale",
+"lion",
+"whale"
+]
+],
+"own": {
+"click": "ui_click",
+"open": "ui_open",
+"close": "ui_close",
+"denied": "ui_denied",
+"chat": "ui_chat",
+"called": "ui_called",
+"pause": "ui_pause",
+"flare": "ui_flare",
+"attacked": "alarm_attack",
+"attacked_gaia": "alarm_animal",
+"no_idle_unit": "ui_denied",
+"invalid_building_placement": "ui_denied",
+"placed": "placed",
+"researched": "researched",
+"new_age": "new_age",
+"treasure": "treasure",
+"tree_falls": "tree_falls",
+"heal": "heal",
+"packed": "pack",
+"unpacked": "unpack"
+}
+}

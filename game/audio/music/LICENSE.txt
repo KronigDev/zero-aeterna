@@ -1,0 +1,6 @@
+All .ogg files in this folder are the original soundtrack of 0 A.D.
+Copyright (C) Wildfire Games, http://www.wildfiregames.com/
+License: Creative Commons Attribution-Share Alike 3.0, http://creativecommons.org/licenses/by-sa/3.0/
+The files are unchanged.
+
+hellenic_peace_1.mp3 was created for Zero Aeterna with ElevenLabs Music v2.5.

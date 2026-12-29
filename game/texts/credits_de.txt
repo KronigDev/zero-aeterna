@@ -1,0 +1,19 @@
+[font_size=26][color=#f0c777]Zero Aeterna[/color][/font_size]
+Echtzeit-Strategie in der Welt der Antike. Programm, Modelle, Bilder und Oberfläche sind neu.
+
+[font_size=20][color=#f0c777]Das Vorbild[/color][/font_size]
+Spielweise, Völker, Einheiten, Gebäude, Technologien, Karten und Texte folgen [b]0 A.D.: Empires Ascendant[/b] von Wildfire Games und Hunderten Freiwilligen. Ohne ihre Arbeit aus mehr als zwanzig Jahren gäbe es dieses Spiel nicht.
+Spieldaten: GNU GPL Version 2 oder neuer. [url]https://play0ad.com[/url]
+
+[font_size=20][color=#f0c777]Musik[/color][/font_size]
+Die Musik des Vorbilds von Omri Lahav und den Musikern von 0 A.D., © Wildfire Games, Lizenz CC BY-SA 3.0. [url]https://creativecommons.org/licenses/by-sa/3.0/[/url]
+Weitere Stücke, Geräusche und Stimmen entstanden mit ElevenLabs.
+
+[font_size=20][color=#f0c777]Bilder und Schriften[/color][/font_size]
+Formen vieler Zeichen: [b]game-icons.net[/b] von Lorc, Delapouite, Skoll und anderen, Lizenz CC BY 3.0, neu gestaltet als Reliefs aus Bronze und Gold. [url]https://creativecommons.org/licenses/by/3.0/[/url]
+Schriften: Alegreya und Alegreya Sans von Juan Pablo del Peral (Huerta Tipográfica), Cinzel von Natanael Gama, SIL Open Font License 1.1.
+
+[font_size=20][color=#f0c777]Werkzeuge[/color][/font_size]
+Godot Engine (MIT), Rust (MIT und Apache 2.0), godot-rust (MPL 2.0), Blender (GPL).
+
+Zero Aeterna ist freie Software unter der GNU General Public License, Version 2 oder neuer.

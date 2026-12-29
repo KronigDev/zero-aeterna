@@ -1,0 +1,14 @@
+{
+	"settings" : {
+		"Name" : "Fair Mainland",
+		"Script" : "fair_mainland.js",
+		"Description" : "Like Mainland, but everything lies equally far away from every player: forests, mines, berries, game and hills.",
+		"Preview" : "fair_mainland.png",
+		"Keywords": ["multiplayer"],
+		"SupportedBiomes": "generic/",
+		"CircularMap" : true,
+		"PlayerPlacements": [
+			"circle"
+		]
+	}
+}

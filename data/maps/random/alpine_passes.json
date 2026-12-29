@@ -1,0 +1,10 @@
+{
+	"settings" : {
+		"Name" : "Alpine Passes",
+		"Script" : "alpine_passes.js",
+		"Description" : "Every player lives in a valley between high peaks. Narrow passes lead to the neighbours, and all valleys meet at a lake in the middle.",
+		"Preview" : "alpine_passes.png",
+		"CircularMap" : true,
+		"SupportedBiomes": "alpine/"
+	}
+}

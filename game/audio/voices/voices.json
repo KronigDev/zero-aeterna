@@ -1,0 +1,1382 @@
+{
+"greek": {
+"male": [
+{
+"select": [
+"greek_george_select_1.wav",
+"greek_george_select_2.wav",
+"greek_george_select_3.wav"
+],
+"walk": [
+"greek_george_walk_1.wav",
+"greek_george_walk_2.wav",
+"greek_george_walk_3.wav"
+],
+"attack": [
+"greek_george_attack_1.wav",
+"greek_george_attack_2.wav",
+"greek_george_attack_3.wav"
+],
+"gather": [
+"greek_george_gather_1.wav",
+"greek_george_gather_2.wav"
+],
+"build": [
+"greek_george_build_1.wav"
+],
+"repair": [
+"greek_george_repair_1.wav"
+],
+"garrison": [
+"greek_george_garrison_1.wav"
+],
+"heal": [
+"greek_george_heal_1.wav"
+],
+"trade": [
+"greek_george_trade_1.wav"
+],
+"treasure": [
+"greek_george_treasure_1.wav"
+]
+},
+{
+"select": [
+"greek_charlie_select_1.wav",
+"greek_charlie_select_2.wav",
+"greek_charlie_select_3.wav"
+],
+"walk": [
+"greek_charlie_walk_1.wav",
+"greek_charlie_walk_2.wav",
+"greek_charlie_walk_3.wav"
+],
+"attack": [
+"greek_charlie_attack_1.wav",
+"greek_charlie_attack_2.wav",
+"greek_charlie_attack_3.wav"
+],
+"gather": [
+"greek_charlie_gather_1.wav",
+"greek_charlie_gather_2.wav"
+],
+"build": [
+"greek_charlie_build_1.wav"
+],
+"repair": [
+"greek_charlie_repair_1.wav"
+],
+"garrison": [
+"greek_charlie_garrison_1.wav"
+],
+"heal": [
+"greek_charlie_heal_1.wav"
+],
+"trade": [
+"greek_charlie_trade_1.wav"
+],
+"treasure": [
+"greek_charlie_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"greek_alice_select_1.wav",
+"greek_alice_select_2.wav",
+"greek_alice_select_3.wav"
+],
+"walk": [
+"greek_alice_walk_1.wav",
+"greek_alice_walk_2.wav",
+"greek_alice_walk_3.wav"
+],
+"attack": [
+"greek_alice_attack_1.wav",
+"greek_alice_attack_2.wav",
+"greek_alice_attack_3.wav"
+],
+"gather": [
+"greek_alice_gather_1.wav",
+"greek_alice_gather_2.wav"
+],
+"build": [
+"greek_alice_build_1.wav"
+],
+"repair": [
+"greek_alice_repair_1.wav"
+],
+"garrison": [
+"greek_alice_garrison_1.wav"
+],
+"heal": [
+"greek_alice_heal_1.wav"
+],
+"trade": [
+"greek_alice_trade_1.wav"
+],
+"treasure": [
+"greek_alice_treasure_1.wav"
+]
+}
+],
+"cries": {
+"athen": [
+"greek_cry_athen_1.wav"
+],
+"spart": [
+"greek_cry_spart_1.wav"
+],
+"mace": [
+"greek_cry_mace_1.wav"
+],
+"ptol": [
+"greek_cry_ptol_1.wav"
+],
+"sele": [
+"greek_cry_sele_1.wav"
+]
+}
+},
+"latin": {
+"male": [
+{
+"select": [
+"latin_harry_select_1.wav",
+"latin_harry_select_2.wav",
+"latin_harry_select_3.wav"
+],
+"walk": [
+"latin_harry_walk_1.wav",
+"latin_harry_walk_2.wav",
+"latin_harry_walk_3.wav"
+],
+"attack": [
+"latin_harry_attack_1.wav",
+"latin_harry_attack_2.wav",
+"latin_harry_attack_3.wav"
+],
+"gather": [
+"latin_harry_gather_1.wav",
+"latin_harry_gather_2.wav"
+],
+"build": [
+"latin_harry_build_1.wav"
+],
+"repair": [
+"latin_harry_repair_1.wav"
+],
+"garrison": [
+"latin_harry_garrison_1.wav"
+],
+"heal": [
+"latin_harry_heal_1.wav"
+],
+"trade": [
+"latin_harry_trade_1.wav"
+],
+"treasure": [
+"latin_harry_treasure_1.wav"
+]
+},
+{
+"select": [
+"latin_daniel_select_1.wav",
+"latin_daniel_select_2.wav",
+"latin_daniel_select_3.wav"
+],
+"walk": [
+"latin_daniel_walk_1.wav",
+"latin_daniel_walk_2.wav",
+"latin_daniel_walk_3.wav"
+],
+"attack": [
+"latin_daniel_attack_1.wav",
+"latin_daniel_attack_2.wav",
+"latin_daniel_attack_3.wav"
+],
+"gather": [
+"latin_daniel_gather_1.wav",
+"latin_daniel_gather_2.wav"
+],
+"build": [
+"latin_daniel_build_1.wav"
+],
+"repair": [
+"latin_daniel_repair_1.wav"
+],
+"garrison": [
+"latin_daniel_garrison_1.wav"
+],
+"heal": [
+"latin_daniel_heal_1.wav"
+],
+"trade": [
+"latin_daniel_trade_1.wav"
+],
+"treasure": [
+"latin_daniel_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"latin_matilda_select_1.wav",
+"latin_matilda_select_2.wav",
+"latin_matilda_select_3.wav"
+],
+"walk": [
+"latin_matilda_walk_1.wav",
+"latin_matilda_walk_2.wav",
+"latin_matilda_walk_3.wav"
+],
+"attack": [
+"latin_matilda_attack_1.wav",
+"latin_matilda_attack_2.wav",
+"latin_matilda_attack_3.wav"
+],
+"gather": [
+"latin_matilda_gather_1.wav",
+"latin_matilda_gather_2.wav"
+],
+"build": [
+"latin_matilda_build_1.wav"
+],
+"repair": [
+"latin_matilda_repair_1.wav"
+],
+"garrison": [
+"latin_matilda_garrison_1.wav"
+],
+"heal": [
+"latin_matilda_heal_1.wav"
+],
+"trade": [
+"latin_matilda_trade_1.wav"
+],
+"treasure": [
+"latin_matilda_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"punic": {
+"male": [
+{
+"select": [
+"punic_eric_select_1.wav",
+"punic_eric_select_2.wav",
+"punic_eric_select_3.wav"
+],
+"walk": [
+"punic_eric_walk_1.wav",
+"punic_eric_walk_2.wav",
+"punic_eric_walk_3.wav"
+],
+"attack": [
+"punic_eric_attack_1.wav",
+"punic_eric_attack_2.wav",
+"punic_eric_attack_3.wav"
+],
+"gather": [
+"punic_eric_gather_1.wav",
+"punic_eric_gather_2.wav"
+],
+"build": [
+"punic_eric_build_1.wav"
+],
+"repair": [
+"punic_eric_repair_1.wav"
+],
+"garrison": [
+"punic_eric_garrison_1.wav"
+],
+"heal": [
+"punic_eric_heal_1.wav"
+],
+"trade": [
+"punic_eric_trade_1.wav"
+],
+"treasure": [
+"punic_eric_treasure_1.wav"
+]
+},
+{
+"select": [
+"punic_callum_select_1.wav",
+"punic_callum_select_2.wav",
+"punic_callum_select_3.wav"
+],
+"walk": [
+"punic_callum_walk_1.wav",
+"punic_callum_walk_2.wav",
+"punic_callum_walk_3.wav"
+],
+"attack": [
+"punic_callum_attack_1.wav",
+"punic_callum_attack_2.wav",
+"punic_callum_attack_3.wav"
+],
+"gather": [
+"punic_callum_gather_1.wav",
+"punic_callum_gather_2.wav"
+],
+"build": [
+"punic_callum_build_1.wav"
+],
+"repair": [
+"punic_callum_repair_1.wav"
+],
+"garrison": [
+"punic_callum_garrison_1.wav"
+],
+"heal": [
+"punic_callum_heal_1.wav"
+],
+"trade": [
+"punic_callum_trade_1.wav"
+],
+"treasure": [
+"punic_callum_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"punic_sarah_select_1.wav",
+"punic_sarah_select_2.wav",
+"punic_sarah_select_3.wav"
+],
+"walk": [
+"punic_sarah_walk_1.wav",
+"punic_sarah_walk_2.wav",
+"punic_sarah_walk_3.wav"
+],
+"attack": [
+"punic_sarah_attack_1.wav",
+"punic_sarah_attack_2.wav",
+"punic_sarah_attack_3.wav"
+],
+"gather": [
+"punic_sarah_gather_1.wav",
+"punic_sarah_gather_2.wav"
+],
+"build": [
+"punic_sarah_build_1.wav"
+],
+"repair": [
+"punic_sarah_repair_1.wav"
+],
+"garrison": [
+"punic_sarah_garrison_1.wav"
+],
+"heal": [
+"punic_sarah_heal_1.wav"
+],
+"trade": [
+"punic_sarah_trade_1.wav"
+],
+"treasure": [
+"punic_sarah_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"gaulish": {
+"male": [
+{
+"select": [
+"gaulish_adam_select_1.wav",
+"gaulish_adam_select_2.wav",
+"gaulish_adam_select_3.wav"
+],
+"walk": [
+"gaulish_adam_walk_1.wav",
+"gaulish_adam_walk_2.wav",
+"gaulish_adam_walk_3.wav"
+],
+"attack": [
+"gaulish_adam_attack_1.wav",
+"gaulish_adam_attack_2.wav",
+"gaulish_adam_attack_3.wav"
+],
+"gather": [
+"gaulish_adam_gather_1.wav",
+"gaulish_adam_gather_2.wav"
+],
+"build": [
+"gaulish_adam_build_1.wav"
+],
+"repair": [
+"gaulish_adam_repair_1.wav"
+],
+"garrison": [
+"gaulish_adam_garrison_1.wav"
+],
+"heal": [
+"gaulish_adam_heal_1.wav"
+],
+"trade": [
+"gaulish_adam_trade_1.wav"
+],
+"treasure": [
+"gaulish_adam_treasure_1.wav"
+]
+},
+{
+"select": [
+"gaulish_chris_select_1.wav",
+"gaulish_chris_select_2.wav",
+"gaulish_chris_select_3.wav"
+],
+"walk": [
+"gaulish_chris_walk_1.wav",
+"gaulish_chris_walk_2.wav",
+"gaulish_chris_walk_3.wav"
+],
+"attack": [
+"gaulish_chris_attack_1.wav",
+"gaulish_chris_attack_2.wav",
+"gaulish_chris_attack_3.wav"
+],
+"gather": [
+"gaulish_chris_gather_1.wav",
+"gaulish_chris_gather_2.wav"
+],
+"build": [
+"gaulish_chris_build_1.wav"
+],
+"repair": [
+"gaulish_chris_repair_1.wav"
+],
+"garrison": [
+"gaulish_chris_garrison_1.wav"
+],
+"heal": [
+"gaulish_chris_heal_1.wav"
+],
+"trade": [
+"gaulish_chris_trade_1.wav"
+],
+"treasure": [
+"gaulish_chris_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"gaulish_laura_select_1.wav",
+"gaulish_laura_select_2.wav",
+"gaulish_laura_select_3.wav"
+],
+"walk": [
+"gaulish_laura_walk_1.wav",
+"gaulish_laura_walk_2.wav",
+"gaulish_laura_walk_3.wav"
+],
+"attack": [
+"gaulish_laura_attack_1.wav",
+"gaulish_laura_attack_2.wav",
+"gaulish_laura_attack_3.wav"
+],
+"gather": [
+"gaulish_laura_gather_1.wav",
+"gaulish_laura_gather_2.wav"
+],
+"build": [
+"gaulish_laura_build_1.wav"
+],
+"repair": [
+"gaulish_laura_repair_1.wav"
+],
+"garrison": [
+"gaulish_laura_garrison_1.wav"
+],
+"heal": [
+"gaulish_laura_heal_1.wav"
+],
+"trade": [
+"gaulish_laura_trade_1.wav"
+],
+"treasure": [
+"gaulish_laura_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"brythonic": {
+"male": [
+{
+"select": [
+"brythonic_roger_select_1.wav",
+"brythonic_roger_select_2.wav",
+"brythonic_roger_select_3.wav"
+],
+"walk": [
+"brythonic_roger_walk_1.wav",
+"brythonic_roger_walk_2.wav",
+"brythonic_roger_walk_3.wav"
+],
+"attack": [
+"brythonic_roger_attack_1.wav",
+"brythonic_roger_attack_2.wav",
+"brythonic_roger_attack_3.wav"
+],
+"gather": [
+"brythonic_roger_gather_1.wav",
+"brythonic_roger_gather_2.wav"
+],
+"build": [
+"brythonic_roger_build_1.wav"
+],
+"repair": [
+"brythonic_roger_repair_1.wav"
+],
+"garrison": [
+"brythonic_roger_garrison_1.wav"
+],
+"heal": [
+"brythonic_roger_heal_1.wav"
+],
+"trade": [
+"brythonic_roger_trade_1.wav"
+],
+"treasure": [
+"brythonic_roger_treasure_1.wav"
+]
+},
+{
+"select": [
+"brythonic_liam_select_1.wav",
+"brythonic_liam_select_2.wav",
+"brythonic_liam_select_3.wav"
+],
+"walk": [
+"brythonic_liam_walk_1.wav",
+"brythonic_liam_walk_2.wav",
+"brythonic_liam_walk_3.wav"
+],
+"attack": [
+"brythonic_liam_attack_1.wav",
+"brythonic_liam_attack_2.wav",
+"brythonic_liam_attack_3.wav"
+],
+"gather": [
+"brythonic_liam_gather_1.wav",
+"brythonic_liam_gather_2.wav"
+],
+"build": [
+"brythonic_liam_build_1.wav"
+],
+"repair": [
+"brythonic_liam_repair_1.wav"
+],
+"garrison": [
+"brythonic_liam_garrison_1.wav"
+],
+"heal": [
+"brythonic_liam_heal_1.wav"
+],
+"trade": [
+"brythonic_liam_trade_1.wav"
+],
+"treasure": [
+"brythonic_liam_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"brythonic_lily_select_1.wav",
+"brythonic_lily_select_2.wav",
+"brythonic_lily_select_3.wav"
+],
+"walk": [
+"brythonic_lily_walk_1.wav",
+"brythonic_lily_walk_2.wav",
+"brythonic_lily_walk_3.wav"
+],
+"attack": [
+"brythonic_lily_attack_1.wav",
+"brythonic_lily_attack_2.wav",
+"brythonic_lily_attack_3.wav"
+],
+"gather": [
+"brythonic_lily_gather_1.wav",
+"brythonic_lily_gather_2.wav"
+],
+"build": [
+"brythonic_lily_build_1.wav"
+],
+"repair": [
+"brythonic_lily_repair_1.wav"
+],
+"garrison": [
+"brythonic_lily_garrison_1.wav"
+],
+"heal": [
+"brythonic_lily_heal_1.wav"
+],
+"trade": [
+"brythonic_lily_trade_1.wav"
+],
+"treasure": [
+"brythonic_lily_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"iberian": {
+"male": [
+{
+"select": [
+"iberian_will_select_1.wav",
+"iberian_will_select_2.wav",
+"iberian_will_select_3.wav"
+],
+"walk": [
+"iberian_will_walk_1.wav",
+"iberian_will_walk_2.wav",
+"iberian_will_walk_3.wav"
+],
+"attack": [
+"iberian_will_attack_1.wav",
+"iberian_will_attack_2.wav",
+"iberian_will_attack_3.wav"
+],
+"gather": [
+"iberian_will_gather_1.wav",
+"iberian_will_gather_2.wav"
+],
+"build": [
+"iberian_will_build_1.wav"
+],
+"repair": [
+"iberian_will_repair_1.wav"
+],
+"garrison": [
+"iberian_will_garrison_1.wav"
+],
+"heal": [
+"iberian_will_heal_1.wav"
+],
+"trade": [
+"iberian_will_trade_1.wav"
+],
+"treasure": [
+"iberian_will_treasure_1.wav"
+]
+},
+{
+"select": [
+"iberian_brian_select_1.wav",
+"iberian_brian_select_2.wav",
+"iberian_brian_select_3.wav"
+],
+"walk": [
+"iberian_brian_walk_1.wav",
+"iberian_brian_walk_2.wav",
+"iberian_brian_walk_3.wav"
+],
+"attack": [
+"iberian_brian_attack_1.wav",
+"iberian_brian_attack_2.wav",
+"iberian_brian_attack_3.wav"
+],
+"gather": [
+"iberian_brian_gather_1.wav",
+"iberian_brian_gather_2.wav"
+],
+"build": [
+"iberian_brian_build_1.wav"
+],
+"repair": [
+"iberian_brian_repair_1.wav"
+],
+"garrison": [
+"iberian_brian_garrison_1.wav"
+],
+"heal": [
+"iberian_brian_heal_1.wav"
+],
+"trade": [
+"iberian_brian_trade_1.wav"
+],
+"treasure": [
+"iberian_brian_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"iberian_jessica_select_1.wav",
+"iberian_jessica_select_2.wav",
+"iberian_jessica_select_3.wav"
+],
+"walk": [
+"iberian_jessica_walk_1.wav",
+"iberian_jessica_walk_2.wav",
+"iberian_jessica_walk_3.wav"
+],
+"attack": [
+"iberian_jessica_attack_1.wav",
+"iberian_jessica_attack_2.wav",
+"iberian_jessica_attack_3.wav"
+],
+"gather": [
+"iberian_jessica_gather_1.wav",
+"iberian_jessica_gather_2.wav"
+],
+"build": [
+"iberian_jessica_build_1.wav"
+],
+"repair": [
+"iberian_jessica_repair_1.wav"
+],
+"garrison": [
+"iberian_jessica_garrison_1.wav"
+],
+"heal": [
+"iberian_jessica_heal_1.wav"
+],
+"trade": [
+"iberian_jessica_trade_1.wav"
+],
+"treasure": [
+"iberian_jessica_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"persian": {
+"male": [
+{
+"select": [
+"persian_callum_select_1.wav",
+"persian_callum_select_2.wav",
+"persian_callum_select_3.wav"
+],
+"walk": [
+"persian_callum_walk_1.wav",
+"persian_callum_walk_2.wav",
+"persian_callum_walk_3.wav"
+],
+"attack": [
+"persian_callum_attack_1.wav",
+"persian_callum_attack_2.wav",
+"persian_callum_attack_3.wav"
+],
+"gather": [
+"persian_callum_gather_1.wav",
+"persian_callum_gather_2.wav"
+],
+"build": [
+"persian_callum_build_1.wav"
+],
+"repair": [
+"persian_callum_repair_1.wav"
+],
+"garrison": [
+"persian_callum_garrison_1.wav"
+],
+"heal": [
+"persian_callum_heal_1.wav"
+],
+"trade": [
+"persian_callum_trade_1.wav"
+],
+"treasure": [
+"persian_callum_treasure_1.wav"
+]
+},
+{
+"select": [
+"persian_bill_select_1.wav",
+"persian_bill_select_2.wav",
+"persian_bill_select_3.wav"
+],
+"walk": [
+"persian_bill_walk_1.wav",
+"persian_bill_walk_2.wav",
+"persian_bill_walk_3.wav"
+],
+"attack": [
+"persian_bill_attack_1.wav",
+"persian_bill_attack_2.wav",
+"persian_bill_attack_3.wav"
+],
+"gather": [
+"persian_bill_gather_1.wav",
+"persian_bill_gather_2.wav"
+],
+"build": [
+"persian_bill_build_1.wav"
+],
+"repair": [
+"persian_bill_repair_1.wav"
+],
+"garrison": [
+"persian_bill_garrison_1.wav"
+],
+"heal": [
+"persian_bill_heal_1.wav"
+],
+"trade": [
+"persian_bill_trade_1.wav"
+],
+"treasure": [
+"persian_bill_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"persian_bella_select_1.wav",
+"persian_bella_select_2.wav",
+"persian_bella_select_3.wav"
+],
+"walk": [
+"persian_bella_walk_1.wav",
+"persian_bella_walk_2.wav",
+"persian_bella_walk_3.wav"
+],
+"attack": [
+"persian_bella_attack_1.wav",
+"persian_bella_attack_2.wav",
+"persian_bella_attack_3.wav"
+],
+"gather": [
+"persian_bella_gather_1.wav",
+"persian_bella_gather_2.wav"
+],
+"build": [
+"persian_bella_build_1.wav"
+],
+"repair": [
+"persian_bella_repair_1.wav"
+],
+"garrison": [
+"persian_bella_garrison_1.wav"
+],
+"heal": [
+"persian_bella_heal_1.wav"
+],
+"trade": [
+"persian_bella_trade_1.wav"
+],
+"treasure": [
+"persian_bella_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"sanskrit": {
+"male": [
+{
+"select": [
+"sanskrit_eric_select_1.wav",
+"sanskrit_eric_select_2.wav",
+"sanskrit_eric_select_3.wav"
+],
+"walk": [
+"sanskrit_eric_walk_1.wav",
+"sanskrit_eric_walk_2.wav",
+"sanskrit_eric_walk_3.wav"
+],
+"attack": [
+"sanskrit_eric_attack_1.wav",
+"sanskrit_eric_attack_2.wav",
+"sanskrit_eric_attack_3.wav"
+],
+"gather": [
+"sanskrit_eric_gather_1.wav",
+"sanskrit_eric_gather_2.wav"
+],
+"build": [
+"sanskrit_eric_build_1.wav"
+],
+"repair": [
+"sanskrit_eric_repair_1.wav"
+],
+"garrison": [
+"sanskrit_eric_garrison_1.wav"
+],
+"heal": [
+"sanskrit_eric_heal_1.wav"
+],
+"trade": [
+"sanskrit_eric_trade_1.wav"
+],
+"treasure": [
+"sanskrit_eric_treasure_1.wav"
+]
+},
+{
+"select": [
+"sanskrit_george_select_1.wav",
+"sanskrit_george_select_2.wav",
+"sanskrit_george_select_3.wav"
+],
+"walk": [
+"sanskrit_george_walk_1.wav",
+"sanskrit_george_walk_2.wav",
+"sanskrit_george_walk_3.wav"
+],
+"attack": [
+"sanskrit_george_attack_1.wav",
+"sanskrit_george_attack_2.wav",
+"sanskrit_george_attack_3.wav"
+],
+"gather": [
+"sanskrit_george_gather_1.wav",
+"sanskrit_george_gather_2.wav"
+],
+"build": [
+"sanskrit_george_build_1.wav"
+],
+"repair": [
+"sanskrit_george_repair_1.wav"
+],
+"garrison": [
+"sanskrit_george_garrison_1.wav"
+],
+"heal": [
+"sanskrit_george_heal_1.wav"
+],
+"trade": [
+"sanskrit_george_trade_1.wav"
+],
+"treasure": [
+"sanskrit_george_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"sanskrit_sarah_select_1.wav",
+"sanskrit_sarah_select_2.wav",
+"sanskrit_sarah_select_3.wav"
+],
+"walk": [
+"sanskrit_sarah_walk_1.wav",
+"sanskrit_sarah_walk_2.wav",
+"sanskrit_sarah_walk_3.wav"
+],
+"attack": [
+"sanskrit_sarah_attack_1.wav",
+"sanskrit_sarah_attack_2.wav",
+"sanskrit_sarah_attack_3.wav"
+],
+"gather": [
+"sanskrit_sarah_gather_1.wav",
+"sanskrit_sarah_gather_2.wav"
+],
+"build": [
+"sanskrit_sarah_build_1.wav"
+],
+"repair": [
+"sanskrit_sarah_repair_1.wav"
+],
+"garrison": [
+"sanskrit_sarah_garrison_1.wav"
+],
+"heal": [
+"sanskrit_sarah_heal_1.wav"
+],
+"trade": [
+"sanskrit_sarah_trade_1.wav"
+],
+"treasure": [
+"sanskrit_sarah_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"egyptian": {
+"male": [
+{
+"select": [
+"egyptian_brian_select_1.wav",
+"egyptian_brian_select_2.wav",
+"egyptian_brian_select_3.wav"
+],
+"walk": [
+"egyptian_brian_walk_1.wav",
+"egyptian_brian_walk_2.wav",
+"egyptian_brian_walk_3.wav"
+],
+"attack": [
+"egyptian_brian_attack_1.wav",
+"egyptian_brian_attack_2.wav",
+"egyptian_brian_attack_3.wav"
+],
+"gather": [
+"egyptian_brian_gather_1.wav",
+"egyptian_brian_gather_2.wav"
+],
+"build": [
+"egyptian_brian_build_1.wav"
+],
+"repair": [
+"egyptian_brian_repair_1.wav"
+],
+"garrison": [
+"egyptian_brian_garrison_1.wav"
+],
+"heal": [
+"egyptian_brian_heal_1.wav"
+],
+"trade": [
+"egyptian_brian_trade_1.wav"
+],
+"treasure": [
+"egyptian_brian_treasure_1.wav"
+]
+},
+{
+"select": [
+"egyptian_charlie_select_1.wav",
+"egyptian_charlie_select_2.wav",
+"egyptian_charlie_select_3.wav"
+],
+"walk": [
+"egyptian_charlie_walk_1.wav",
+"egyptian_charlie_walk_2.wav",
+"egyptian_charlie_walk_3.wav"
+],
+"attack": [
+"egyptian_charlie_attack_1.wav",
+"egyptian_charlie_attack_2.wav",
+"egyptian_charlie_attack_3.wav"
+],
+"gather": [
+"egyptian_charlie_gather_1.wav",
+"egyptian_charlie_gather_2.wav"
+],
+"build": [
+"egyptian_charlie_build_1.wav"
+],
+"repair": [
+"egyptian_charlie_repair_1.wav"
+],
+"garrison": [
+"egyptian_charlie_garrison_1.wav"
+],
+"heal": [
+"egyptian_charlie_heal_1.wav"
+],
+"trade": [
+"egyptian_charlie_trade_1.wav"
+],
+"treasure": [
+"egyptian_charlie_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"egyptian_alice_select_1.wav",
+"egyptian_alice_select_2.wav",
+"egyptian_alice_select_3.wav"
+],
+"walk": [
+"egyptian_alice_walk_1.wav",
+"egyptian_alice_walk_2.wav",
+"egyptian_alice_walk_3.wav"
+],
+"attack": [
+"egyptian_alice_attack_1.wav",
+"egyptian_alice_attack_2.wav",
+"egyptian_alice_attack_3.wav"
+],
+"gather": [
+"egyptian_alice_gather_1.wav",
+"egyptian_alice_gather_2.wav"
+],
+"build": [
+"egyptian_alice_build_1.wav"
+],
+"repair": [
+"egyptian_alice_repair_1.wav"
+],
+"garrison": [
+"egyptian_alice_garrison_1.wav"
+],
+"heal": [
+"egyptian_alice_heal_1.wav"
+],
+"trade": [
+"egyptian_alice_trade_1.wav"
+],
+"treasure": [
+"egyptian_alice_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"germanic": {
+"male": [
+{
+"select": [
+"germanic_harry_select_1.wav",
+"germanic_harry_select_2.wav",
+"germanic_harry_select_3.wav"
+],
+"walk": [
+"germanic_harry_walk_1.wav",
+"germanic_harry_walk_2.wav",
+"germanic_harry_walk_3.wav"
+],
+"attack": [
+"germanic_harry_attack_1.wav",
+"germanic_harry_attack_2.wav",
+"germanic_harry_attack_3.wav"
+],
+"gather": [
+"germanic_harry_gather_1.wav",
+"germanic_harry_gather_2.wav"
+],
+"build": [
+"germanic_harry_build_1.wav"
+],
+"repair": [
+"germanic_harry_repair_1.wav"
+],
+"garrison": [
+"germanic_harry_garrison_1.wav"
+],
+"heal": [
+"germanic_harry_heal_1.wav"
+],
+"trade": [
+"germanic_harry_trade_1.wav"
+],
+"treasure": [
+"germanic_harry_treasure_1.wav"
+]
+},
+{
+"select": [
+"germanic_daniel_select_1.wav",
+"germanic_daniel_select_2.wav",
+"germanic_daniel_select_3.wav"
+],
+"walk": [
+"germanic_daniel_walk_1.wav",
+"germanic_daniel_walk_2.wav",
+"germanic_daniel_walk_3.wav"
+],
+"attack": [
+"germanic_daniel_attack_1.wav",
+"germanic_daniel_attack_2.wav",
+"germanic_daniel_attack_3.wav"
+],
+"gather": [
+"germanic_daniel_gather_1.wav",
+"germanic_daniel_gather_2.wav"
+],
+"build": [
+"germanic_daniel_build_1.wav"
+],
+"repair": [
+"germanic_daniel_repair_1.wav"
+],
+"garrison": [
+"germanic_daniel_garrison_1.wav"
+],
+"heal": [
+"germanic_daniel_heal_1.wav"
+],
+"trade": [
+"germanic_daniel_trade_1.wav"
+],
+"treasure": [
+"germanic_daniel_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"germanic_laura_select_1.wav",
+"germanic_laura_select_2.wav",
+"germanic_laura_select_3.wav"
+],
+"walk": [
+"germanic_laura_walk_1.wav",
+"germanic_laura_walk_2.wav",
+"germanic_laura_walk_3.wav"
+],
+"attack": [
+"germanic_laura_attack_1.wav",
+"germanic_laura_attack_2.wav",
+"germanic_laura_attack_3.wav"
+],
+"gather": [
+"germanic_laura_gather_1.wav",
+"germanic_laura_gather_2.wav"
+],
+"build": [
+"germanic_laura_build_1.wav"
+],
+"repair": [
+"germanic_laura_repair_1.wav"
+],
+"garrison": [
+"germanic_laura_garrison_1.wav"
+],
+"heal": [
+"germanic_laura_heal_1.wav"
+],
+"trade": [
+"germanic_laura_trade_1.wav"
+],
+"treasure": [
+"germanic_laura_treasure_1.wav"
+]
+}
+],
+"cries": {}
+},
+"chinese": {
+"male": [
+{
+"select": [
+"chinese_adam_select_1.wav",
+"chinese_adam_select_2.wav",
+"chinese_adam_select_3.wav"
+],
+"walk": [
+"chinese_adam_walk_1.wav",
+"chinese_adam_walk_2.wav",
+"chinese_adam_walk_3.wav"
+],
+"attack": [
+"chinese_adam_attack_1.wav",
+"chinese_adam_attack_2.wav",
+"chinese_adam_attack_3.wav"
+],
+"gather": [
+"chinese_adam_gather_1.wav",
+"chinese_adam_gather_2.wav"
+],
+"build": [
+"chinese_adam_build_1.wav"
+],
+"repair": [
+"chinese_adam_repair_1.wav"
+],
+"garrison": [
+"chinese_adam_garrison_1.wav"
+],
+"heal": [
+"chinese_adam_heal_1.wav"
+],
+"trade": [
+"chinese_adam_trade_1.wav"
+],
+"treasure": [
+"chinese_adam_treasure_1.wav"
+]
+},
+{
+"select": [
+"chinese_liam_select_1.wav",
+"chinese_liam_select_2.wav",
+"chinese_liam_select_3.wav"
+],
+"walk": [
+"chinese_liam_walk_1.wav",
+"chinese_liam_walk_2.wav",
+"chinese_liam_walk_3.wav"
+],
+"attack": [
+"chinese_liam_attack_1.wav",
+"chinese_liam_attack_2.wav",
+"chinese_liam_attack_3.wav"
+],
+"gather": [
+"chinese_liam_gather_1.wav",
+"chinese_liam_gather_2.wav"
+],
+"build": [
+"chinese_liam_build_1.wav"
+],
+"repair": [
+"chinese_liam_repair_1.wav"
+],
+"garrison": [
+"chinese_liam_garrison_1.wav"
+],
+"heal": [
+"chinese_liam_heal_1.wav"
+],
+"trade": [
+"chinese_liam_trade_1.wav"
+],
+"treasure": [
+"chinese_liam_treasure_1.wav"
+]
+}
+],
+"female": [
+{
+"select": [
+"chinese_jessica_select_1.wav",
+"chinese_jessica_select_2.wav",
+"chinese_jessica_select_3.wav"
+],
+"walk": [
+"chinese_jessica_walk_1.wav",
+"chinese_jessica_walk_2.wav",
+"chinese_jessica_walk_3.wav"
+],
+"attack": [
+"chinese_jessica_attack_1.wav",
+"chinese_jessica_attack_2.wav",
+"chinese_jessica_attack_3.wav"
+],
+"gather": [
+"chinese_jessica_gather_1.wav",
+"chinese_jessica_gather_2.wav"
+],
+"build": [
+"chinese_jessica_build_1.wav"
+],
+"repair": [
+"chinese_jessica_repair_1.wav"
+],
+"garrison": [
+"chinese_jessica_garrison_1.wav"
+],
+"heal": [
+"chinese_jessica_heal_1.wav"
+],
+"trade": [
+"chinese_jessica_trade_1.wav"
+],
+"treasure": [
+"chinese_jessica_treasure_1.wav"
+]
+}
+],
+"cries": {}
+}
+}

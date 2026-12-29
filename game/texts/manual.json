@@ -1,0 +1,1170 @@
+{
+	"en": [
+		{
+			"title": "Welcome",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Thank you for playing Zero Aeterna! This page gives a brief overview of the features of the game."
+				}
+			]
+		},
+		{
+			"title": "Graphics settings",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "You can switch between fullscreen and windowed mode by pressing %hotkey:togglefullscreen%. In windowed mode, you can resize the window. If the game runs too slowly, you can change some settings in the options window: try disabling the “High-quality water effects” and “Shadows” options."
+				}
+			]
+		},
+		{
+			"title": "Playing the game",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "The controls and gameplay should be familiar to players of traditional real-time strategy (RTS) games."
+				},
+				{
+					"type": "text",
+					"text": "Basic controls (by default):"
+				},
+				{
+					"type": "list",
+					"items": [
+						"Left-click to select units",
+						"Left-click-and-drag to select groups of units",
+						"Right-click to order units to the target",
+						"Arrow keys or WASD keys to move the camera",
+						"Ctrl + arrow keys, or shift + mouse wheel, to rotate the camera",
+						"Mouse wheel, or %hotkey:camera.zoom.in% and %hotkey:camera.zoom.out%, to zoom"
+					]
+				}
+			]
+		},
+		{
+			"title": "Modes",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "The main menu gives access to two game modes:"
+				},
+				{
+					"type": "terms",
+					"items": [
+						{
+							"term": "Single-player",
+							"text": "Play a sandbox game or against one or more computer players (AI). The default AI is called Petra."
+						},
+						{
+							"term": "Multiplayer",
+							"text": "Play against human opponents over the network."
+						}
+					]
+				},
+				{
+					"type": "text",
+					"text": "To set up a multiplayer game, one player must select the “Host game” option. Other players can then select “Join game” and enter the host's IP address."
+				}
+			]
+		},
+		{
+			"title": "Game setup",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "In a multiplayer game, only the host can alter the game setup options."
+				},
+				{
+					"type": "text",
+					"text": "First, select what type of map you want to play:"
+				},
+				{
+					"type": "terms",
+					"items": [
+						{
+							"term": "Random map",
+							"text": "A map created automatically from a script"
+						},
+						{
+							"term": "Scenario map",
+							"text": "A map created by map designers and with fixed civilizations"
+						},
+						{
+							"term": "Skirmish map",
+							"text": "A map created by map designers but where the civilizations can be chosen"
+						}
+					]
+				},
+				{
+					"type": "text",
+					"text": "Then the maps can be further filtered. The default maps are generally playable maps. Naval maps are maps where not all opponents can be reached over land and demo maps are maps used for testing purposes (generally not useful to play on). The “All Maps” filter shows all maps together in one list."
+				},
+				{
+					"type": "text",
+					"text": "Finally change the settings. For random maps this includes the number of players, the size of a map, etc. For scenarios you can only select who controls which player (decides where you start on the map etc.). The options are either a human player, an AI or no player at all (the opponent will just be idle)."
+				},
+				{
+					"type": "text",
+					"text": "When you are ready to start, click the “Start game” button."
+				}
+			]
+		},
+		{
+			"title": "Hotkeys",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "You may change hotkeys in Options > Hotkeys to suit your liking."
+				},
+				{
+					"type": "heading",
+					"text": "Program-wide"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:exit%",
+							"text": "Immediately close the game, without asking for confirmation"
+						},
+						{
+							"keys": "%hotkey:togglefullscreen%",
+							"text": "Toggle between fullscreen and windowed"
+						},
+						{
+							"keys": "%hotkey:console.toggle%",
+							"text": "Toggle console"
+						},
+						{
+							"keys": "%hotkey:fps.toggle%",
+							"text": "Toggle frame counter (FPS)"
+						},
+						{
+							"keys": "%hotkey:screenshot%",
+							"text": "Take screenshot (in .png format)"
+						},
+						{
+							"keys": "%hotkey:bigscreenshot%",
+							"text": "Take huge screenshot"
+						},
+						{
+							"keys": "%hotkey:tab.next%",
+							"text": "Switch to the next tab"
+						},
+						{
+							"keys": "%hotkey:tab.prev%",
+							"text": "Switch to the previous tab"
+						},
+						{
+							"keys": "%hotkey:item.next%",
+							"text": "Switch to the next item of a list"
+						},
+						{
+							"keys": "%hotkey:item.prev%",
+							"text": "Switch to the previous item of a list"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "In Game"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "Double Left Click [on unit]",
+							"text": "Select all of your units of the same kind on the screen (even if they're different ranks)"
+						},
+						{
+							"keys": "Triple Left Click [on unit]",
+							"text": "Select all of your units of the same kind and the same rank on the screen"
+						},
+						{
+							"keys": "%hotkey:selection.offscreen% + Double Left Click [on unit]",
+							"text": "Select all your units of the same kind on the entire map (even if they have different ranks)"
+						},
+						{
+							"keys": "%hotkey:selection.offscreen% + Triple Left Click [on unit]",
+							"text": "Select all your units of the same kind and rank on the entire map"
+						},
+						{
+							"keys": "%hotkey:quicksave%",
+							"text": "Quicksave"
+						},
+						{
+							"keys": "%hotkey:quickload%",
+							"text": "Quickload"
+						},
+						{
+							"keys": "%hotkey:session.gui.menu.toggle%",
+							"text": "Toggle menu"
+						},
+						{
+							"keys": "%hotkey:timeelapsedcounter.toggle%",
+							"text": "Toggle time elapsed counter"
+						},
+						{
+							"keys": "%hotkey:cancel%",
+							"text": "Close all dialogs (chat, menu)"
+						},
+						{
+							"keys": "%hotkey:confirm%",
+							"text": "Open chat or send message"
+						},
+						{
+							"keys": "%hotkey:teamchat%",
+							"text": "Send team chat"
+						},
+						{
+							"keys": "%hotkey:privatechat%",
+							"text": "Chat with the previously selected private chat partner"
+						},
+						{
+							"keys": "%hotkey:pause%",
+							"text": "Pause or resume the game"
+						},
+						{
+							"keys": "%hotkey:session.kill%",
+							"text": "Delete currently selected unit(s)/structure(s), ask for confirmation"
+						},
+						{
+							"keys": "%hotkey:session.kill% with %hotkey:session.noconfirmation%",
+							"text": "Immediately delete currently selected unit(s)/structure(s), without asking for confirmation"
+						},
+						{
+							"keys": "%hotkey:selection.add%",
+							"text": "Modifier: add to selection (works with clicking and hotkeys, e.g. the idle hotkeys)"
+						},
+						{
+							"keys": "%hotkey:selection.remove%",
+							"text": "Modifier: remove from selection (works with clicking and hotkeys, e.g. the idle hotkeys)"
+						},
+						{
+							"keys": "%hotkey:selection.offscreen%",
+							"text": "Modifier: add all units, including offscreen units, to selection"
+						},
+						{
+							"keys": "%hotkey:selection.cancel%",
+							"text": "Unselect all units, cancel building placement"
+						},
+						{
+							"keys": "%hotkey:selection.idlebuilder%",
+							"text": "Select idle builder"
+						},
+						{
+							"keys": "%hotkey:selection.idlewarrior%",
+							"text": "Select idle fighter"
+						},
+						{
+							"keys": "%hotkey:selection.idleworker%",
+							"text": "Select idle worker (including citizen-soldiers)"
+						},
+						{
+							"keys": "%hotkey:selection.idleunit%",
+							"text": "Select idle unit"
+						},
+						{
+							"keys": "%hotkey:session.stop%",
+							"text": "Stop (halt) the currently selected units"
+						},
+						{
+							"keys": "%hotkey:session.backtowork%",
+							"text": "The unit will go back to work"
+						},
+						{
+							"keys": "%hotkey:session.unload%",
+							"text": "Unload the garrisoned units of the selected structure(s)"
+						},
+						{
+							"keys": "%hotkey:selection.group.save.1%",
+							"text": "Create control group 1 (by default, respectively 2, 3, ...) from the selected unit(s)/structure(s)"
+						},
+						{
+							"keys": "%hotkey:selection.group.select.1%",
+							"text": "Select the unit(s)/structure(s) in control group 1"
+						},
+						{
+							"keys": "%hotkey:selection.group.add.1%",
+							"text": "Add control group 1 (to 0) to the selected unit(s)/structure(s)"
+						},
+						{
+							"keys": "%hotkey:camera.jump.set.1%",
+							"text": "Mark the current camera position, for jumping back to later (by default, there are 4 possible positions)"
+						},
+						{
+							"keys": "%hotkey:camera.jump.1%",
+							"text": "Move the camera to a marked position. Jump back to the last location if the camera is already over the marked position"
+						},
+						{
+							"keys": "%hotkey:session.queueunit.1%, %hotkey:session.queueunit.2%, %hotkey:session.queueunit.3%, %hotkey:session.queueunit.4%, %hotkey:session.queueunit.5%, %hotkey:session.queueunit.6%, %hotkey:session.queueunit.7%, %hotkey:session.queueunit.8%",
+							"text": "With training structure selected: add the 1st, 2nd, … unit shown to the training queue for all the selected structures"
+						},
+						{
+							"keys": "%hotkey:session.highlightguarded%",
+							"text": "With unit(s) selected: highlight the unit(s)/structure(s) guarded by the selection"
+						},
+						{
+							"keys": "%hotkey:session.highlightguarding%",
+							"text": "With unit(s)/structure(s) selected: highlight the unit(s) guarding the selection"
+						},
+						{
+							"keys": "%hotkey:session.showstatusbars%",
+							"text": "See all status bars (which would also show the building progress)"
+						},
+						{
+							"keys": "%hotkey:summary%",
+							"text": "Toggle summary window"
+						},
+						{
+							"keys": "%hotkey:session.gui.diplomacy.toggle%",
+							"text": "Toggle in-game diplomacy panel"
+						},
+						{
+							"keys": "%hotkey:session.gui.barter.toggle%",
+							"text": "Toggle in-game barter and trade panel"
+						},
+						{
+							"keys": "%hotkey:session.gui.matchsettings.toggle%",
+							"text": "Toggle in-game match settings panel"
+						},
+						{
+							"keys": "%hotkey:session.gui.tutorial.toggle%",
+							"text": "Toggle in-game tutorial panel"
+						},
+						{
+							"keys": "%hotkey:structree%",
+							"text": "Toggle structure tree panel"
+						},
+						{
+							"keys": "%hotkey:civinfo%",
+							"text": "Toggle civilization info panel"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Modify mouse action"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:session.garrison% + Right Click on structure",
+							"text": "Garrison"
+						},
+						{
+							"keys": "%hotkey:session.repair% + Right Click on structure",
+							"text": "Repair"
+						},
+						{
+							"keys": "%hotkey:session.patrol% + Right Click",
+							"text": "Patrol"
+						},
+						{
+							"keys": "%hotkey:session.queue% + Right Click",
+							"text": "Queue the move/build/gather/etc. order"
+						},
+						{
+							"keys": "%hotkey:session.pushorderfront% + Right Click",
+							"text": "Modifier to push any order in front of the order queue"
+						},
+						{
+							"keys": "%hotkey:session.orderone% + Right Click",
+							"text": "Order one unit from the current selection to move/build/gather/etc. and unselect it. Used to quickly dispatch units with specific tasks"
+						},
+						{
+							"keys": "%hotkey:session.batchtrain% + Left Click when training units",
+							"text": "Add units in batches (the batch size is 5 by default and can be changed in the options)"
+						},
+						{
+							"keys": "%hotkey:selection.add% + Left Click or Left Drag over unit on map",
+							"text": "Add unit to selection"
+						},
+						{
+							"keys": "%hotkey:selection.remove% + Left Click or Left Drag over unit on map",
+							"text": "Remove unit from selection"
+						},
+						{
+							"keys": "%hotkey:selection.militaryonly% + Left Drag over units on map",
+							"text": "Only select military units"
+						},
+						{
+							"keys": "%hotkey:selection.nonmilitaryonly% + Left Drag over units on map",
+							"text": "Only select non-military units"
+						},
+						{
+							"keys": "%hotkey:selection.idleonly% + Left Drag over units on map",
+							"text": "Only select idle units"
+						},
+						{
+							"keys": "%hotkey:selection.woundedonly% + Left Drag over units on map",
+							"text": "Only select wounded units"
+						},
+						{
+							"keys": "%hotkey:selection.singleselection%",
+							"text": "Modifier to select units individually, opposed to per formation"
+						},
+						{
+							"keys": "Right Click with a structure(s) selected",
+							"text": "Set a rally point for units created/ungarrisoned from that structure"
+						},
+						{
+							"keys": "%hotkey:session.garrison% + Right Click with unit(s) selected",
+							"text": "Garrison (If the cursor is over an own or allied structure)"
+						},
+						{
+							"keys": "%hotkey:session.attack% + Right Click with unit(s) selected",
+							"text": "Attack (instead of another action)"
+						},
+						{
+							"keys": "%hotkey:session.attackmove% + Right Click with unit(s) selected",
+							"text": "Attack move (by default all enemy units and structures along the way are targeted)"
+						},
+						{
+							"keys": "%hotkey:session.attackmoveUnit% + Right Click with unit(s) selected",
+							"text": "Attack move, only units along the way are targeted"
+						},
+						{
+							"keys": "%hotkey:session.capture% + Right Click with unit(s) selected",
+							"text": "Capture (instead of another action)"
+						},
+						{
+							"keys": "%hotkey:session.snaptoedges% + Mouse Move near structures",
+							"text": "Align the new structure with an existing nearby structure"
+						},
+						{
+							"keys": "%hotkey:session.flare% + Right Click",
+							"text": "Send a flare to your allies"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Overlays"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:session.gui.toggle%",
+							"text": "Toggle the GUI"
+						},
+						{
+							"keys": "%hotkey:session.devcommands.toggle%",
+							"text": "Toggle developer overlay (with developer options)"
+						},
+						{
+							"keys": "%hotkey:silhouettes%",
+							"text": "Toggle unit silhouettes (might give a small performance boost)"
+						},
+						{
+							"keys": "%hotkey:session.diplomacycolors%",
+							"text": "Toggle diplomacy colors"
+						},
+						{
+							"keys": "%hotkey:session.toggleattackrange%",
+							"text": "Toggle attack range visualizations of selected units and structures"
+						},
+						{
+							"keys": "%hotkey:session.toggleaurasrange%",
+							"text": "Toggle aura range visualizations of selected units and structures"
+						},
+						{
+							"keys": "%hotkey:session.togglehealrange%",
+							"text": "Toggle heal range visualizations of selected units"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Camera manipulation"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:camera.up%",
+							"text": "Pan screen up"
+						},
+						{
+							"keys": "%hotkey:camera.down%",
+							"text": "Pan screen down"
+						},
+						{
+							"keys": "%hotkey:camera.left%",
+							"text": "Pan screen left"
+						},
+						{
+							"keys": "%hotkey:camera.right%",
+							"text": "Pan screen right"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.up%",
+							"text": "Rotate camera to look upward"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.down%",
+							"text": "Rotate camera to look downward"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.cw%, %hotkey:camera.rotate.wheel.cw%",
+							"text": "Rotate camera clockwise around terrain"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.ccw%, %hotkey:camera.rotate.wheel.ccw%",
+							"text": "Rotate camera counter-clockwise around terrain"
+						},
+						{
+							"keys": "%hotkey:camera.follow%",
+							"text": "Follow the selected unit (move the camera to stop following the unit)"
+						},
+						{
+							"keys": "%hotkey:camera.reset%",
+							"text": "Reset camera zoom and orientation"
+						},
+						{
+							"keys": "%hotkey:camera.zoom.in%, %hotkey:camera.zoom.wheel.in%",
+							"text": "Zoom in (keep pressed for continuous zoom)"
+						},
+						{
+							"keys": "%hotkey:camera.zoom.out%, %hotkey:camera.zoom.wheel.out%",
+							"text": "Zoom out (keep pressed for continuous zoom)"
+						},
+						{
+							"keys": "%hotkey:camera.pan%",
+							"text": "Keep pressed and move the mouse to pan"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "During Structure Placement"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:session.rotate.ccw%",
+							"text": "Rotate structure 15 degrees counter-clockwise"
+						},
+						{
+							"keys": "%hotkey:session.rotate.cw%",
+							"text": "Rotate structure 15 degrees clockwise"
+						},
+						{
+							"keys": "Left Drag",
+							"text": "Rotate structure using mouse (foundation will be placed on mouse release)"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "When loading a saved game"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:cancel%",
+							"text": "Cancel"
+						},
+						{
+							"keys": "%hotkey:session.savedgames.delete%",
+							"text": "Delete the selected saved game, ask for confirmation"
+						},
+						{
+							"keys": "%hotkey:session.savedgames.delete% with %hotkey:session.savedgames.noconfirmation%",
+							"text": "Don't ask for confirmation"
+						}
+					]
+				}
+			]
+		}
+	],
+	"de": [
+		{
+			"title": "Willkommen",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Schön, dass du Zero Aeterna spielst! Diese Seite gibt dir einen kurzen Überblick über das Spiel."
+				}
+			]
+		},
+		{
+			"title": "Grafik einstellen",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Mit %hotkey:togglefullscreen% wechselst du zwischen Vollbild und Fenster. Im Fenstermodus kannst du die Größe des Fensters ändern. Läuft das Spiel zu langsam, hilft ein Blick in die Optionen: Schalte zum Beispiel „Hochwertige Wassereffekte“ und „Schatten“ aus."
+				}
+			]
+		},
+		{
+			"title": "So spielst du",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Wenn du schon andere Echtzeitstrategiespiele gespielt hast, werden dir Steuerung und Spielablauf vertraut vorkommen."
+				},
+				{
+					"type": "text",
+					"text": "Grundlegende Steuerung (Voreinstellung):"
+				},
+				{
+					"type": "list",
+					"items": [
+						"Linksklick: Einheiten auswählen",
+						"Linksklick und ziehen: mehrere Einheiten auswählen",
+						"Rechtsklick: Einheiten zum Ziel schicken",
+						"Pfeiltasten oder WASD: Kamera bewegen",
+						"Strg + Pfeiltasten oder Umschalt + Mausrad: Kamera drehen",
+						"Mausrad oder %hotkey:camera.zoom.in% und %hotkey:camera.zoom.out%: zoomen"
+					]
+				}
+			]
+		},
+		{
+			"title": "Spielarten",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Im Hauptmenü findest du zwei Spielarten:"
+				},
+				{
+					"type": "terms",
+					"items": [
+						{
+							"term": "Einzelspieler",
+							"text": "Spiele ganz für dich im Sandkasten oder gegen einen oder mehrere Computergegner. Der Standard-Computergegner heißt Petra."
+						},
+						{
+							"term": "Mehrspieler",
+							"text": "Spiele über das Netzwerk gegen andere Menschen."
+						}
+					]
+				},
+				{
+					"type": "text",
+					"text": "Für eine Mehrspielerpartie wählt einer von euch „Spiel ausrichten“. Alle anderen wählen „Spiel beitreten“ und geben die IP-Adresse des Gastgebers ein."
+				}
+			]
+		},
+		{
+			"title": "Spieleinrichtung",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "In einer Mehrspielerpartie kann nur der Gastgeber die Einstellungen ändern."
+				},
+				{
+					"type": "text",
+					"text": "Wähle zuerst, auf welcher Art von Karte du spielen willst:"
+				},
+				{
+					"type": "terms",
+					"items": [
+						{
+							"term": "Zufallskarte",
+							"text": "Eine Karte, die bei jedem Spiel neu erzeugt wird"
+						},
+						{
+							"term": "Szenario",
+							"text": "Eine von Hand gestaltete Karte mit festgelegten Völkern"
+						},
+						{
+							"term": "Gefecht",
+							"text": "Eine von Hand gestaltete Karte, bei der du die Völker frei wählen kannst"
+						}
+					]
+				},
+				{
+					"type": "text",
+					"text": "Danach kannst du die Karten weiter filtern. Die Standardkarten eignen sich alle zum Spielen. Auf Seekarten sind nicht alle Gegner über Land zu erreichen, und Demo-Karten dienen zum Testen (meist lohnt sich ein Spiel darauf nicht). Der Filter „Alle Karten“ zeigt alles in einer Liste."
+				},
+				{
+					"type": "text",
+					"text": "Zuletzt stellst du alles Weitere ein, bei Zufallskarten zum Beispiel die Zahl der Spieler und die Kartengröße. Bei Szenarien legst du nur fest, wer welchen Spieler steuert (davon hängt unter anderem ab, wo du beginnst). Zur Wahl stehen ein Mensch, ein Computergegner oder niemand (dann bleibt dieser Spieler untätig)."
+				},
+				{
+					"type": "text",
+					"text": "Wenn alles bereit ist, klicke auf „Spiel starten“."
+				}
+			]
+		},
+		{
+			"title": "Tasten",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Unter Optionen > Tasten kannst du die Tastenbelegung nach deinem Geschmack ändern."
+				},
+				{
+					"type": "heading",
+					"text": "Im ganzen Programm"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:exit%",
+							"text": "Beendet das Spiel sofort und ohne Nachfrage"
+						},
+						{
+							"keys": "%hotkey:togglefullscreen%",
+							"text": "Wechselt zwischen Vollbild und Fenster"
+						},
+						{
+							"keys": "%hotkey:console.toggle%",
+							"text": "Öffnet oder schließt die Konsole"
+						},
+						{
+							"keys": "%hotkey:fps.toggle%",
+							"text": "Blendet die Bildrate (FPS) ein oder aus"
+						},
+						{
+							"keys": "%hotkey:screenshot%",
+							"text": "Speichert ein Bildschirmfoto (als .png)"
+						},
+						{
+							"keys": "%hotkey:bigscreenshot%",
+							"text": "Speichert ein besonders großes Bildschirmfoto"
+						},
+						{
+							"keys": "%hotkey:tab.next%",
+							"text": "Wechselt zum nächsten Reiter"
+						},
+						{
+							"keys": "%hotkey:tab.prev%",
+							"text": "Wechselt zum vorigen Reiter"
+						},
+						{
+							"keys": "%hotkey:item.next%",
+							"text": "Wechselt zum nächsten Eintrag einer Liste"
+						},
+						{
+							"keys": "%hotkey:item.prev%",
+							"text": "Wechselt zum vorigen Eintrag einer Liste"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Im Spiel"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "Doppelter Linksklick [auf eine Einheit]",
+							"text": "Wählt alle deine Einheiten derselben Art im Bild aus (auch mit anderem Rang)"
+						},
+						{
+							"keys": "Dreifacher Linksklick [auf eine Einheit]",
+							"text": "Wählt alle deine Einheiten derselben Art und desselben Rangs im Bild aus"
+						},
+						{
+							"keys": "%hotkey:selection.offscreen% + doppelter Linksklick [auf eine Einheit]",
+							"text": "Wählt alle deine Einheiten derselben Art auf der ganzen Karte aus (auch mit anderem Rang)"
+						},
+						{
+							"keys": "%hotkey:selection.offscreen% + dreifacher Linksklick [auf eine Einheit]",
+							"text": "Wählt alle deine Einheiten derselben Art und desselben Rangs auf der ganzen Karte aus"
+						},
+						{
+							"keys": "%hotkey:quicksave%",
+							"text": "Schnellspeichern"
+						},
+						{
+							"keys": "%hotkey:quickload%",
+							"text": "Schnellladen"
+						},
+						{
+							"keys": "%hotkey:session.gui.menu.toggle%",
+							"text": "Öffnet oder schließt das Menü"
+						},
+						{
+							"keys": "%hotkey:timeelapsedcounter.toggle%",
+							"text": "Blendet die Spielzeit ein oder aus"
+						},
+						{
+							"keys": "%hotkey:cancel%",
+							"text": "Schließt alle Fenster (Chat, Menü)"
+						},
+						{
+							"keys": "%hotkey:confirm%",
+							"text": "Öffnet den Chat oder sendet die Nachricht"
+						},
+						{
+							"keys": "%hotkey:teamchat%",
+							"text": "Schreibt eine Nachricht an dein Team"
+						},
+						{
+							"keys": "%hotkey:privatechat%",
+							"text": "Schreibt eine Nachricht an den letzten privaten Gesprächspartner"
+						},
+						{
+							"keys": "%hotkey:pause%",
+							"text": "Hält das Spiel an oder setzt es fort"
+						},
+						{
+							"keys": "%hotkey:session.kill%",
+							"text": "Zerstört die ausgewählten Einheiten oder Gebäude nach einer Nachfrage"
+						},
+						{
+							"keys": "%hotkey:session.kill% mit %hotkey:session.noconfirmation%",
+							"text": "Zerstört die ausgewählten Einheiten oder Gebäude sofort und ohne Nachfrage"
+						},
+						{
+							"keys": "%hotkey:selection.add%",
+							"text": "Gedrückt halten: fügt zur Auswahl hinzu (beim Klicken und mit Tasten, z. B. denen für untätige Einheiten)"
+						},
+						{
+							"keys": "%hotkey:selection.remove%",
+							"text": "Gedrückt halten: entfernt aus der Auswahl (beim Klicken und mit Tasten, z. B. denen für untätige Einheiten)"
+						},
+						{
+							"keys": "%hotkey:selection.offscreen%",
+							"text": "Gedrückt halten: nimmt auch Einheiten außerhalb des Bildes in die Auswahl auf"
+						},
+						{
+							"keys": "%hotkey:selection.cancel%",
+							"text": "Hebt die Auswahl auf und bricht das Platzieren eines Gebäudes ab"
+						},
+						{
+							"keys": "%hotkey:selection.idlebuilder%",
+							"text": "Wählt einen untätigen Baumeister aus"
+						},
+						{
+							"keys": "%hotkey:selection.idlewarrior%",
+							"text": "Wählt einen untätigen Krieger aus"
+						},
+						{
+							"keys": "%hotkey:selection.idleworker%",
+							"text": "Wählt einen untätigen Arbeiter aus (auch Bürgersoldaten)"
+						},
+						{
+							"keys": "%hotkey:selection.idleunit%",
+							"text": "Wählt eine untätige Einheit aus"
+						},
+						{
+							"keys": "%hotkey:session.stop%",
+							"text": "Hält die ausgewählten Einheiten an"
+						},
+						{
+							"keys": "%hotkey:session.backtowork%",
+							"text": "Schickt die Einheit zurück an die Arbeit"
+						},
+						{
+							"keys": "%hotkey:session.unload%",
+							"text": "Lässt einquartierte Einheiten aus den ausgewählten Gebäuden heraus"
+						},
+						{
+							"keys": "%hotkey:selection.group.save.1%",
+							"text": "Macht aus den ausgewählten Einheiten oder Gebäuden Kontrollgruppe 1 (entsprechend 2, 3 usw.)"
+						},
+						{
+							"keys": "%hotkey:selection.group.select.1%",
+							"text": "Wählt Kontrollgruppe 1 aus"
+						},
+						{
+							"keys": "%hotkey:selection.group.add.1%",
+							"text": "Fügt Kontrollgruppe 1 (bis 0) zur Auswahl hinzu"
+						},
+						{
+							"keys": "%hotkey:camera.jump.set.1%",
+							"text": "Merkt sich die aktuelle Ansicht, damit du später dorthin springen kannst (es gibt 4 Plätze)"
+						},
+						{
+							"keys": "%hotkey:camera.jump.1%",
+							"text": "Springt zu einer gemerkten Ansicht. Bist du schon dort, geht es zurück zur vorigen Stelle"
+						},
+						{
+							"keys": "%hotkey:session.queueunit.1%, %hotkey:session.queueunit.2%, %hotkey:session.queueunit.3%, %hotkey:session.queueunit.4%, %hotkey:session.queueunit.5%, %hotkey:session.queueunit.6%, %hotkey:session.queueunit.7%, %hotkey:session.queueunit.8%",
+							"text": "Bei ausgewähltem Ausbildungsgebäude: fügt in allen ausgewählten Gebäuden die 1., 2., … angezeigte Einheit zur Warteschlange hinzu"
+						},
+						{
+							"keys": "%hotkey:session.highlightguarded%",
+							"text": "Bei ausgewählten Einheiten: hebt hervor, wen die Auswahl beschützt"
+						},
+						{
+							"keys": "%hotkey:session.highlightguarding%",
+							"text": "Bei ausgewählten Einheiten oder Gebäuden: hebt hervor, wer die Auswahl beschützt"
+						},
+						{
+							"keys": "%hotkey:session.showstatusbars%",
+							"text": "Zeigt alle Statusbalken (auch den Baufortschritt)"
+						},
+						{
+							"keys": "%hotkey:summary%",
+							"text": "Öffnet oder schließt die Übersicht"
+						},
+						{
+							"keys": "%hotkey:session.gui.diplomacy.toggle%",
+							"text": "Öffnet oder schließt die Diplomatie"
+						},
+						{
+							"keys": "%hotkey:session.gui.barter.toggle%",
+							"text": "Öffnet oder schließt das Fenster für Tausch und Handel"
+						},
+						{
+							"keys": "%hotkey:session.gui.matchsettings.toggle%",
+							"text": "Öffnet oder schließt die Einstellungen des laufenden Spiels"
+						},
+						{
+							"keys": "%hotkey:session.gui.tutorial.toggle%",
+							"text": "Blendet das Einführungsfenster ein oder aus"
+						},
+						{
+							"keys": "%hotkey:structree%",
+							"text": "Öffnet oder schließt den Gebäudebaum"
+						},
+						{
+							"keys": "%hotkey:civinfo%",
+							"text": "Öffnet oder schließt die Völkerübersicht"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Tasten zusammen mit der Maus"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:session.garrison% + Rechtsklick auf ein Gebäude",
+							"text": "Einheiten einquartieren"
+						},
+						{
+							"keys": "%hotkey:session.repair% + Rechtsklick auf ein Gebäude",
+							"text": "Reparieren"
+						},
+						{
+							"keys": "%hotkey:session.patrol% + Rechtsklick",
+							"text": "Patrouillieren"
+						},
+						{
+							"keys": "%hotkey:session.queue% + Rechtsklick",
+							"text": "Hängt den Befehl (gehen, bauen, sammeln usw.) an die bisherigen an"
+						},
+						{
+							"keys": "%hotkey:session.pushorderfront% + Rechtsklick",
+							"text": "Setzt den Befehl vor alle anderen"
+						},
+						{
+							"keys": "%hotkey:session.orderone% + Rechtsklick",
+							"text": "Gibt einer einzelnen Einheit der Auswahl den Befehl und nimmt sie aus der Auswahl. So verteilst du Einheiten schnell auf verschiedene Aufgaben"
+						},
+						{
+							"keys": "%hotkey:session.batchtrain% + Linksklick beim Ausbilden",
+							"text": "Bildet Einheiten in Gruppen aus (normalerweise 5, die Größe lässt sich in den Optionen ändern)"
+						},
+						{
+							"keys": "%hotkey:selection.add% + Linksklick oder Ziehen über Einheiten",
+							"text": "Fügt Einheiten zur Auswahl hinzu"
+						},
+						{
+							"keys": "%hotkey:selection.remove% + Linksklick oder Ziehen über Einheiten",
+							"text": "Entfernt Einheiten aus der Auswahl"
+						},
+						{
+							"keys": "%hotkey:selection.militaryonly% + Ziehen über Einheiten",
+							"text": "Wählt nur militärische Einheiten aus"
+						},
+						{
+							"keys": "%hotkey:selection.nonmilitaryonly% + Ziehen über Einheiten",
+							"text": "Wählt nur nichtmilitärische Einheiten aus"
+						},
+						{
+							"keys": "%hotkey:selection.idleonly% + Ziehen über Einheiten",
+							"text": "Wählt nur untätige Einheiten aus"
+						},
+						{
+							"keys": "%hotkey:selection.woundedonly% + Ziehen über Einheiten",
+							"text": "Wählt nur verletzte Einheiten aus"
+						},
+						{
+							"keys": "%hotkey:selection.singleselection%",
+							"text": "Gedrückt halten, um Einheiten einzeln statt als ganze Formation auszuwählen"
+						},
+						{
+							"keys": "Rechtsklick bei ausgewähltem Gebäude",
+							"text": "Setzt den Sammelpunkt für Einheiten, die dort ausgebildet oder ausquartiert werden"
+						},
+						{
+							"keys": "%hotkey:session.garrison% + Rechtsklick bei ausgewählten Einheiten",
+							"text": "Einquartieren (wenn die Maus auf ein eigenes oder verbündetes Gebäude zeigt)"
+						},
+						{
+							"keys": "%hotkey:session.attack% + Rechtsklick bei ausgewählten Einheiten",
+							"text": "Angreifen (statt etwas anderes zu tun)"
+						},
+						{
+							"keys": "%hotkey:session.attackmove% + Rechtsklick bei ausgewählten Einheiten",
+							"text": "Angriffsmarsch (greift unterwegs alle feindlichen Einheiten und Gebäude an)"
+						},
+						{
+							"keys": "%hotkey:session.attackmoveUnit% + Rechtsklick bei ausgewählten Einheiten",
+							"text": "Angriffsmarsch, der unterwegs nur Einheiten angreift"
+						},
+						{
+							"keys": "%hotkey:session.capture% + Rechtsklick bei ausgewählten Einheiten",
+							"text": "Erobern (statt etwas anderes zu tun)"
+						},
+						{
+							"keys": "%hotkey:session.snaptoedges% + Mausbewegung nahe an Gebäuden",
+							"text": "Richtet das neue Gebäude an einem Gebäude in der Nähe aus"
+						},
+						{
+							"keys": "%hotkey:session.flare% + Rechtsklick",
+							"text": "Setzt ein Signal für deine Verbündeten"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Anzeigen"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:session.gui.toggle%",
+							"text": "Blendet die Spieloberfläche ein oder aus"
+						},
+						{
+							"keys": "%hotkey:session.devcommands.toggle%",
+							"text": "Blendet das Entwicklerfenster ein oder aus"
+						},
+						{
+							"keys": "%hotkey:silhouettes%",
+							"text": "Schaltet die Umrisse von Einheiten ein oder aus (ohne sie läuft das Spiel vielleicht etwas schneller)"
+						},
+						{
+							"keys": "%hotkey:session.diplomacycolors%",
+							"text": "Schaltet die Diplomatiefarben ein oder aus"
+						},
+						{
+							"keys": "%hotkey:session.toggleattackrange%",
+							"text": "Blendet die Reichweite ausgewählter Einheiten und Gebäude ein oder aus"
+						},
+						{
+							"keys": "%hotkey:session.toggleaurasrange%",
+							"text": "Blendet die Aurenradien ausgewählter Einheiten und Gebäude ein oder aus"
+						},
+						{
+							"keys": "%hotkey:session.togglehealrange%",
+							"text": "Blendet die Heilreichweite ausgewählter Einheiten ein oder aus"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Kamera"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:camera.up%",
+							"text": "Bewegt die Kamera nach oben"
+						},
+						{
+							"keys": "%hotkey:camera.down%",
+							"text": "Bewegt die Kamera nach unten"
+						},
+						{
+							"keys": "%hotkey:camera.left%",
+							"text": "Bewegt die Kamera nach links"
+						},
+						{
+							"keys": "%hotkey:camera.right%",
+							"text": "Bewegt die Kamera nach rechts"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.up%",
+							"text": "Neigt die Kamera nach oben"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.down%",
+							"text": "Neigt die Kamera nach unten"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.cw%, %hotkey:camera.rotate.wheel.cw%",
+							"text": "Dreht die Kamera im Uhrzeigersinn um das Gelände"
+						},
+						{
+							"keys": "%hotkey:camera.rotate.ccw%, %hotkey:camera.rotate.wheel.ccw%",
+							"text": "Dreht die Kamera gegen den Uhrzeigersinn um das Gelände"
+						},
+						{
+							"keys": "%hotkey:camera.follow%",
+							"text": "Folgt der ausgewählten Einheit (bewege die Kamera, um damit aufzuhören)"
+						},
+						{
+							"keys": "%hotkey:camera.reset%",
+							"text": "Setzt Zoom und Blickrichtung der Kamera zurück"
+						},
+						{
+							"keys": "%hotkey:camera.zoom.in%, %hotkey:camera.zoom.wheel.in%",
+							"text": "Zoomt heran (gedrückt halten, um weiterzuzoomen)"
+						},
+						{
+							"keys": "%hotkey:camera.zoom.out%, %hotkey:camera.zoom.wheel.out%",
+							"text": "Zoomt heraus (gedrückt halten, um weiterzuzoomen)"
+						},
+						{
+							"keys": "%hotkey:camera.pan%",
+							"text": "Gedrückt halten und die Maus bewegen, um die Kamera zu verschieben"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Beim Platzieren von Gebäuden"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:session.rotate.ccw%",
+							"text": "Dreht das Gebäude um 15 Grad gegen den Uhrzeigersinn"
+						},
+						{
+							"keys": "%hotkey:session.rotate.cw%",
+							"text": "Dreht das Gebäude um 15 Grad im Uhrzeigersinn"
+						},
+						{
+							"keys": "Mit links ziehen",
+							"text": "Dreht das Gebäude mit der Maus (beim Loslassen wird das Fundament gesetzt)"
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"text": "Beim Laden eines Spielstands"
+				},
+				{
+					"type": "keys",
+					"items": [
+						{
+							"keys": "%hotkey:cancel%",
+							"text": "Abbrechen"
+						},
+						{
+							"keys": "%hotkey:session.savedgames.delete%",
+							"text": "Löscht den ausgewählten Spielstand nach einer Nachfrage"
+						},
+						{
+							"keys": "%hotkey:session.savedgames.delete% mit %hotkey:session.savedgames.noconfirmation%",
+							"text": "Löscht ohne Nachfrage"
+						}
+					]
+				}
+			]
+		}
+	]
+}

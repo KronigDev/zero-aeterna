@@ -1,0 +1,6570 @@
+{
+	"resource.food": [
+		"Food",
+		"Nahrung"
+	],
+	"resource.wood": [
+		"Wood",
+		"Holz"
+	],
+	"resource.stone": [
+		"Stone",
+		"Stein"
+	],
+	"resource.metal": [
+		"Metal",
+		"Metall"
+	],
+	"resource.population": [
+		"Population",
+		"Bevölkerung"
+	],
+	"resource.food.tip": [
+		"From fruit, grain, meat and fish. Feeds everybody you train.",
+		"Aus Früchten, Getreide, Fleisch und Fisch. Ernährt alle, die du ausbildest."
+	],
+	"resource.wood.tip": [
+		"From trees. Needed for buildings, ships, bows and spears.",
+		"Von Bäumen. Für Gebäude, Schiffe, Bögen und Speere."
+	],
+	"resource.stone.tip": [
+		"From rocks and ruins. For walls, towers and slings.",
+		"Aus Felsen und Ruinen. Für Mauern, Türme und Schleudern."
+	],
+	"resource.metal.tip": [
+		"From ore. For weapons, technologies and champions.",
+		"Aus Erz. Für Waffen, Technologien und Champions."
+	],
+	"resource.workers": [
+		"Gatherers: %d",
+		"Sammler: %d"
+	],
+	"population.now": [
+		"%d of %d places are taken.",
+		"%d von %d Plätzen sind belegt."
+	],
+	"population.most": [
+		"More houses can raise this to %d.",
+		"Mit mehr Häusern geht es bis %d."
+	],
+	"population.full": [
+		"Not enough room: build more houses.",
+		"Kein Platz mehr: Bau weitere Häuser."
+	],
+	"price.lacking": [
+		"Lacking:",
+		"Es fehlen:"
+	],
+	"placement.range": [
+		"Range: about %d m",
+		"Reichweite: rund %d m"
+	],
+	"placement.no_wall": [
+		"No wall can stand here.",
+		"Hier kann keine Mauer stehen."
+	],
+	"seconds": [
+		"%s s",
+		"%s s"
+	],
+	"minutes": [
+		"%d min",
+		"%d Min."
+	],
+	"team.number": [
+		"Team %d",
+		"Team %d"
+	],
+	"team.head": [
+		"Team",
+		"Team"
+	],
+	"not": [
+		"not %s",
+		"nicht %s"
+	],
+	"paused": [
+		"Paused",
+		"Pause"
+	],
+	"pause.end": [
+		"Continue",
+		"Weiter"
+	],
+	"speed.button": [
+		"Speed of the match",
+		"Spielgeschwindigkeit"
+	],
+	"view.all": [
+		"See everything",
+		"Alles sehen"
+	],
+	"time.match": [
+		"Match time:",
+		"Spielzeit:"
+	],
+	"time.now": [
+		"It is",
+		"Uhrzeit:"
+	],
+	"phase.phase_village": [
+		"Village Phase",
+		"Dorfphase"
+	],
+	"phase.phase_town": [
+		"Town Phase",
+		"Stadtphase"
+	],
+	"phase.phase_city": [
+		"City Phase",
+		"Großstadtphase"
+	],
+	"key.Ctrl": [
+		"Ctrl",
+		"Strg"
+	],
+	"key.Shift": [
+		"Shift",
+		"Umschalt"
+	],
+	"key.Escape": [
+		"Esc",
+		"Esc"
+	],
+	"key.Delete": [
+		"Del",
+		"Entf"
+	],
+	"key.Space": [
+		"Space",
+		"Leertaste"
+	],
+	"key.Enter": [
+		"Enter",
+		"Eingabe"
+	],
+	"key.PageUp": [
+		"PgUp",
+		"Bild↑"
+	],
+	"key.PageDown": [
+		"PgDn",
+		"Bild↓"
+	],
+	"top.pause": [
+		"Pause",
+		"Pause"
+	],
+	"top.objectives": [
+		"Objectives and rules",
+		"Ziele und Regeln"
+	],
+	"top.diplomacy": [
+		"Diplomacy",
+		"Diplomatie"
+	],
+	"top.trade": [
+		"Barter and trade",
+		"Tauschen und Handel"
+	],
+	"top.chat": [
+		"Chat",
+		"Chat"
+	],
+	"top.summary": [
+		"Summary",
+		"Auswertung"
+	],
+	"top.menu": [
+		"Menu",
+		"Menü"
+	],
+	"top.structree": [
+		"Structure Tree",
+		"Gebäudebaum"
+	],
+	"top.structree.tip": [
+		"Click for the structure tree.",
+		"Klick für den Gebäudebaum."
+	],
+	"map.flare": [
+		"Send a signal",
+		"Signal setzen"
+	],
+	"map.flare.tip": [
+		"Shows your allies a place on the map.",
+		"Zeigt deinen Verbündeten eine Stelle auf der Karte."
+	],
+	"map.colours": [
+		"Diplomacy colors",
+		"Diplomatiefarben"
+	],
+	"map.colours.tip": [
+		"You are blue, allies green, neutral players yellow and enemies red.",
+		"Du bist blau, Verbündete grün, Neutrale gelb und Feinde rot."
+	],
+	"map.idle": [
+		"Find an idle worker",
+		"Untätigen Arbeiter suchen"
+	],
+	"map.idle.tip": [
+		"Right click selects all of them.",
+		"Rechtsklick wählt alle aus."
+	],
+	"map.idle.count": [
+		"Idle at the moment: %d",
+		"Gerade untätig: %d"
+	],
+	"map.layers": [
+		"What the map shows",
+		"Was die Karte zeigt"
+	],
+	"map.layers.tip": [
+		"Everything – without resources – only buildings.",
+		"Alles – ohne Rohstoffe – nur Gebäude."
+	],
+	"details.packed": [
+		"packed",
+		"eingepackt"
+	],
+	"details.many": [
+		"%d selected",
+		"%d ausgewählt"
+	],
+	"details.carrying": [
+		"Carried goods",
+		"Getragene Waren"
+	],
+	"details.arrows": [
+		"Arrows with every salvo",
+		"Pfeile pro Salve"
+	],
+	"details.inside": [
+		"Places taken inside",
+		"Belegte Plätze im Inneren"
+	],
+	"details.health": [
+		"Health",
+		"Leben"
+	],
+	"details.stock": [
+		"What is left to gather",
+		"Was noch zu holen ist"
+	],
+	"details.rise": [
+		"Experience: %d of %d until the next rank",
+		"Erfahrung: %d von %d bis zum nächsten Rang"
+	],
+	"details.capture": [
+		"Capture points: whoever holds all of them owns it.",
+		"Eroberungspunkte: Wer alle hat, dem gehört es."
+	],
+	"details.cut_off": [
+		"Not connected to your land: it will change sides unless soldiers are inside.",
+		"Nicht mit deinem Land verbunden: Es läuft über, wenn keine Soldaten drin sind."
+	],
+	"details.builders": [
+		"Builders and time left",
+		"Bauleute und Restzeit"
+	],
+	"details.gatherers": [
+		"Gatherers, now and at most",
+		"Sammler, jetzt und höchstens"
+	],
+	"details.follow": [
+		"Click: the camera follows. Right click: more about it.",
+		"Klick: Die Kamera folgt. Rechtsklick: Mehr dazu."
+	],
+	"details.focus": [
+		"Click: show it. Right click: more about it.",
+		"Klick: Hinspringen. Rechtsklick: Mehr dazu."
+	],
+	"details.group.tip": [
+		"Click: only these. Right click: without these.",
+		"Klick: Nur diese. Rechtsklick: Ohne diese."
+	],
+	"rank.Advanced": [
+		"Advanced",
+		"Erfahren"
+	],
+	"rank.Elite": [
+		"Elite",
+		"Elite"
+	],
+	"health": [
+		"Health:",
+		"Leben:"
+	],
+	"resistance": [
+		"Resistance:",
+		"Rüstung:"
+	],
+	"heal": [
+		"Healing:",
+		"Heilung:"
+	],
+	"heal.how": [
+		"%s health every %s s, up to %s m away",
+		"%s Leben alle %s s, bis %s m Entfernung"
+	],
+	"arrows": [
+		"Arrows:",
+		"Pfeile:"
+	],
+	"arrows.how": [
+		"%d, more with %s inside",
+		"%d, mehr mit Besatzung (%s)"
+	],
+	"speed": [
+		"Speed:",
+		"Tempo:"
+	],
+	"speed.how": [
+		"%s walking, %s running",
+		"%s gehen, %s laufen"
+	],
+	"vision": [
+		"Vision:",
+		"Sicht:"
+	],
+	"garrison": [
+		"Garrison:",
+		"Besatzung:"
+	],
+	"garrison.how": [
+		"%s places for %s",
+		"%s Plätze für %s"
+	],
+	"garrison.heal": [
+		"heals %s per second",
+		"heilt %s pro Sekunde"
+	],
+	"turrets": [
+		"Turret points:",
+		"Posten:"
+	],
+	"population.bonus": [
+		"Population:",
+		"Bevölkerung:"
+	],
+	"territory": [
+		"Territory:",
+		"Gebiet:"
+	],
+	"gathering": [
+		"Gathering per second:",
+		"Sammeln pro Sekunde:"
+	],
+	"dropsite": [
+		"Dropsite for:",
+		"Lager für:"
+	],
+	"trickle": [
+		"Income:",
+		"Einkommen:"
+	],
+	"trickle.how": [
+		"%s every %s s",
+		"%s alle %s s"
+	],
+	"loot": [
+		"Loot:",
+		"Beute:"
+	],
+	"aura.radius": [
+		"(radius %d m)",
+		"(Umkreis %d m)"
+	],
+	"attack.melee": [
+		"Melee attack:",
+		"Nahkampf:"
+	],
+	"attack.ranged": [
+		"Ranged attack:",
+		"Fernkampf:"
+	],
+	"attack.capture": [
+		"Capture:",
+		"Eroberung:"
+	],
+	"attack.slaughter": [
+		"Slaughter:",
+		"Schlachten:"
+	],
+	"attack.every": [
+		"every %s s",
+		"alle %s s"
+	],
+	"attack.range": [
+		"range %s m",
+		"Reichweite %s m"
+	],
+	"attack.spread": [
+		"spread %s",
+		"Streuung %s"
+	],
+	"attack.splash": [
+		"Within %s m:",
+		"Im Umkreis von %s m:"
+	],
+	"detail.fruit": [
+		"fruit",
+		"Früchte"
+	],
+	"detail.grain": [
+		"grain",
+		"Getreide"
+	],
+	"detail.meat": [
+		"meat",
+		"Fleisch"
+	],
+	"detail.fish": [
+		"fish",
+		"Fisch"
+	],
+	"detail.tree": [
+		"trees",
+		"Bäume"
+	],
+	"detail.rock": [
+		"rocks",
+		"Felsen"
+	],
+	"detail.ore": [
+		"ore",
+		"Erz"
+	],
+	"detail.ruins": [
+		"ruins",
+		"Ruinen"
+	],
+	"needs.technology": [
+		"Needs: %s",
+		"Benötigt: %s"
+	],
+	"needs.count": [
+		"Needs %d of %d: %s",
+		"Benötigt %d von %d: %s"
+	],
+	"needs.variants": [
+		"Needs %d of %d different: %s",
+		"Benötigt %d von %d verschiedene: %s"
+	],
+	"limit.now": [
+		"Limit: %d of %d",
+		"Obergrenze: %d von %d"
+	],
+	"limit.match": [
+		"In the whole match: %d of %d",
+		"In der ganzen Partie: %d von %d"
+	],
+	"look_up.tip": [
+		"Right click: more about it",
+		"Rechtsklick: Mehr dazu"
+	],
+	"train.bundle": [
+		"%s + click: %d more at once (mouse wheel changes the number)\nRight click: more about it",
+		"%s + Klick: %d weitere auf einmal (Mausrad ändert die Zahl)\nRechtsklick: Mehr dazu"
+	],
+	"upgrade.tip": [
+		"Convert to this.",
+		"Hierzu umwandeln."
+	],
+	"upgrade.stop": [
+		"Stop the conversion",
+		"Umwandlung abbrechen"
+	],
+	"gate.lock": [
+		"Lock the gate",
+		"Tor verriegeln"
+	],
+	"gate.lock.tip": [
+		"Nobody gets through any more, not even you.",
+		"Niemand kommt mehr durch, auch du nicht."
+	],
+	"gate.unlock": [
+		"Unlock the gate",
+		"Tor entriegeln"
+	],
+	"gate.unlock.tip": [
+		"It opens for you and your allies.",
+		"Es öffnet sich für dich und deine Verbündeten."
+	],
+	"pack.unpacked": [
+		"Pack",
+		"Einpacken"
+	],
+	"pack.unpacked.tip": [
+		"Packed it can move, but not shoot.",
+		"Eingepackt kann es fahren, aber nicht schießen."
+	],
+	"pack.packed": [
+		"Unpack",
+		"Aufbauen"
+	],
+	"pack.packed.tip": [
+		"Set up it can shoot, but not move.",
+		"Aufgebaut kann es schießen, aber nicht fahren."
+	],
+	"pack.running": [
+		"Stop packing",
+		"Packen abbrechen"
+	],
+	"queue.change": [
+		"Is being converted",
+		"Wird umgewandelt"
+	],
+	"queue.left": [
+		"Time left: %s",
+		"Restzeit: %s"
+	],
+	"queue.cancel": [
+		"Click to cancel; you get everything back.",
+		"Klick bricht ab, du bekommst alles zurück."
+	],
+	"group": [
+		"Group %s",
+		"Gruppe %s"
+	],
+	"group.tip": [
+		"Click: select. Click again: show. Right click: dissolve.",
+		"Klick: Auswählen. Nochmal: Hinspringen. Rechtsklick: Auflösen."
+	],
+	"panel.guests": [
+		"Inside",
+		"Im Inneren"
+	],
+	"panel.formations": [
+		"Formation",
+		"Formation"
+	],
+	"formation.none": [
+		"No formation",
+		"Keine Formation"
+	],
+	"formation.usual": [
+		"This is the formation for all walks.",
+		"Das ist die Formation für alle Märsche."
+	],
+	"formation.make_usual": [
+		"Right click: always walk like this.",
+		"Rechtsklick: Immer so marschieren."
+	],
+	"guest.tip": [
+		"Click: let one out. With Shift: all of this kind.",
+		"Klick: Einen herauslassen. Mit Umschalt: Alle dieser Art."
+	],
+	"stance.Violent": [
+		"Violent",
+		"Angriffslustig"
+	],
+	"stance.Violent.tip": [
+		"Attacks everybody in sight and chases them, even across the map.",
+		"Greift jeden in Sicht an und jagt ihn, auch quer über die Karte."
+	],
+	"stance.Aggressive": [
+		"Aggressive",
+		"Offensiv"
+	],
+	"stance.Aggressive.tip": [
+		"Attacks everybody in sight and follows for a while.",
+		"Greift jeden in Sicht an und verfolgt ihn eine Weile."
+	],
+	"stance.Defensive": [
+		"Defensive",
+		"Defensiv"
+	],
+	"stance.Defensive.tip": [
+		"Attacks enemies nearby and returns to its place.",
+		"Greift Feinde in der Nähe an und kehrt auf seinen Platz zurück."
+	],
+	"stance.Passive": [
+		"Passive",
+		"Passiv"
+	],
+	"stance.Passive.tip": [
+		"Runs away when attacked.",
+		"Flieht, wenn es angegriffen wird."
+	],
+	"stance.Standground": [
+		"Stand Ground",
+		"Stellung halten"
+	],
+	"stance.Standground.tip": [
+		"Fights only what it can reach without moving.",
+		"Bekämpft nur, was ohne Bewegung erreichbar ist."
+	],
+	"command.unload": [
+		"Unload all",
+		"Alle herauslassen"
+	],
+	"command.unload_turrets": [
+		"Everybody off the wall",
+		"Alle Posten räumen"
+	],
+	"command.delete": [
+		"Delete",
+		"Zerstören"
+	],
+	"command.delete.tip": [
+		"Destroys it for good. With Shift there is no question.",
+		"Zerstört es endgültig. Mit Umschalt ohne Nachfrage."
+	],
+	"command.stop": [
+		"Stop",
+		"Anhalten"
+	],
+	"command.garrison": [
+		"Garrison",
+		"Einquartieren"
+	],
+	"command.garrison.tip": [
+		"Then click a building or ship.",
+		"Danach ein Gebäude oder Schiff anklicken."
+	],
+	"command.leave_turret": [
+		"Leave the turret point",
+		"Posten verlassen"
+	],
+	"command.repair": [
+		"Repair",
+		"Reparieren"
+	],
+	"command.repair.tip": [
+		"Then click a building, ship or siege engine.",
+		"Danach Gebäude, Schiff oder Belagerungsgerät anklicken."
+	],
+	"command.rally": [
+		"Show the rally point",
+		"Sammelpunkt zeigen"
+	],
+	"command.back_to_work": [
+		"Back to work",
+		"Zurück an die Arbeit"
+	],
+	"command.guard": [
+		"Guard",
+		"Bewachen"
+	],
+	"command.guard.tip": [
+		"Then click whom to protect.",
+		"Danach anklicken, wer beschützt werden soll."
+	],
+	"command.remove_guard": [
+		"Stop guarding",
+		"Nicht mehr bewachen"
+	],
+	"command.barter": [
+		"Barter and trade",
+		"Tauschen und Handel"
+	],
+	"command.patrol": [
+		"Patrol",
+		"Patrouillieren"
+	],
+	"command.patrol.tip": [
+		"Then click the other end of the way.",
+		"Danach das andere Ende des Weges anklicken."
+	],
+	"command.call_to_arms": [
+		"Call to arms",
+		"Zu den Waffen"
+	],
+	"command.call_to_arms.tip": [
+		"Bring carried goods home and go there to fight.",
+		"Getragenes abliefern und dorthin in den Kampf ziehen."
+	],
+	"command.share": [
+		"Share with allies",
+		"Mit Verbündeten teilen"
+	],
+	"command.share.tip": [
+		"Allies may bring their goods here.",
+		"Verbündete dürfen hier abliefern."
+	],
+	"command.unshare": [
+		"No longer share",
+		"Nicht mehr teilen"
+	],
+	"command.shared": [
+		"Shared dropsite",
+		"Geteiltes Lager"
+	],
+	"command.shared.tip": [
+		"You may bring your goods here.",
+		"Du darfst hier abliefern."
+	],
+	"command.auto_queue": [
+		"Autoqueue on",
+		"Dauerausbildung an"
+	],
+	"command.auto_queue.tip": [
+		"Trains the same units again and again.",
+		"Bildet dieselben Einheiten immer wieder aus."
+	],
+	"command.auto_queue_off": [
+		"Autoqueue off",
+		"Dauerausbildung aus"
+	],
+	"command.alarm": [
+		"Raise the alarm",
+		"Alarm geben"
+	],
+	"command.alarm.tip": [
+		"Defenseless people nearby seek refuge in buildings.",
+		"Wehrlose in der Nähe flüchten in Gebäude."
+	],
+	"command.alarm_end": [
+		"End the alarm",
+		"Alarm beenden"
+	],
+	"command.alarm_end.tip": [
+		"Everybody returns to work.",
+		"Alle gehen zurück an die Arbeit."
+	],
+	"delete.question": [
+		"Really destroy everything that is selected?",
+		"Wirklich alles Ausgewählte zerstören?"
+	],
+	"delete.captured": [
+		"Impossible: enemies hold half of the capture points or more.",
+		"Geht nicht: Feinde halten mindestens die Hälfte der Eroberungspunkte."
+	],
+	"delete.never": [
+		"This cannot be destroyed.",
+		"Das kann man nicht zerstören."
+	],
+	"barter.title": [
+		"Barter",
+		"Tauschen"
+	],
+	"barter.none": [
+		"You need a market for this.",
+		"Dafür brauchst du einen Markt."
+	],
+	"barter.sell": [
+		"Give",
+		"Abgeben"
+	],
+	"barter.buy": [
+		"Get",
+		"Bekommen"
+	],
+	"barter.sell.what": [
+		"Give %s",
+		"%s abgeben"
+	],
+	"barter.buy.what": [
+		"Get %s",
+		"%s bekommen"
+	],
+	"barter.tip": [
+		"Choose above what you give, then click below what you want. Shift: five times as much. Every deal makes the next one more expensive, over time prices recover.",
+		"Wähl oben, was du abgibst, und klick unten an, was du willst. Umschalt: fünfmal so viel. Jeder Tausch macht den nächsten teurer, mit der Zeit erholen sich die Preise."
+	],
+	"trade.title": [
+		"Barter and trade",
+		"Tauschen und Handel"
+	],
+	"trade.goods": [
+		"What traders bring home",
+		"Was die Händler mitbringen"
+	],
+	"trade.goods.tip": [
+		"Click a good, then use + and − of the others to move shares. Shift + click: only this good.",
+		"Klick eine Ware an und verschieb mit + und − der anderen die Anteile. Umschalt + Klick: nur diese Ware."
+	],
+	"trade.land": [
+		"Traders on the way: %d",
+		"Händler unterwegs: %d"
+	],
+	"trade.ship": [
+		"Merchant ships on the way: %d",
+		"Handelsschiffe unterwegs: %d"
+	],
+	"trade.idle": [
+		"(%d without a route)",
+		"(%d ohne Route)"
+	],
+	"trade.first": [
+		"First market of the route",
+		"Erster Markt der Route"
+	],
+	"trade.second": [
+		"Second market: %d per journey",
+		"Zweiter Markt: %d pro Fahrt"
+	],
+	"diplomacy.title": [
+		"Diplomacy",
+		"Diplomatie"
+	],
+	"diplomacy.name": [
+		"Player",
+		"Spieler"
+	],
+	"diplomacy.civ": [
+		"Civilization",
+		"Volk"
+	],
+	"diplomacy.theirs": [
+		"Toward you",
+		"Haltung zu dir"
+	],
+	"diplomacy.own": [
+		"Your stance",
+		"Deine Haltung"
+	],
+	"diplomacy.tribute": [
+		"Tribute",
+		"Tribut"
+	],
+	"diplomacy.requests": [
+		"Requests",
+		"Anfragen"
+	],
+	"diplomacy.make.ally": [
+		"Make an ally",
+		"Zum Verbündeten machen"
+	],
+	"diplomacy.make.neutral": [
+		"Stay neutral",
+		"Neutral bleiben"
+	],
+	"diplomacy.make.enemy": [
+		"Declare war",
+		"Krieg erklären"
+	],
+	"diplomacy.give": [
+		"Give %d %s to %s",
+		"%d %s an %s geben"
+	],
+	"diplomacy.give.more": [
+		"Hold %s for more",
+		"Mit %s mehr"
+	],
+	"diplomacy.ask_attack": [
+		"Ask your allies to attack this enemy",
+		"Verbündete bitten, diesen Feind anzugreifen"
+	],
+	"diplomacy.spy": [
+		"Bribe one of their units and share its sight for a while",
+		"Eine ihrer Einheiten bestechen und eine Zeit lang durch ihre Augen sehen"
+	],
+	"stance_to.ally": [
+		"Ally",
+		"Verbündet"
+	],
+	"stance_to.neutral": [
+		"Neutral",
+		"Neutral"
+	],
+	"stance_to.enemy": [
+		"Enemy",
+		"Feindlich"
+	],
+	"player.computer": [
+		"Played by the computer",
+		"Vom Computer gespielt"
+	],
+	"objectives.title": [
+		"Objectives and rules",
+		"Ziele und Regeln"
+	],
+	"countdown.ceasefire": [
+		"Ceasefire for another %s",
+		"Waffenruhe noch %s"
+	],
+	"countdown.wonder": [
+		"%s will win with a wonder in %s",
+		"%s siegt mit einem Weltwunder in %s"
+	],
+	"countdown.wonder.own": [
+		"You will win with your wonder in %s",
+		"Du siegst mit deinem Weltwunder in %s"
+	],
+	"countdown.relics": [
+		"%s holds all relics and will win in %s",
+		"%s hält alle Relikte und siegt in %s"
+	],
+	"countdown.relics.own": [
+		"You hold all relics and will win in %s",
+		"Du hältst alle Relikte und siegst in %s"
+	],
+	"news.attack": [
+		"You are being attacked by %s!",
+		"Du wirst von %s angegriffen!"
+	],
+	"news.attack.animals": [
+		"Your livestock is being attacked by %s!",
+		"Dein Vieh wird von %s angegriffen!"
+	],
+	"news.phase.own": [
+		"You have reached the %s.",
+		"Du hast die %s erreicht."
+	],
+	"news.phase": [
+		"%s has reached the %s.",
+		"%s hat die %s erreicht."
+	],
+	"news.researched": [
+		"Researched: %s",
+		"Erforscht: %s"
+	],
+	"news.tribute.sent": [
+		"You have sent %s: %s",
+		"Du hast an %s geschickt: %s"
+	],
+	"news.tribute.got": [
+		"%s has sent you: %s",
+		"%s hat dir geschickt: %s"
+	],
+	"news.tribute": [
+		"%s has sent %s: %s",
+		"%s hat an %s geschickt: %s"
+	],
+	"news.bartered": [
+		"%s has bartered: %s",
+		"%s hat getauscht: %s"
+	],
+	"news.defeated": [
+		"%s has been defeated.",
+		"%s ist besiegt."
+	],
+	"news.defeated.own": [
+		"You have been defeated!",
+		"Du bist besiegt!"
+	],
+	"news.won": [
+		"%s has won.",
+		"%s hat gewonnen."
+	],
+	"news.won.own": [
+		"You have won!",
+		"Du hast gewonnen!"
+	],
+	"news.lost_to": [
+		"%s has been captured by %s!",
+		"%s wurde von %s erobert!"
+	],
+	"news.captured": [
+		"You have captured %s.",
+		"Du hast erobert: %s"
+	],
+	"news.asked_attack": [
+		"You asked your allies to attack %s.",
+		"Du hast deine Verbündeten gebeten, %s anzugreifen."
+	],
+	"news.diplomacy.own.ally": [
+		"You are now allied with %s.",
+		"Du bist jetzt mit %s verbündet."
+	],
+	"news.diplomacy.own.neutral": [
+		"You are now neutral toward %s.",
+		"Du bist jetzt neutral gegenüber %s."
+	],
+	"news.diplomacy.own.enemy": [
+		"You are now at war with %s.",
+		"Du bist jetzt im Krieg mit %s."
+	],
+	"news.diplomacy.to.ally": [
+		"%s is now allied with you.",
+		"%s ist jetzt mit dir verbündet."
+	],
+	"news.diplomacy.to.neutral": [
+		"%s is now neutral toward you.",
+		"%s ist dir gegenüber jetzt neutral."
+	],
+	"news.diplomacy.to.enemy": [
+		"%s has declared war on you!",
+		"%s hat dir den Krieg erklärt!"
+	],
+	"news.diplomacy.ally": [
+		"%s is now allied with %s.",
+		"%s ist jetzt mit %s verbündet."
+	],
+	"news.diplomacy.neutral": [
+		"%s is now neutral toward %s.",
+		"%s ist jetzt neutral gegenüber %s."
+	],
+	"news.diplomacy.enemy": [
+		"%s has declared war on %s.",
+		"%s hat %s den Krieg erklärt."
+	],
+	"news.saved": [
+		"The match has been saved.",
+		"Die Partie ist gespeichert."
+	],
+	"news.flare": [
+		"%s points at a place.",
+		"%s weist auf einen Ort hin."
+	],
+	"chat.title": [
+		"Chat",
+		"Chat"
+	],
+	"chat.all": [
+		"Chat and news",
+		"Chat und Meldungen"
+	],
+	"chat.players": [
+		"Chat of the players",
+		"Chat der Spieler"
+	],
+	"chat.news": [
+		"News of the match",
+		"Meldungen der Partie"
+	],
+	"chat.to.all": [
+		"Everybody",
+		"An alle"
+	],
+	"chat.to.allies": [
+		"Allies",
+		"Verbündete"
+	],
+	"chat.to.enemies": [
+		"Enemies",
+		"Feinde"
+	],
+	"chat.write": [
+		"Write something …",
+		"Schreib etwas …"
+	],
+	"chat.send": [
+		"Send",
+		"Senden"
+	],
+	"chat.observer": [
+		"Observer",
+		"Zuschauer"
+	],
+	"ask.title": [
+		"Sure?",
+		"Sicher?"
+	],
+	"ask.yes": [
+		"Yes",
+		"Ja"
+	],
+	"ask.no": [
+		"No",
+		"Nein"
+	],
+	"ask.ok": [
+		"All right",
+		"Alles klar"
+	],
+	"menu.title": [
+		"Menu",
+		"Menü"
+	],
+	"menu.continue": [
+		"Continue",
+		"Weiterspielen"
+	],
+	"menu.save": [
+		"Save",
+		"Speichern"
+	],
+	"menu.load": [
+		"Load",
+		"Laden"
+	],
+	"menu.summary": [
+		"Summary",
+		"Auswertung"
+	],
+	"menu.structree": [
+		"Structure Tree",
+		"Gebäudebaum"
+	],
+	"menu.civinfo": [
+		"Civilizations",
+		"Völker"
+	],
+	"menu.manual": [
+		"Manual",
+		"Handbuch"
+	],
+	"menu.options": [
+		"Options",
+		"Einstellungen"
+	],
+	"menu.hotkeys": [
+		"Hotkeys",
+		"Tastenbelegung"
+	],
+	"menu.pause": [
+		"Pause",
+		"Pause"
+	],
+	"menu.resign": [
+		"Resign",
+		"Aufgeben"
+	],
+	"menu.resign.ask": [
+		"Do you really want to give up this match?",
+		"Willst du die Partie wirklich aufgeben?"
+	],
+	"menu.leave": [
+		"Leave the match",
+		"Partie verlassen"
+	],
+	"menu.leave.ask": [
+		"Leave the match? Unsaved progress is lost.",
+		"Partie verlassen? Was nicht gespeichert ist, geht verloren."
+	],
+	"menu.credits": [
+		"Credits",
+		"Mitwirkende"
+	],
+	"menu.play": [
+		"Single player",
+		"Einzelspieler"
+	],
+	"menu.multiplayer": [
+		"Multiplayer",
+		"Mehrspieler"
+	],
+	"menu.learn": [
+		"Learn to play",
+		"Spielen lernen"
+	],
+	"menu.tutorial": [
+		"Tutorial",
+		"Tutorial"
+	],
+	"menu.campaigns": [
+		"Campaigns",
+		"Kampagnen"
+	],
+	"menu.match": [
+		"New match",
+		"Neue Partie"
+	],
+	"menu.replays": [
+		"Replays",
+		"Aufzeichnungen"
+	],
+	"menu.editor": [
+		"Map editor",
+		"Karteneditor"
+	],
+	"menu.tips": [
+		"Tips",
+		"Tipps"
+	],
+	"menu.quit": [
+		"Quit",
+		"Beenden"
+	],
+	"menu.quit.ask": [
+		"Quit the game?",
+		"Spiel beenden?"
+	],
+	"rules.endless": [
+		"No winner",
+		"Kein Sieger"
+	],
+	"rules.endless.tip": [
+		"The match never ends, even if everybody is defeated.",
+		"Die Partie endet nie, auch wenn alle besiegt sind."
+	],
+	"rules.relics": [
+		"Relics",
+		"Relikte"
+	],
+	"rules.heroes": [
+		"Heroes",
+		"Helden"
+	],
+	"rules.heroes.hide": [
+		"Heroes may hide in buildings.",
+		"Helden dürfen sich in Gebäuden verstecken."
+	],
+	"rules.heroes.exposed": [
+		"Heroes cannot hide in buildings and are open to raids.",
+		"Helden können sich nicht in Gebäuden verstecken und sind Überfällen ausgesetzt."
+	],
+	"rules.teams": [
+		"Fixed teams",
+		"Feste Teams"
+	],
+	"rules.teams.tip": [
+		"Nobody can change sides.",
+		"Niemand kann die Seite wechseln."
+	],
+	"rules.diplomacy": [
+		"Diplomacy",
+		"Diplomatie"
+	],
+	"rules.diplomacy.tip": [
+		"Players can make alliances and break them.",
+		"Spieler können Bündnisse schließen und brechen."
+	],
+	"rules.last": [
+		"Last man standing",
+		"Nur einer gewinnt"
+	],
+	"rules.last.tip": [
+		"Even allies have to fight until only one is left.",
+		"Auch Verbündete müssen kämpfen, bis nur einer übrig ist."
+	],
+	"rules.allied": [
+		"Victory together",
+		"Gemeinsamer Sieg"
+	],
+	"rules.allied.tip": [
+		"If one player wins, the allies win too.",
+		"Gewinnt ein Spieler, gewinnen seine Verbündeten mit."
+	],
+	"rules.ceasefire": [
+		"Ceasefire",
+		"Waffenruhe"
+	],
+	"rules.ceasefire.none": [
+		"none",
+		"keine"
+	],
+	"rules.ceasefire.tip": [
+		"Nobody can attack others for %d minutes.",
+		"%d Minuten lang kann niemand andere angreifen."
+	],
+	"rules.map": [
+		"Map",
+		"Karte"
+	],
+	"rules.about": [
+		"About the map",
+		"Zur Karte"
+	],
+	"rules.resources": [
+		"Starting resources",
+		"Startrohstoffe"
+	],
+	"rules.population": [
+		"Largest population",
+		"Größte Bevölkerung"
+	],
+	"rules.population.player": [
+		"each player",
+		"je Spieler"
+	],
+	"rules.population.team": [
+		"each team",
+		"je Team"
+	],
+	"rules.population.world": [
+		"everybody together",
+		"alle zusammen"
+	],
+	"rules.nomad": [
+		"Nomads",
+		"Nomaden"
+	],
+	"rules.nomad.tip": [
+		"Everybody starts without a town and has to find a place for it.",
+		"Alle starten ohne Stadt und müssen erst einen Platz dafür finden."
+	],
+	"rules.revealed": [
+		"Open map",
+		"Offene Karte"
+	],
+	"rules.revealed.tip": [
+		"Everybody sees everything.",
+		"Alle sehen alles."
+	],
+	"rules.explored": [
+		"Explored map",
+		"Erkundete Karte"
+	],
+	"rules.explored.tip": [
+		"The landscape is known, but not what others do.",
+		"Die Landschaft ist bekannt, aber nicht, was andere tun."
+	],
+	"rules.ally_view": [
+		"Shared sight",
+		"Geteilte Sicht"
+	],
+	"rules.ally_view.tip": [
+		"Allies share what they see from the start.",
+		"Verbündete teilen von Anfang an, was sie sehen."
+	],
+	"rules.no_treasures": [
+		"No treasures",
+		"Keine Schätze"
+	],
+	"rules.no_treasures.tip": [
+		"There are no treasures on the map.",
+		"Auf der Karte liegen keine Schätze."
+	],
+	"rules.no_spies": [
+		"No bribes",
+		"Keine Bestechung"
+	],
+	"rules.no_spies.tip": [
+		"Units of others cannot be bribed.",
+		"Fremde Einheiten kann man nicht bestechen."
+	],
+	"rules.cheats": [
+		"Cheats",
+		"Cheats"
+	],
+	"rules.cheats.tip": [
+		"Cheats can be used.",
+		"Cheats sind erlaubt."
+	],
+	"computer.0": [
+		"Sandbox",
+		"Übungspuppe"
+	],
+	"computer.1": [
+		"Very easy",
+		"Sehr leicht"
+	],
+	"computer.2": [
+		"Easy",
+		"Leicht"
+	],
+	"computer.3": [
+		"Medium",
+		"Mittel"
+	],
+	"computer.4": [
+		"Hard",
+		"Schwer"
+	],
+	"computer.5": [
+		"Very hard",
+		"Sehr schwer"
+	],
+	"behaviour.random": [
+		"Any behavior",
+		"Beliebiges Verhalten"
+	],
+	"behaviour.balanced": [
+		"Balanced",
+		"Ausgewogen"
+	],
+	"behaviour.aggressive": [
+		"Aggressive",
+		"Aggressiv"
+	],
+	"behaviour.defensive": [
+		"Defensive",
+		"Defensiv"
+	],
+	"viewer.researched_by": [
+		"Researched in",
+		"Erforscht in"
+	],
+	"viewer.built_by": [
+		"Built by",
+		"Gebaut von"
+	],
+	"viewer.trained_by": [
+		"Trained in",
+		"Ausgebildet in"
+	],
+	"viewer.trains": [
+		"Trains",
+		"Bildet aus"
+	],
+	"viewer.builds": [
+		"Builds",
+		"Baut"
+	],
+	"viewer.changes_to": [
+		"Can be converted to",
+		"Umwandelbar in"
+	],
+	"viewer.researches": [
+		"Researches",
+		"Erforscht"
+	],
+	"tree.builders": [
+		"Units that build",
+		"Einheiten, die bauen"
+	],
+	"civ.bonuses": [
+		"Bonuses",
+		"Boni"
+	],
+	"civ.team_bonuses": [
+		"Team bonuses",
+		"Teamboni"
+	],
+	"civ.heroes": [
+		"Heroes",
+		"Helden"
+	],
+	"civ.buildings": [
+		"Special buildings",
+		"Besondere Gebäude"
+	],
+	"civ.technologies": [
+		"Special technologies",
+		"Besondere Technologien"
+	],
+	"summary.title": [
+		"Summary",
+		"Auswertung"
+	],
+	"summary.time": [
+		"%s played",
+		"%s gespielt"
+	],
+	"summary.player": [
+		"Player",
+		"Spieler"
+	],
+	"summary.score": [
+		"Score",
+		"Punkte"
+	],
+	"summary.total": [
+		"Total",
+		"Gesamt"
+	],
+	"summary.economy": [
+		"Economy",
+		"Wirtschaft"
+	],
+	"summary.military": [
+		"Military",
+		"Militär"
+	],
+	"summary.exploration": [
+		"Exploration",
+		"Erkundung"
+	],
+	"summary.buildings": [
+		"Buildings",
+		"Gebäude"
+	],
+	"summary.buildings.tip": [
+		"{made}built{/} / {beaten}destroyed{/} / {taken}captured{/} / {lost}lost{/}",
+		"{made}gebaut{/} / {beaten}zerstört{/} / {taken}erobert{/} / {lost}verloren{/}"
+	],
+	"summary.houses": [
+		"Houses",
+		"Häuser"
+	],
+	"summary.outposts": [
+		"Outposts",
+		"Außenposten"
+	],
+	"summary.fortresses": [
+		"Fortresses",
+		"Festungen"
+	],
+	"summary.centres": [
+		"Civ centers",
+		"Stadtzentren"
+	],
+	"summary.wonders": [
+		"Wonders",
+		"Weltwunder"
+	],
+	"summary.units": [
+		"Units",
+		"Einheiten"
+	],
+	"summary.units.tip": [
+		"{made}trained{/} / {beaten}killed{/} / {lost}lost{/}",
+		"{made}ausgebildet{/} / {beaten}getötet{/} / {lost}verloren{/}"
+	],
+	"summary.resources": [
+		"Resources",
+		"Rohstoffe"
+	],
+	"summary.resources.tip": [
+		"{beaten}gathered or received{/} / {lost}used or sent{/}",
+		"{beaten}gesammelt oder erhalten{/} / {lost}verbraucht oder verschickt{/}"
+	],
+	"summary.tributes": [
+		"Tributes",
+		"Tribute"
+	],
+	"summary.treasures": [
+		"Treasures",
+		"Schätze"
+	],
+	"summary.loot": [
+		"Loot",
+		"Beute"
+	],
+	"summary.livestock": [
+		"Livestock",
+		"Vieh"
+	],
+	"summary.market": [
+		"Market",
+		"Markt"
+	],
+	"summary.market.tip": [
+		"{beaten}received{/} / {lost}given{/}; barter shows how much of the goods given came back.",
+		"{beaten}bekommen{/} / {lost}abgegeben{/}; Tauschen zeigt, wie viel von den abgegebenen Waren zurückkam."
+	],
+	"summary.trade": [
+		"Trade income",
+		"Handelsgewinn"
+	],
+	"summary.barter": [
+		"Barter efficiency",
+		"Tausch-Ausbeute"
+	],
+	"summary.other": [
+		"Other",
+		"Weiteres"
+	],
+	"summary.other.tip": [
+		"Bribes: {beaten}successful{/} / {lost}failed{/}",
+		"Bestechungen: {beaten}gelungen{/} / {lost}gescheitert{/}"
+	],
+	"summary.kill_ratio": [
+		"Kills per loss",
+		"Siege je Verlust"
+	],
+	"summary.land_most": [
+		"Land at the peak",
+		"Land zur besten Zeit"
+	],
+	"summary.land": [
+		"Land",
+		"Land"
+	],
+	"summary.explored": [
+		"Explored",
+		"Erkundet"
+	],
+	"summary.vegetarian": [
+		"Vegetarian food",
+		"Pflanzliche Nahrung"
+	],
+	"summary.civilians": [
+		"Share of civilians",
+		"Anteil Zivilisten"
+	],
+	"summary.bribes": [
+		"Bribes",
+		"Bestechungen"
+	],
+	"summary.charts": [
+		"Charts",
+		"Verlauf"
+	],
+	"options.general": [
+		"General",
+		"Allgemein"
+	],
+	"options.picture": [
+		"Graphics",
+		"Grafik"
+	],
+	"options.sound": [
+		"Sound",
+		"Ton"
+	],
+	"options.camera": [
+		"Camera & mouse",
+		"Kamera & Maus"
+	],
+	"options.messages": [
+		"Messages",
+		"Meldungen"
+	],
+	"options.view": [
+		"Display",
+		"Anzeige"
+	],
+	"options.game": [
+		"Gameplay",
+		"Spiel"
+	],
+	"options.reset": [
+		"Reset this page",
+		"Diese Seite zurücksetzen"
+	],
+	"options.never": [
+		"Never",
+		"Nie"
+	],
+	"options.unlimited": [
+		"Any",
+		"Beliebig"
+	],
+	"options.off": [
+		"Off",
+		"Aus"
+	],
+	"options.low": [
+		"Low",
+		"Niedrig"
+	],
+	"options.middle": [
+		"Medium",
+		"Mittel"
+	],
+	"options.high": [
+		"High",
+		"Hoch"
+	],
+	"options.language": [
+		"Language",
+		"Sprache"
+	],
+	"options.language.system": [
+		"Like the system",
+		"Wie das System"
+	],
+	"options.player_name": [
+		"Your name",
+		"Dein Name"
+	],
+	"options.pause_in_background": [
+		"Pause in the background",
+		"Im Hintergrund anhalten"
+	],
+	"options.pause_in_background.tip": [
+		"The match waits while another window is in front.",
+		"Die Partie wartet, solange ein anderes Fenster vorn ist."
+	],
+	"options.autosave": [
+		"Save by itself every",
+		"Selbst speichern alle"
+	],
+	"options.tips": [
+		"Tips while loading",
+		"Tipps beim Laden"
+	],
+	"options.fullscreen": [
+		"Fullscreen",
+		"Vollbild"
+	],
+	"options.vsync": [
+		"Vertical synchronization",
+		"Vertikale Synchronisation"
+	],
+	"options.vsync.tip": [
+		"Prevents torn pictures.",
+		"Verhindert zerrissene Bilder."
+	],
+	"options.fps_limit": [
+		"Most pictures per second",
+		"Höchste Bildrate"
+	],
+	"options.scale": [
+		"Size of the interface",
+		"Größe der Oberfläche"
+	],
+	"options.resolution": [
+		"Resolution of the world",
+		"Auflösung der Welt"
+	],
+	"options.resolution.tip": [
+		"Automatic keeps the game fluent: if the graphics card is too slow, the world is drawn a little smaller and scaled up with FSR. The interface always stays sharp.",
+		"Automatisch hält das Spiel flüssig: Ist die Grafikkarte zu langsam, wird die Welt etwas kleiner gezeichnet und mit FSR hochgerechnet. Die Oberfläche bleibt immer scharf."
+	],
+	"options.antialiasing": [
+		"Smooth edges",
+		"Kantenglättung"
+	],
+	"options.shadows": [
+		"Shadows",
+		"Schatten"
+	],
+	"options.detail": [
+		"Detail in the distance",
+		"Details in der Ferne"
+	],
+	"options.glow": [
+		"Glow",
+		"Leuchten"
+	],
+	"options.brightness": [
+		"Brightness",
+		"Helligkeit"
+	],
+	"options.most_corpses": [
+		"Fallen soldiers that stay",
+		"Gefallene, die liegen bleiben"
+	],
+	"options.volume": [
+		"Everything",
+		"Gesamt"
+	],
+	"options.music": [
+		"Music",
+		"Musik"
+	],
+	"options.ambience": [
+		"Surroundings",
+		"Umgebung"
+	],
+	"options.sounds": [
+		"Work and fight",
+		"Arbeit und Kampf"
+	],
+	"options.voices": [
+		"Voices",
+		"Stimmen"
+	],
+	"options.interface_sounds": [
+		"Interface",
+		"Oberfläche"
+	],
+	"options.edge_scrolling": [
+		"Move at the edge of the screen",
+		"Am Bildrand bewegen"
+	],
+	"options.keep_mouse": [
+		"Keep the mouse in the window",
+		"Maus im Fenster halten"
+	],
+	"options.scroll_speed": [
+		"Speed of moving",
+		"Tempo beim Bewegen"
+	],
+	"options.turn_speed": [
+		"Speed of turning",
+		"Tempo beim Drehen"
+	],
+	"options.zoom_speed": [
+		"Speed of zooming",
+		"Tempo beim Zoomen"
+	],
+	"options.drag_speed": [
+		"Speed of dragging with the middle button",
+		"Tempo beim Ziehen mit der mittleren Taste"
+	],
+	"options.drag_inverted": [
+		"Invert dragging",
+		"Ziehen umkehren"
+	],
+	"options.zoom_to_mouse": [
+		"Zoom towards the mouse",
+		"Zur Maus hin zoomen"
+	],
+	"options.smooth_camera": [
+		"Soft camera movements",
+		"Weiche Kamerabewegungen"
+	],
+	"options.notify_tribute": [
+		"Tributes",
+		"Tribute"
+	],
+	"options.notify_phase": [
+		"Phases of you and your allies",
+		"Phasen von dir und deinen Verbündeten"
+	],
+	"options.notify_research": [
+		"Finished research",
+		"Fertige Forschung"
+	],
+	"options.tooltips_detailed": [
+		"Explanations with all values",
+		"Erklärungen mit allen Werten"
+	],
+	"options.health_bars": [
+		"Health bars",
+		"Lebensbalken"
+	],
+	"options.bars.selected": [
+		"Only the selection",
+		"Nur Ausgewählte"
+	],
+	"options.bars.hurt": [
+		"Also the wounded",
+		"Auch Verletzte"
+	],
+	"options.bars.all": [
+		"Everybody",
+		"Alle"
+	],
+	"options.show_rank": [
+		"Show ranks",
+		"Ränge zeigen"
+	],
+	"options.map_turns": [
+		"Map turns with the camera",
+		"Karte dreht sich mit"
+	],
+	"options.show_time": [
+		"Match time",
+		"Spielzeit"
+	],
+	"options.show_clock": [
+		"Clock",
+		"Uhrzeit"
+	],
+	"options.show_fps": [
+		"Pictures per second",
+		"Bildrate"
+	],
+	"options.attack_range": [
+		"Show the range of attacks",
+		"Reichweite von Angriffen zeigen"
+	],
+	"options.aura_range": [
+		"Show the range of auras",
+		"Reichweite von Auren zeigen"
+	],
+	"options.heal_range": [
+		"Show the range of healing",
+		"Reichweite von Heilung zeigen"
+	],
+	"options.batch_size": [
+		"Units per bundle",
+		"Einheiten pro Schub"
+	],
+	"options.batch_size.tip": [
+		"How many are trained with Shift + click.",
+		"So viele werden mit Umschalt + Klick ausgebildet."
+	],
+	"options.snap": [
+		"Buildings snap to others",
+		"Gebäude rasten an anderen ein"
+	],
+	"options.formation_only_for_walking": [
+		"Formations only for walks",
+		"Formationen nur beim Marschieren"
+	],
+	"options.one_group": [
+		"Everybody belongs to one group only",
+		"Jeder gehört nur zu einer Gruppe"
+	],
+	"options.wounded_below": [
+		"Counts as wounded below",
+		"Gilt als verletzt unter"
+	],
+	"options.drag_distance": [
+		"Distance until a click becomes a drag",
+		"Strecke, ab der ein Klick zum Ziehen wird"
+	],
+	"options.confirm_delete": [
+		"Ask before destroying",
+		"Vor dem Zerstören fragen"
+	],
+	"options.computer_level": [
+		"Usual computer player",
+		"Üblicher Computergegner"
+	],
+	"options.computer_behaviour": [
+		"Usual behavior of the computer",
+		"Übliches Verhalten des Computers"
+	],
+	"options.keep_setup": [
+		"Remember the last match setup",
+		"Letzte Spieleinstellungen merken"
+	],
+	"keys.camera": [
+		"Camera",
+		"Kamera"
+	],
+	"keys.selection": [
+		"Selection",
+		"Auswahl"
+	],
+	"keys.groups": [
+		"Groups",
+		"Gruppen"
+	],
+	"keys.orders": [
+		"Orders",
+		"Befehle"
+	],
+	"keys.production": [
+		"Building & training",
+		"Bauen & Ausbilden"
+	],
+	"keys.interface": [
+		"Interface",
+		"Oberfläche"
+	],
+	"keys.tip": [
+		"Click an action to change its keys.",
+		"Klick auf eine Aktion, um ihre Tasten zu ändern."
+	],
+	"keys.reset.ask": [
+		"Reset all keys?",
+		"Alle Tasten zurücksetzen?"
+	],
+	"keys.press": [
+		"Press keys or a mouse button …",
+		"Drück Tasten oder eine Maustaste …"
+	],
+	"keys.shared": [
+		"Used twice",
+		"Doppelt belegt"
+	],
+	"keys.shared.tip": [
+		"%s is also used for: %s",
+		"%s gilt auch für: %s"
+	],
+	"keys.camera.left": [
+		"To the left",
+		"Nach links"
+	],
+	"keys.camera.right": [
+		"To the right",
+		"Nach rechts"
+	],
+	"keys.camera.up": [
+		"Forward",
+		"Nach vorn"
+	],
+	"keys.camera.down": [
+		"Back",
+		"Zurück"
+	],
+	"keys.camera.turn_left": [
+		"Turn left",
+		"Nach links drehen"
+	],
+	"keys.camera.turn_right": [
+		"Turn right",
+		"Nach rechts drehen"
+	],
+	"keys.camera.zoom_in": [
+		"Zoom in",
+		"Heranzoomen"
+	],
+	"keys.camera.zoom_out": [
+		"Zoom out",
+		"Herauszoomen"
+	],
+	"keys.camera.reset": [
+		"Reset the camera",
+		"Kamera zurücksetzen"
+	],
+	"keys.camera.follow": [
+		"Follow the selection",
+		"Auswahl verfolgen"
+	],
+	"keys.camera.rally": [
+		"Show the rally point",
+		"Sammelpunkt zeigen"
+	],
+	"keys.camera.attack": [
+		"Show the last attack",
+		"Letzten Angriff zeigen"
+	],
+	"keys.camera.birdseye": [
+		"Bird's eye view",
+		"Vogelperspektive"
+	],
+	"keys.camera.jump": [
+		"Stored view %d",
+		"Gemerkte Ansicht %d"
+	],
+	"keys.camera.jump.set": [
+		"Store view %d",
+		"Ansicht %d merken"
+	],
+	"keys.selection.add": [
+		"Add to the selection",
+		"Zur Auswahl hinzufügen"
+	],
+	"keys.selection.remove": [
+		"Remove from the selection",
+		"Aus der Auswahl nehmen"
+	],
+	"keys.selection.military": [
+		"Only soldiers",
+		"Nur Soldaten"
+	],
+	"keys.selection.civil": [
+		"Only civilians",
+		"Nur Zivilisten"
+	],
+	"keys.selection.idle": [
+		"Only idle ones",
+		"Nur Untätige"
+	],
+	"keys.selection.wounded": [
+		"Only wounded ones",
+		"Nur Verletzte"
+	],
+	"keys.selection.idle_worker": [
+		"Next idle worker",
+		"Nächster untätiger Arbeiter"
+	],
+	"keys.selection.idle_builder": [
+		"Next idle builder",
+		"Nächster untätiger Bauarbeiter"
+	],
+	"keys.selection.idle_warrior": [
+		"Next idle warrior",
+		"Nächster untätiger Krieger"
+	],
+	"keys.selection.idle_unit": [
+		"Next idle unit",
+		"Nächste untätige Einheit"
+	],
+	"keys.selection.offscreen": [
+		"Also outside of the screen",
+		"Auch außerhalb des Bildes"
+	],
+	"keys.selection.single": [
+		"Single ones out of formations",
+		"Einzelne aus Formationen"
+	],
+	"keys.select_all_military": [
+		"All soldiers",
+		"Alle Soldaten"
+	],
+	"keys.select_buildings": [
+		"All buildings that train",
+		"Alle Ausbildungsgebäude"
+	],
+	"keys.group.select": [
+		"Select group %d",
+		"Gruppe %d wählen"
+	],
+	"keys.group.save": [
+		"Store as group %d",
+		"Als Gruppe %d merken"
+	],
+	"keys.group.add": [
+		"Add group %d",
+		"Gruppe %d hinzufügen"
+	],
+	"keys.kill": [
+		"Destroy",
+		"Zerstören"
+	],
+	"keys.stop": [
+		"Stop",
+		"Anhalten"
+	],
+	"keys.back_to_work": [
+		"Back to work",
+		"Zurück an die Arbeit"
+	],
+	"keys.unload": [
+		"Unload",
+		"Herauslassen"
+	],
+	"keys.move": [
+		"Always walk",
+		"Immer gehen"
+	],
+	"keys.attack": [
+		"Always attack instead of capturing",
+		"Angreifen statt erobern"
+	],
+	"keys.attack_move": [
+		"Walk and fight on the way",
+		"Gehen und unterwegs kämpfen"
+	],
+	"keys.attack_move_units": [
+		"Walk and fight only units",
+		"Gehen und nur Einheiten bekämpfen"
+	],
+	"keys.capture": [
+		"Capture",
+		"Erobern"
+	],
+	"keys.garrison": [
+		"Garrison",
+		"Einquartieren"
+	],
+	"keys.occupy": [
+		"Take a turret point",
+		"Posten beziehen"
+	],
+	"keys.guard": [
+		"Guard",
+		"Bewachen"
+	],
+	"keys.patrol": [
+		"Patrol",
+		"Patrouillieren"
+	],
+	"keys.repair": [
+		"Repair",
+		"Reparieren"
+	],
+	"keys.call_to_arms": [
+		"Call to arms",
+		"Zu den Waffen"
+	],
+	"keys.focus_fire": [
+		"Buildings: aim at one target",
+		"Gebäude: ein Ziel beschießen"
+	],
+	"keys.queue": [
+		"Add to the orders",
+		"An die Befehle anhängen"
+	],
+	"keys.front": [
+		"Do it first",
+		"Als Erstes erledigen"
+	],
+	"keys.order_one": [
+		"Only one unit",
+		"Nur eine Einheit"
+	],
+	"keys.formation.toggle": [
+		"Walk in formation or loosely",
+		"In Formation oder lose gehen"
+	],
+	"keys.auto_rally": [
+		"Rally point for new workers at the building",
+		"Sammelpunkt am Gebäude selbst"
+	],
+	"keys.no_confirmation": [
+		"Without asking",
+		"Ohne Nachfrage"
+	],
+	"keys.unload_kind": [
+		"Unload all of a kind",
+		"Alle einer Art herauslassen"
+	],
+	"keys.deselect_group": [
+		"Without this group",
+		"Ohne diese Gruppe"
+	],
+	"keys.train": [
+		"Train from place %d",
+		"Ausbilden: Platz %d"
+	],
+	"keys.batch": [
+		"Train in bundles",
+		"Im Schub ausbilden"
+	],
+	"keys.auto_queue": [
+		"Autoqueue",
+		"Dauerausbildung"
+	],
+	"keys.turn.left": [
+		"Turn a building left",
+		"Gebäude nach links drehen"
+	],
+	"keys.turn.right": [
+		"Turn a building right",
+		"Gebäude nach rechts drehen"
+	],
+	"keys.snap": [
+		"Snap or not",
+		"Einrasten oder nicht"
+	],
+	"keys.tab.next": [
+		"Next page",
+		"Nächste Seite"
+	],
+	"keys.menu": [
+		"Menu",
+		"Menü"
+	],
+	"keys.chat": [
+		"Chat",
+		"Chat"
+	],
+	"keys.team_chat": [
+		"Chat with allies",
+		"Chat mit Verbündeten"
+	],
+	"keys.private_chat": [
+		"Chat with one player",
+		"Chat mit einem Spieler"
+	],
+	"keys.diplomacy": [
+		"Diplomacy",
+		"Diplomatie"
+	],
+	"keys.barter": [
+		"Barter and trade",
+		"Tauschen und Handel"
+	],
+	"keys.match_settings": [
+		"Objectives and rules",
+		"Ziele und Regeln"
+	],
+	"keys.summary": [
+		"Summary",
+		"Auswertung"
+	],
+	"keys.structree": [
+		"Structure Tree",
+		"Gebäudebaum"
+	],
+	"keys.civinfo": [
+		"Civilizations",
+		"Völker"
+	],
+	"keys.tutorial": [
+		"Tutorial panel",
+		"Tutorial-Fenster"
+	],
+	"keys.pause": [
+		"Pause",
+		"Pause"
+	],
+	"keys.quicksave": [
+		"Quick save",
+		"Schnell speichern"
+	],
+	"keys.quickload": [
+		"Quick load",
+		"Schnell laden"
+	],
+	"keys.flare": [
+		"Signal",
+		"Signal"
+	],
+	"keys.diplomacy_colours": [
+		"Diplomacy colors",
+		"Diplomatiefarben"
+	],
+	"keys.bars": [
+		"Health bars",
+		"Lebensbalken"
+	],
+	"keys.range.attack": [
+		"Range of attacks",
+		"Reichweite von Angriffen"
+	],
+	"keys.range.aura": [
+		"Range of auras",
+		"Reichweite von Auren"
+	],
+	"keys.range.heal": [
+		"Range of healing",
+		"Reichweite von Heilung"
+	],
+	"keys.hud": [
+		"Hide the interface",
+		"Oberfläche ausblenden"
+	],
+	"keys.fps": [
+		"Pictures per second",
+		"Bildrate"
+	],
+	"keys.clock": [
+		"Clock",
+		"Uhrzeit"
+	],
+	"keys.match_time": [
+		"Match time",
+		"Spielzeit"
+	],
+	"keys.screenshot": [
+		"Screenshot",
+		"Bildschirmfoto"
+	],
+	"keys.fullscreen": [
+		"Fullscreen",
+		"Vollbild"
+	],
+	"keys.developer": [
+		"Developer tools",
+		"Entwicklerwerkzeuge"
+	],
+	"keys.cancel": [
+		"Cancel, close",
+		"Abbrechen, schließen"
+	],
+	"keys.confirm": [
+		"Confirm",
+		"Bestätigen"
+	],
+	"saves.title.save": [
+		"Save the match",
+		"Partie speichern"
+	],
+	"saves.title.load": [
+		"Load a match",
+		"Partie laden"
+	],
+	"saves.none": [
+		"There are no saved matches yet.",
+		"Es gibt noch keine gespeicherten Partien."
+	],
+	"saves.name": [
+		"Name of the saved match",
+		"Name des Spielstands"
+	],
+	"saves.delete.ask": [
+		"Delete this saved match?",
+		"Diesen Spielstand löschen?"
+	],
+	"saves.overwrite.ask": [
+		"Overwrite this saved match?",
+		"Diesen Spielstand überschreiben?"
+	],
+	"saves.old": [
+		"From another version of the game",
+		"Aus einer anderen Version des Spiels"
+	],
+	"Some unit(s) can't go back to work": [
+		"Some units have no work to return to.",
+		"Einige Einheiten haben keine Arbeit, zu der sie zurückkönnten."
+	],
+	"Unable to unload unit(s).": [
+		"There is no room to let them out.",
+		"Zum Herauslassen ist kein Platz."
+	],
+	"You need to select a building that trains units.": [
+		"Select a building that trains units first.",
+		"Wähl zuerst ein Gebäude aus, das Einheiten ausbildet."
+	],
+	"You can attack now!": [
+		"You can attack now!",
+		"Ihr könnt jetzt angreifen!"
+	],
+	"Insufficient resources.": [
+		"Not enough resources.",
+		"Zu wenig Rohstoffe."
+	],
+	"Build limit reached": [
+		"The limit for these buildings is reached.",
+		"Mehr Gebäude dieser Art sind nicht erlaubt."
+	],
+	"Training limit reached": [
+		"The limit for these units is reached.",
+		"Mehr Einheiten dieser Art sind nicht erlaubt."
+	],
+	"Can't find free space to spawn trained units.": [
+		"There is no room for the trained units to come out.",
+		"Die ausgebildeten Einheiten finden draußen keinen Platz."
+	],
+	"Entity is producing. Cannot start upgrading.": [
+		"It is busy and cannot be converted now.",
+		"Es ist beschäftigt und kann gerade nicht umgewandelt werden."
+	],
+	"The production queue is full.": [
+		"The queue is full.",
+		"Die Warteschlange ist voll."
+	],
+	"There are no bribable units": [
+		"Nobody there can be bribed.",
+		"Dort lässt sich niemand bestechen."
+	],
+	"trade.cancel": [
+		"Stop trading with this market",
+		"Nicht mehr mit diesem Markt handeln"
+	],
+	"trade.gain": [
+		"Gain: %s per journey",
+		"Gewinn: %s pro Fahrt"
+	],
+	"trade.too_close": [
+		"Too close for a profit",
+		"Zu nah für einen Gewinn"
+	],
+	"saves.failed": [
+		"The match could not be saved.",
+		"Die Partie konnte nicht gespeichert werden."
+	],
+	"saves.delete": [
+		"Delete",
+		"Löschen"
+	],
+	"saves.quick": [
+		"Quick save",
+		"Schnell gespeichert"
+	],
+	"saves.auto": [
+		"Automatically saved",
+		"Automatisch gespeichert"
+	],
+	"load.wait": [
+		"The world is being built …",
+		"Die Welt entsteht …"
+	],
+	"load.failed": [
+		"The match could not be started",
+		"Die Partie konnte nicht gestartet werden"
+	],
+	"Something is in the way.": [
+		"Something is in the way.",
+		"Da steht etwas im Weg."
+	],
+	"Too close to a similar building.": [
+		"Too close to a similar building.",
+		"Zu nah an einem gleichen Gebäude."
+	],
+	"Too far away.": [
+		"Too far away.",
+		"Zu weit weg."
+	],
+	"The ground is not suitable.": [
+		"The ground is not suitable.",
+		"Der Boden ist hier ungeeignet."
+	],
+	"This cannot be built in allied territory.": [
+		"Not possible in allied territory.",
+		"Geht nicht in verbündetem Gebiet."
+	],
+	"This cannot be built in enemy territory.": [
+		"Not possible in enemy territory.",
+		"Geht nicht in feindlichem Gebiet."
+	],
+	"This cannot be built in neutral territory.": [
+		"Not possible in neutral territory.",
+		"Geht nicht in neutralem Gebiet."
+	],
+	"This cannot be built in unexplored area.": [
+		"Nobody has explored this place yet.",
+		"Hier war noch niemand von dir."
+	],
+	"This cannot be built in your own territory here.": [
+		"Not possible in your own territory.",
+		"Geht nicht in deinem eigenen Gebiet."
+	],
+	"This cannot be built yet.": [
+		"This cannot be built yet.",
+		"Das kannst du noch nicht bauen."
+	],
+	"This cannot be built.": [
+		"This cannot be built.",
+		"Das kann man hier nicht bauen."
+	],
+	"This must be built on the shore.": [
+		"This must be built on the shore.",
+		"Das muss am Ufer stehen."
+	],
+	"key.Left": [
+		"←",
+		"←"
+	],
+	"key.Right": [
+		"→",
+		"→"
+	],
+	"key.Up": [
+		"↑",
+		"↑"
+	],
+	"key.Down": [
+		"↓",
+		"↓"
+	],
+	"key.Kp Add": [
+		"Num +",
+		"Num +"
+	],
+	"key.Kp Subtract": [
+		"Num −",
+		"Num −"
+	],
+	"key.Kp Enter": [
+		"Num Enter",
+		"Num Eingabe"
+	],
+	"key.Backspace": [
+		"Backspace",
+		"Rücktaste"
+	],
+	"key.Tab": [
+		"Tab",
+		"Tab"
+	],
+	"key.Home": [
+		"Home",
+		"Pos1"
+	],
+	"key.End": [
+		"End",
+		"Ende"
+	],
+	"key.Insert": [
+		"Ins",
+		"Einfg"
+	],
+	"news.picture": [
+		"Picture saved: %s",
+		"Bild gespeichert: %s"
+	],
+	"setup.title": [
+		"New Match",
+		"Neue Partie"
+	],
+	"setup.start": [
+		"Start",
+		"Los geht’s"
+	],
+	"setup.back": [
+		"Back",
+		"Zurück"
+	],
+	"setup.players": [
+		"Players",
+		"Spieler"
+	],
+	"setup.count": [
+		"Number of players",
+		"Anzahl der Spieler"
+	],
+	"setup.who": [
+		"Who plays",
+		"Wer spielt"
+	],
+	"setup.who.me": [
+		"You",
+		"Du"
+	],
+	"setup.who.computer": [
+		"Computer",
+		"Computer"
+	],
+	"setup.who.closed": [
+		"Nobody",
+		"Niemand"
+	],
+	"setup.who.open": [
+		"Unassigned",
+		"Unbesetzt"
+	],
+	"setup.watch": [
+		"Only watch",
+		"Nur zuschauen"
+	],
+	"setup.watch.tip": [
+		"The computer plays for everybody and you see all of it.",
+		"Der Computer spielt für alle, und du siehst alles."
+	],
+	"setup.level": [
+		"Strength",
+		"Stärke"
+	],
+	"setup.behaviour": [
+		"Behavior",
+		"Verhalten"
+	],
+	"setup.civ": [
+		"Civilization",
+		"Volk"
+	],
+	"setup.civ.random": [
+		"Random",
+		"Zufällig"
+	],
+	"setup.team.none": [
+		"No team",
+		"Kein Team"
+	],
+	"setup.colour": [
+		"Color",
+		"Farbe"
+	],
+	"setup.reset_civs": [
+		"All civilizations random",
+		"Alle Völker zufällig"
+	],
+	"setup.reset_teams": [
+		"Remove teams",
+		"Teams auflösen"
+	],
+	"setup.two_teams": [
+		"Two teams",
+		"Zwei Teams"
+	],
+	"setup.tab.map": [
+		"Map",
+		"Karte"
+	],
+	"setup.tab.players": [
+		"Players",
+		"Spieler"
+	],
+	"setup.tab.rules": [
+		"Rules",
+		"Regeln"
+	],
+	"setup.kind": [
+		"Kind of map",
+		"Art der Karte"
+	],
+	"setup.kind.random": [
+		"Random map",
+		"Zufallskarte"
+	],
+	"setup.kind.random.tip": [
+		"Is created anew every time.",
+		"Entsteht jedes Mal neu."
+	],
+	"setup.kind.skirmish": [
+		"Skirmish",
+		"Gefecht"
+	],
+	"setup.kind.skirmish.tip": [
+		"A finished landscape with free choice of civilizations and rules.",
+		"Fertige Landschaft, Völker und Regeln frei wählbar."
+	],
+	"setup.kind.scenario": [
+		"Scenario",
+		"Szenario"
+	],
+	"setup.kind.scenario.tip": [
+		"A finished map with fixed players and rules.",
+		"Fertige Karte mit festgelegten Spielern und Regeln."
+	],
+	"setup.filter": [
+		"Selection",
+		"Auswahl"
+	],
+	"setup.filter.default": [
+		"Usual maps",
+		"Übliche Karten"
+	],
+	"setup.filter.naval": [
+		"With ships",
+		"Mit Schiffen"
+	],
+	"setup.filter.demo": [
+		"Demonstrations",
+		"Vorführungen"
+	],
+	"setup.filter.new": [
+		"New",
+		"Neu"
+	],
+	"setup.filter.multiplayer": [
+		"Good for several people",
+		"Gut für mehrere Leute"
+	],
+	"setup.filter.trigger": [
+		"With events",
+		"Mit Ereignissen"
+	],
+	"setup.filter.own": [
+		"Your own maps",
+		"Deine eigenen Karten"
+	],
+	"setup.filter.all": [
+		"All maps",
+		"Alle Karten"
+	],
+	"setup.map": [
+		"Map",
+		"Karte"
+	],
+	"setup.random_map": [
+		"Random map",
+		"Zufällige Karte"
+	],
+	"setup.random_map.tip": [
+		"One of the maps of this selection is taken when the match begins.",
+		"Beim Start wird eine Karte aus dieser Auswahl genommen."
+	],
+	"setup.browse": [
+		"Browse maps",
+		"Karten ansehen"
+	],
+	"setup.size": [
+		"Map size",
+		"Kartengröße"
+	],
+	"setup.size.tiny": [
+		"Tiny",
+		"Winzig"
+	],
+	"setup.size.small": [
+		"Small",
+		"Klein"
+	],
+	"setup.size.normal": [
+		"Normal",
+		"Normal"
+	],
+	"setup.size.medium": [
+		"Medium",
+		"Mittel"
+	],
+	"setup.size.large": [
+		"Large",
+		"Groß"
+	],
+	"setup.size.very_large": [
+		"Very large",
+		"Sehr groß"
+	],
+	"setup.size.giant": [
+		"Giant",
+		"Riesig"
+	],
+	"setup.size.tiny.tip": [
+		"Hardly any room, not even for the most basic resources.",
+		"Kaum Platz, selbst für die nötigsten Rohstoffe."
+	],
+	"setup.size.small.tip": [
+		"Good for two: the opponent is close, and there is still some room to expand.",
+		"Gut für zwei: Der Gegner ist nah, und etwas Platz zum Ausbreiten bleibt."
+	],
+	"setup.size.normal.tip": [
+		"Plenty of space for two, but even eight players fit.",
+		"Viel Platz für zwei, aber auch acht Spieler passen darauf."
+	],
+	"setup.size.medium.tip": [
+		"Ideal for four to eight players.",
+		"Ideal für vier bis acht Spieler."
+	],
+	"setup.size.large.tip": [
+		"Good when much of the map is water or mountains.",
+		"Gut, wenn viel Wasser oder Gebirge auf der Karte ist."
+	],
+	"setup.size.very_large.tip": [
+		"It takes long to reach the opponents.",
+		"Bis zum Gegner ist es weit."
+	],
+	"setup.size.giant.tip": [
+		"It takes very long to reach the opponents.",
+		"Bis zum Gegner ist es sehr weit."
+	],
+	"setup.biome": [
+		"Landscape",
+		"Landschaft"
+	],
+	"setup.placement": [
+		"Places of the players",
+		"Plätze der Spieler"
+	],
+	"setup.landscape": [
+		"Shape of the land",
+		"Form des Landes"
+	],
+	"setup.daytime": [
+		"Time of day",
+		"Tageszeit"
+	],
+	"setup.water": [
+		"Water",
+		"Wasser"
+	],
+	"setup.sea_rise": [
+		"Water rises after",
+		"Wasser steigt nach"
+	],
+	"setup.difficulty": [
+		"Difficulty of the map",
+		"Schwierigkeit der Karte"
+	],
+	"setup.seed": [
+		"Number of the map",
+		"Nummer der Karte"
+	],
+	"setup.seed.tip": [
+		"The same number always makes the same map. Leave it empty for a new one.",
+		"Dieselbe Nummer ergibt immer dieselbe Karte. Leer lassen für eine neue."
+	],
+	"setup.resources.very_low": [
+		"Very few",
+		"Sehr wenig"
+	],
+	"setup.resources.low": [
+		"Few",
+		"Wenig"
+	],
+	"setup.resources.medium": [
+		"Medium",
+		"Mittel"
+	],
+	"setup.resources.high": [
+		"Many",
+		"Viel"
+	],
+	"setup.resources.very_high": [
+		"Very many",
+		"Sehr viel"
+	],
+	"setup.resources.deathmatch": [
+		"Deathmatch",
+		"Materialschlacht"
+	],
+	"setup.population_kind": [
+		"Limit applies to",
+		"Grenze gilt für"
+	],
+	"setup.population.unlimited": [
+		"Unlimited",
+		"Unbegrenzt"
+	],
+	"setup.treasures": [
+		"Treasures",
+		"Schätze"
+	],
+	"setup.treasures.tip": [
+		"Treasures lie on the map that can be collected.",
+		"Auf der Karte liegen Schätze zum Einsammeln."
+	],
+	"setup.spies": [
+		"Bribing",
+		"Bestechung"
+	],
+	"setup.spies.tip": [
+		"Units of others can be bribed to share what they see.",
+		"Man kann fremde Einheiten bestechen, damit sie ihre Sicht teilen."
+	],
+	"setup.speed": [
+		"Speed",
+		"Tempo"
+	],
+	"setup.victory": [
+		"How to win",
+		"Wie man gewinnt"
+	],
+	"setup.minutes.none": [
+		"immediately",
+		"sofort"
+	],
+	"setup.regicide_garrison": [
+		"Heroes may hide",
+		"Helden dürfen sich verstecken"
+	],
+	"setup.wonder_minutes": [
+		"Hold the wonder for",
+		"Weltwunder halten für"
+	],
+	"setup.relic_minutes": [
+		"Hold the relics for",
+		"Relikte halten für"
+	],
+	"setup.survivors": [
+		"Survivors join allies",
+		"Überlebende schließen sich an"
+	],
+	"setup.survivors.tip": [
+		"Soldiers of a defeated player go over to an ally instead of dying. This is not part of the original rules.",
+		"Soldaten eines besiegten Spielers gehen zu einem Verbündeten über, statt zu sterben. Das gehört nicht zu den ursprünglichen Regeln."
+	],
+	"setup.templates": [
+		"Templates",
+		"Vorlagen"
+	],
+	"setup.templates.save": [
+		"Store this setup",
+		"Diese Einstellungen merken"
+	],
+	"setup.templates.name": [
+		"Name of the template",
+		"Name der Vorlage"
+	],
+	"setup.templates.none": [
+		"No templates yet.",
+		"Noch keine Vorlagen."
+	],
+	"setup.templates.usual": [
+		"Original settings",
+		"Grundeinstellung"
+	],
+	"setup.templates.delete": [
+		"Delete the template “%s”?",
+		"Vorlage „%s“ löschen?"
+	],
+	"setup.problem.map": [
+		"Choose a map first.",
+		"Wähl zuerst eine Karte."
+	],
+	"setup.problem.players": [
+		"Somebody has to play.",
+		"Irgendjemand muss spielen."
+	],
+	"setup.warning.teams": [
+		"Everybody is in the same team: the match is won at once.",
+		"Alle sind im selben Team: Die Partie ist sofort gewonnen."
+	],
+	"setup.warning.naval": [
+		"Very weak computers hardly build ships.",
+		"Sehr schwache Computergegner bauen kaum Schiffe."
+	],
+	"setup.warning.small": [
+		"This map is very small for so many players.",
+		"Diese Karte ist für so viele Spieler sehr klein."
+	],
+	"setup.fixed": [
+		"A scenario decides this itself.",
+		"Das legt ein Szenario selbst fest."
+	],
+	"maps.title": [
+		"Maps",
+		"Karten"
+	],
+	"maps.search": [
+		"Search …",
+		"Suchen …"
+	],
+	"maps.take": [
+		"Take this map",
+		"Diese Karte nehmen"
+	],
+	"maps.play": [
+		"Play this map",
+		"Diese Karte spielen"
+	],
+	"maps.players": [
+		"For %d players",
+		"Für %d Spieler"
+	],
+	"maps.any": [
+		"For up to 8 players",
+		"Für bis zu 8 Spieler"
+	],
+	"maps.tiles": [
+		"Side length: %d tiles",
+		"Kantenlänge: %d Felder"
+	],
+	"maps.none": [
+		"No map fits.",
+		"Keine Karte passt."
+	],
+	"menu.new_campaign": [
+		"New campaign",
+		"Neue Kampagne"
+	],
+	"menu.continue_campaign": [
+		"Continue the campaign",
+		"Kampagne fortsetzen"
+	],
+	"menu.load_campaign": [
+		"Load a campaign",
+		"Kampagne laden"
+	],
+	"menu.settings": [
+		"Settings",
+		"Einstellungen"
+	],
+	"menu.catafalques": [
+		"Catafalques",
+		"Katafalke"
+	],
+	"menu.maps": [
+		"All maps",
+		"Alle Karten"
+	],
+	"menu.language": [
+		"Language",
+		"Sprache"
+	],
+	"menu.welcome": [
+		"Welcome",
+		"Willkommen"
+	],
+	"menu.lan": [
+		"Matches in the network",
+		"Partien im Netzwerk"
+	],
+	"menu.join": [
+		"Join by address",
+		"Über Adresse beitreten"
+	],
+	"menu.host": [
+		"Open a match",
+		"Partie eröffnen"
+	],
+	"menu.host_saved": [
+		"Open a stored match",
+		"Gespeicherte Partie eröffnen"
+	],
+	"menu.learn.tip": [
+		"Learn how to play and what the civilizations are like.",
+		"Lern, wie man spielt und was die Völker ausmacht."
+	],
+	"menu.play.tip": [
+		"Start a match alone, load one or watch an old one again.",
+		"Starte allein eine Partie, lade eine oder sieh dir eine alte noch einmal an."
+	],
+	"menu.multiplayer.tip": [
+		"Play with other people.",
+		"Spiel mit anderen zusammen."
+	],
+	"menu.settings.tip": [
+		"Picture, sound, control and language.",
+		"Bild, Ton, Steuerung und Sprache."
+	],
+	"menu.editor.tip": [
+		"Build maps of your own.",
+		"Bau eigene Karten."
+	],
+	"menu.credits.tip": [
+		"Who made all this.",
+		"Wer das alles gemacht hat."
+	],
+	"menu.quit.tip": [
+		"Leave Zero Aeterna.",
+		"Zero Aeterna verlassen."
+	],
+	"load.title.generate": [
+		"The land takes shape …",
+		"Das Land nimmt Gestalt an …"
+	],
+	"load.title.build": [
+		"Settlers move in …",
+		"Die Siedler ziehen ein …"
+	],
+	"load.any_key": [
+		"Tip",
+		"Tipp"
+	],
+	"load.next": [
+		"Next tip",
+		"Nächster Tipp"
+	],
+	"computer.name": [
+		"Computer %d",
+		"Computer %d"
+	],
+	"setup.own_number": [
+		"Another number …",
+		"Andere Zahl …"
+	],
+	"ask.cancel": [
+		"Cancel",
+		"Abbrechen"
+	],
+	"welcome.title": [
+		"Welcome to Zero Aeterna",
+		"Willkommen bei Zero Aeterna"
+	],
+	"welcome.text": [
+		"Fifteen civilizations between 500 BC and 1 BC are waiting for you: gather food, wood, stone and metal, let a village grow into a city and lead every single soldier yourself.\n\nWhoever plays for the first time learns everything important in about a quarter of an hour in the tutorial. Everybody else can start right away.",
+		"Fünfzehn Völker aus der Zeit zwischen 500 und 1 v. Chr. warten auf dich: Sammle Nahrung, Holz, Stein und Metall, lass aus einem Dorf eine Stadt werden und führ jeden einzelnen Soldaten selbst.\n\nWer zum ersten Mal spielt, lernt im Tutorial in etwa einer Viertelstunde alles Wichtige. Alle anderen können sofort loslegen."
+	],
+	"welcome.tutorial": [
+		"Start the tutorial",
+		"Tutorial starten"
+	],
+	"welcome.go": [
+		"Let’s go",
+		"Los geht’s"
+	],
+	"replays.title": [
+		"Replays",
+		"Aufzeichnungen"
+	],
+	"replays.none": [
+		"No match has been recorded yet.",
+		"Noch keine Partie aufgezeichnet."
+	],
+	"campaign.title": [
+		"Campaigns",
+		"Kampagnen"
+	],
+	"campaign.none": [
+		"There is no campaign yet.",
+		"Es gibt noch keine Kampagne."
+	],
+	"load.step.generate": [
+		"The land takes shape …",
+		"Das Land nimmt Gestalt an …"
+	],
+	"load.step.build": [
+		"Settlers move in …",
+		"Die Siedler ziehen ein …"
+	],
+	"replays.people": [
+		"Players",
+		"Spieler"
+	],
+	"replays.any_time": [
+		"Any time",
+		"Jederzeit"
+	],
+	"replays.any_map": [
+		"Any map",
+		"Alle Karten"
+	],
+	"replays.any_length": [
+		"Any length",
+		"Jede Dauer"
+	],
+	"replays.any_kind": [
+		"All matches",
+		"Alle Partien"
+	],
+	"replays.any_condition": [
+		"Any victory condition",
+		"Jede Siegbedingung"
+	],
+	"replays.play": [
+		"Watch",
+		"Ansehen"
+	],
+	"replays.delete.ask": [
+		"Delete this replay for good?",
+		"Diese Aufzeichnung endgültig löschen?"
+	],
+	"campaign.begin": [
+		"Begin campaign",
+		"Kampagne beginnen"
+	],
+	"campaign.name": [
+		"Name of this run",
+		"Name dieses Durchgangs"
+	],
+	"campaign.no_run": [
+		"No campaign has been started yet.",
+		"Noch keine Kampagne begonnen."
+	],
+	"campaign.progress": [
+		"%d of %d levels completed",
+		"%d von %d Leveln geschafft"
+	],
+	"campaign.delete.ask": [
+		"Delete this run of the campaign for good?",
+		"Diesen Durchgang endgültig löschen?"
+	],
+	"campaign.completed": [
+		"Completed",
+		"Geschafft"
+	],
+	"campaign.available": [
+		"Available",
+		"Verfügbar"
+	],
+	"campaign.locked": [
+		"Locked: win the levels before it first",
+		"Gesperrt: gewinne zuerst die Level davor"
+	],
+	"load.step.map": [
+		"Reading the map …",
+		"Karte wird gelesen …"
+	],
+	"load.step.land": [
+		"The land takes shape …",
+		"Das Land nimmt Gestalt an …"
+	],
+	"load.step.people": [
+		"Settlers move in …",
+		"Die Siedler ziehen ein …"
+	],
+	"replay.back": [
+		"30 seconds back",
+		"30 Sekunden zurück"
+	],
+	"chat.to_allies": [
+		"(to allies)",
+		"(an Verbündete)"
+	],
+	"chat.to_you": [
+		"(to you)",
+		"(an dich)"
+	],
+	"net.title": [
+		"Play with others",
+		"Mit anderen spielen"
+	],
+	"net.found": [
+		"Matches in your network",
+		"Partien in deinem Netzwerk"
+	],
+	"net.searching": [
+		"Looking for matches … Everybody in the same network can see an opened match here.",
+		"Suche Partien … Wer im selben Netzwerk eine Partie eröffnet, erscheint hier."
+	],
+	"net.direct": [
+		"Join by address",
+		"Über eine Adresse beitreten"
+	],
+	"net.address": [
+		"Address, for example 192.168.0.12",
+		"Adresse, zum Beispiel 192.168.0.12"
+	],
+	"net.port": [
+		"Port",
+		"Port"
+	],
+	"net.join": [
+		"Join",
+		"Beitreten"
+	],
+	"net.host": [
+		"Open match",
+		"Partie eröffnen"
+	],
+	"net.host.tip": [
+		"People in the same network see your match by themselves. Others join with your address; for that, your router has to let the port through (UDP). The game can ask the router for it afterwards.",
+		"Alle im selben Netzwerk sehen deine Partie von selbst. Andere treten über deine Adresse bei; dafür muss dein Router den Port (UDP) durchlassen. Das Spiel kann den Router anschließend darum bitten."
+	],
+	"net.match_name": [
+		"Name of the match",
+		"Name der Partie"
+	],
+	"net.match_of": [
+		"Match of %s",
+		"Partie von %s"
+	],
+	"net.password": [
+		"Password",
+		"Passwort"
+	],
+	"net.no_password": [
+		"None",
+		"Keins"
+	],
+	"net.running": [
+		"running, you may watch",
+		"läuft, zuschauen möglich"
+	],
+	"net.open": [
+		"%d places free",
+		"%d Plätze frei"
+	],
+	"net.by": [
+		"by %s",
+		"von %s"
+	],
+	"net.came": [
+		"%s has joined.",
+		"%s ist beigetreten."
+	],
+	"net.left": [
+		"%s has left.",
+		"%s ist gegangen."
+	],
+	"net.waiting": [
+		"Waiting for the others …",
+		"Warte auf die anderen …"
+	],
+	"net.waiting_for": [
+		"Waiting for %s …",
+		"Warte auf %s …"
+	],
+	"net.paused": [
+		"%s has paused the match.",
+		"%s hat die Partie angehalten."
+	],
+	"net.unpaused": [
+		"%s has continued the match.",
+		"%s hat die Partie fortgesetzt."
+	],
+	"net.repaired": [
+		"The match of %s went astray and is brought back in line.",
+		"Die Partie von %s ist abgewichen und wird angeglichen."
+	],
+	"net.connecting": [
+		"Connecting …",
+		"Verbinde …"
+	],
+	"net.ready": [
+		"I am ready",
+		"Ich bin bereit"
+	],
+	"net.not_ready": [
+		"I am not ready",
+		"Ich bin nicht bereit"
+	],
+	"net.watch": [
+		"Watch only",
+		"Nur zuschauen"
+	],
+	"net.not_all_ready": [
+		"Not everybody is ready yet.",
+		"Noch sind nicht alle bereit."
+	],
+	"net.host_decides": [
+		"%s decides on map and rules.",
+		"%s bestimmt Karte und Regeln."
+	],
+	"net.your_address": [
+		"Your address: %s",
+		"Deine Adresse: %s"
+	],
+	"net.router": [
+		"Open router",
+		"Router öffnen"
+	],
+	"net.router.tip": [
+		"Ask the router to let people from the internet in, for as long as you play.",
+		"Den Router bitten, Leute aus dem Internet hereinzulassen, solange du spielst."
+	],
+	"net.router.asking": [
+		"Asking the router …",
+		"Frage den Router …"
+	],
+	"net.router.open": [
+		"The router is open. Your address on the internet: %s",
+		"Der Router ist offen. Deine Adresse im Internet: %s"
+	],
+	"net.router.closed": [
+		"The router did not agree. You can forward the port in its settings yourself.",
+		"Der Router hat nicht zugestimmt. Du kannst den Port selbst in seinen Einstellungen freigeben."
+	],
+	"net.kick": [
+		"Send away",
+		"Hinauswerfen"
+	],
+	"net.over": [
+		"The match is over",
+		"Die Verbindung ist beendet"
+	],
+	"net.problem.port": [
+		"This port is already in use.",
+		"Dieser Port ist schon belegt."
+	],
+	"net.problem.port_number": [
+		"The port has to be between 1024 and 65535.",
+		"Der Port muss zwischen 1024 und 65535 liegen."
+	],
+	"net.problem.address": [
+		"This address does not exist.",
+		"Diese Adresse gibt es nicht."
+	],
+	"net.problem.nobody": [
+		"Nobody answers at this address.",
+		"Unter dieser Adresse antwortet niemand."
+	],
+	"net.problem.lost": [
+		"The connection was lost.",
+		"Die Verbindung ist abgebrochen."
+	],
+	"net.problem.version": [
+		"The others play a different version of the game.",
+		"Die anderen spielen eine andere Version des Spiels."
+	],
+	"net.problem.password": [
+		"The password is wrong. Try again.",
+		"Das Passwort ist falsch. Versuch es noch einmal."
+	],
+	"net.problem.kicked": [
+		"You have been sent away.",
+		"Du wurdest hinausgeworfen."
+	],
+	"net.problem.different": [
+		"Your computer calculates the match differently. Please make sure that both have the same version.",
+		"Dein Computer rechnet die Partie anders. Bitte prüft, ob beide dieselbe Version haben."
+	],
+	"menu.leave.host": [
+		"Everybody else is sent back too if you leave. Really leave?",
+		"Wenn du gehst, ist die Partie auch für alle anderen vorbei. Wirklich gehen?"
+	],
+	"tutorial.ready": [
+		"Ready",
+		"Weiter"
+	],
+	"tutorial.leave": [
+		"Leave the tutorial",
+		"Einführung verlassen"
+	],
+	"tutorial.hide": [
+		"Hide the tutorial. Press %s to see it again.",
+		"Einführung ausblenden. Mit %s erscheint sie wieder."
+	],
+	"tutorial completed": [
+		"tutorial completed",
+		"Einführung abgeschlossen"
+	],
+	"editor.title": [
+		"Map editor",
+		"Karteneditor"
+	],
+	"editor.unnamed": [
+		"New map",
+		"Neue Karte"
+	],
+	"editor.player": [
+		"Player %d",
+		"Spieler %d"
+	],
+	"editor.tab.map": [
+		"Map",
+		"Karte"
+	],
+	"editor.tab.players": [
+		"Players",
+		"Spieler"
+	],
+	"editor.tab.ground": [
+		"Ground",
+		"Gelände"
+	],
+	"editor.tab.objects": [
+		"Objects",
+		"Objekte"
+	],
+	"editor.tab.environment": [
+		"Weather",
+		"Wetter"
+	],
+	"editor.new.tip": [
+		"New map (Ctrl+N)",
+		"Neue Karte (Strg+N)"
+	],
+	"editor.open.tip": [
+		"Open a map (Ctrl+O)",
+		"Karte öffnen (Strg+O)"
+	],
+	"editor.save.tip": [
+		"Save (Ctrl+S)",
+		"Speichern (Strg+S)"
+	],
+	"editor.save_as.tip": [
+		"Save under another name (Ctrl+Shift+S)",
+		"Unter anderem Namen speichern (Strg+Umschalt+S)"
+	],
+	"editor.undo.tip": [
+		"Undo (Ctrl+Z)",
+		"Rückgängig (Strg+Z)"
+	],
+	"editor.redo.tip": [
+		"Redo (Ctrl+Y)",
+		"Wiederholen (Strg+Y)"
+	],
+	"editor.copy.tip": [
+		"Copy the selection (Ctrl+C)",
+		"Auswahl kopieren (Strg+C)"
+	],
+	"editor.paste.tip": [
+		"Paste (Ctrl+V)",
+		"Einfügen (Strg+V)"
+	],
+	"editor.remove.tip": [
+		"Remove the selection (Del)",
+		"Auswahl entfernen (Entf)"
+	],
+	"editor.resize.tip": [
+		"Change the size of the map",
+		"Kartengröße ändern"
+	],
+	"editor.heights.tip": [
+		"Take the heights from a picture: bright is high, dark is low",
+		"Höhen aus einem Bild übernehmen: hell ist hoch, dunkel ist tief"
+	],
+	"editor.test.tip": [
+		"Try the map: play it as player 1 against the computer. Afterwards the editor opens again.",
+		"Karte ausprobieren: Du spielst als Spieler 1 gegen den Computer. Danach öffnet sich der Editor wieder."
+	],
+	"editor.menu.tip": [
+		"Menu of the editor",
+		"Menü des Editors"
+	],
+	"editor.layer.tip": [
+		"Show where nobody can walk, sail or build",
+		"Zeigen, wo niemand gehen, fahren oder bauen kann"
+	],
+	"editor.layer.none": [
+		"No highlighting",
+		"Nichts hervorheben"
+	],
+	"editor.layer.walk": [
+		"Blocked for people",
+		"Gesperrt für Leute"
+	],
+	"editor.layer.large": [
+		"Blocked for siege engines",
+		"Gesperrt für Belagerungsgeräte"
+	],
+	"editor.layer.ship": [
+		"Blocked for ships",
+		"Gesperrt für Schiffe"
+	],
+	"editor.layer.build": [
+		"No buildings on land",
+		"Kein Bauplatz an Land"
+	],
+	"editor.layer.shore": [
+		"No buildings at the shore",
+		"Kein Bauplatz am Ufer"
+	],
+	"editor.layer.priorities": [
+		"Which ground lies on top",
+		"Welcher Boden oben liegt"
+	],
+	"editor.net": [
+		"Grid",
+		"Raster"
+	],
+	"editor.height": [
+		"Height",
+		"Höhe"
+	],
+	"editor.map.name": [
+		"Name",
+		"Name der Karte"
+	],
+	"editor.map.about": [
+		"Description",
+		"Beschreibung"
+	],
+	"editor.map.kind": [
+		"Kind of map",
+		"Art der Karte"
+	],
+	"editor.map.kind.tip": [
+		"In a scenario peoples, colours and teams are fixed. In a skirmish the players choose them, so use the stand-ins for buildings and units that every people has.",
+		"In einem Szenario stehen Völker, Farben und Teams fest. In einem Gefecht wählen die Spieler sie selbst. Nimm dort die Platzhalter für Gebäude und Einheiten, die jedes Volk hat."
+	],
+	"editor.map.rules": [
+		"Rules",
+		"Regeln"
+	],
+	"editor.map.round": [
+		"Round map",
+		"Runde Karte"
+	],
+	"editor.map.revealed": [
+		"Everything is visible",
+		"Alles ist sichtbar"
+	],
+	"editor.map.explored": [
+		"The land is known",
+		"Das Land ist bekannt"
+	],
+	"editor.map.teams": [
+		"Teams are locked",
+		"Teams sind fest"
+	],
+	"editor.map.no_treasures": [
+		"No treasures",
+		"Keine Schätze"
+	],
+	"editor.map.keywords": [
+		"Shown under",
+		"Zu finden unter"
+	],
+	"editor.map.size": [
+		"%d tiles wide, %d objects",
+		"%d Felder breit, %d Objekte"
+	],
+	"editor.players.count": [
+		"Players",
+		"Anzahl der Spieler"
+	],
+	"editor.players.name": [
+		"Name",
+		"Name des Spielers"
+	],
+	"editor.players.civ": [
+		"People",
+		"Volk"
+	],
+	"editor.players.civ.tip": [
+		"In a skirmish everybody chooses their own people.",
+		"In einem Gefecht wählt jeder sein Volk selbst."
+	],
+	"editor.players.colour": [
+		"Colour",
+		"Farbe"
+	],
+	"editor.players.team": [
+		"Team",
+		"Team"
+	],
+	"editor.players.who": [
+		"Controlled by",
+		"Gesteuert von"
+	],
+	"editor.players.who.tip": [
+		"Free places are given out before the match.",
+		"Freie Plätze werden vor der Partie vergeben."
+	],
+	"editor.players.free": [
+		"Free choice",
+		"Freie Wahl"
+	],
+	"editor.players.person": [
+		"Nobody or a person",
+		"Mensch oder niemand"
+	],
+	"editor.players.computer": [
+		"Computer",
+		"Computer"
+	],
+	"editor.players.goods": [
+		"Stock at the start",
+		"Vorrat zu Beginn"
+	],
+	"editor.players.goods.tip": [
+		"Empty fields take the value from the match setup.",
+		"Leere Felder übernehmen den Wert aus der Spieleinrichtung."
+	],
+	"editor.players.limit": [
+		"Largest population",
+		"Größte Bevölkerung"
+	],
+	"editor.players.view": [
+		"First view",
+		"Erster Blick"
+	],
+	"editor.players.view.set": [
+		"Take this view",
+		"Diesen Blick nehmen"
+	],
+	"editor.players.view.look": [
+		"Look at it",
+		"Ansehen"
+	],
+	"editor.players.view.clear": [
+		"Clear",
+		"Löschen"
+	],
+	"editor.ground.shape": [
+		"Shape the land",
+		"Land formen"
+	],
+	"editor.ground.brush": [
+		"Brush",
+		"Pinsel"
+	],
+	"editor.ground.radius": [
+		"Radius",
+		"Radius"
+	],
+	"editor.ground.strength": [
+		"Strength",
+		"Stärke"
+	],
+	"editor.ground.square": [
+		"Square brush",
+		"Eckiger Pinsel"
+	],
+	"editor.ground.look": [
+		"Paint the ground",
+		"Boden malen"
+	],
+	"editor.tool.raise": [
+		"Raise",
+		"Heben"
+	],
+	"editor.tool.ridge": [
+		"Ridge",
+		"Grat"
+	],
+	"editor.tool.smooth": [
+		"Smooth",
+		"Glätten"
+	],
+	"editor.tool.flatten": [
+		"Flatten",
+		"Ebnen"
+	],
+	"editor.tool.paint": [
+		"Paint",
+		"Malen"
+	],
+	"editor.tool.replace": [
+		"Replace",
+		"Ersetzen"
+	],
+	"editor.tool.fill": [
+		"Fill",
+		"Füllen"
+	],
+	"editor.hint.choose": [
+		"Click or draw a box to select, Shift adds. Drag to move, right button to turn, 0 to 8 for the owner.",
+		"Klicken oder Rahmen ziehen wählt aus, Umschalt fügt hinzu. Ziehen verschiebt, rechte Taste dreht, 0 bis 8 bestimmt den Besitzer."
+	],
+	"editor.hint.place": [
+		"Click to place, drag to turn, right button to finish. 0 to 8 for the owner.",
+		"Klicken setzt, Ziehen dreht, rechte Taste beendet. 0 bis 8 bestimmt den Besitzer."
+	],
+	"editor.hint.raise": [
+		"Left button raises the land, right button lowers it.",
+		"Linke Taste hebt das Land, rechte Taste senkt es."
+	],
+	"editor.hint.ridge": [
+		"Like raising, but with a sharp ridge.",
+		"Wie Heben, aber mit scharfem Grat."
+	],
+	"editor.hint.smooth": [
+		"Left button smooths the land, right button roughens it.",
+		"Linke Taste glättet das Land, rechte Taste raut es auf."
+	],
+	"editor.hint.flatten": [
+		"Brings everything to the height where you begin.",
+		"Bringt alles auf die Höhe, auf der du anfängst."
+	],
+	"editor.hint.paint": [
+		"Left button paints over other ground, right button under it. Shift+click picks the ground under the mouse.",
+		"Linke Taste malt über anderen Boden, rechte darunter. Umschalt+Klick nimmt den Boden unter der Maus auf."
+	],
+	"editor.hint.replace": [
+		"Replaces this ground everywhere on the map.",
+		"Ersetzt diesen Boden auf der ganzen Karte."
+	],
+	"editor.hint.fill": [
+		"Fills one connected area.",
+		"Füllt eine zusammenhängende Fläche."
+	],
+	"editor.hint.water": [
+		"Click on a place that should lie exactly at the water's edge.",
+		"Klicke auf eine Stelle, die genau am Wasserrand liegen soll."
+	],
+	"editor.hint.paste": [
+		"Click to put it down, with Shift several times. Right button cancels.",
+		"Klicken setzt ab, mit Umschalt mehrmals. Rechte Taste bricht ab."
+	],
+	"editor.shelf.units": [
+		"Units",
+		"Einheiten"
+	],
+	"editor.shelf.structures": [
+		"Buildings",
+		"Gebäude"
+	],
+	"editor.shelf.nature": [
+		"Nature",
+		"Natur"
+	],
+	"editor.shelf.stand_ins": [
+		"Stand-ins for every people",
+		"Platzhalter für jedes Volk"
+	],
+	"editor.shelf.other": [
+		"Special",
+		"Besonderes"
+	],
+	"editor.shelf.decoration": [
+		"Decoration",
+		"Dekoration"
+	],
+	"editor.objects.all": [
+		"Everything",
+		"Alles"
+	],
+	"editor.objects.owner": [
+		"Owner",
+		"Besitzer"
+	],
+	"editor.objects.owner.tip": [
+		"Also with the keys 0 to 8",
+		"Auch mit den Tasten 0 bis 8"
+	],
+	"editor.objects.random_turn": [
+		"Turn each one differently",
+		"Jedes anders drehen"
+	],
+	"editor.objects.more": [
+		"%d more. Search for a name.",
+		"%d weitere. Suche nach einem Namen."
+	],
+	"editor.chosen.count": [
+		"%d objects",
+		"%d Objekte"
+	],
+	"editor.chosen.inside": [
+		"%d inside",
+		"%d darin"
+	],
+	"editor.chosen.left": [
+		"Turn left",
+		"Links drehen"
+	],
+	"editor.chosen.right": [
+		"Turn right",
+		"Rechts drehen"
+	],
+	"editor.chosen.alike": [
+		"All of this kind",
+		"Alle dieser Art"
+	],
+	"editor.chosen.remove": [
+		"Remove",
+		"Entfernen"
+	],
+	"editor.chosen.enter": [
+		"Move in",
+		"Einziehen"
+	],
+	"editor.chosen.empty": [
+		"Everybody out",
+		"Alle heraus"
+	],
+	"editor.environment.water": [
+		"Water",
+		"Gewässer"
+	],
+	"editor.environment.height": [
+		"Height",
+		"Wasserhöhe"
+	],
+	"editor.environment.pick": [
+		"Pick the height on the map",
+		"Höhe auf der Karte wählen"
+	],
+	"editor.environment.waves": [
+		"Waves",
+		"Wellen"
+	],
+	"editor.environment.murky": [
+		"Murkiness",
+		"Trübung"
+	],
+	"editor.environment.tint": [
+		"Shallow colour",
+		"Farbe am Ufer"
+	],
+	"editor.environment.depth": [
+		"Deep colour",
+		"Farbe der Tiefe"
+	],
+	"editor.environment.sun": [
+		"Sun",
+		"Sonne"
+	],
+	"editor.environment.direction": [
+		"Direction",
+		"Richtung"
+	],
+	"editor.environment.elevation": [
+		"Elevation",
+		"Sonnenhöhe"
+	],
+	"editor.environment.light": [
+		"Colour",
+		"Lichtfarbe"
+	],
+	"editor.save": [
+		"Save",
+		"Karte speichern"
+	],
+	"editor.save.name": [
+		"Name of the map",
+		"Name für die Karte"
+	],
+	"editor.save.replace": [
+		"There is already a map called \"%s\". Replace it?",
+		"Es gibt schon eine Karte namens „%s“. Ersetzen?"
+	],
+	"editor.saved": [
+		"\"%s\" has been saved. You find it in the match setup under your own maps.",
+		"„%s“ ist gespeichert. Du findest sie in der Spieleinrichtung unter deinen eigenen Karten."
+	],
+	"editor.no_name": [
+		"A map needs a name.",
+		"Eine Karte braucht einen Namen."
+	],
+	"editor.lose": [
+		"The map has changes that are not saved.",
+		"Die Karte hat Änderungen, die nicht gespeichert sind."
+	],
+	"editor.lose.yes": [
+		"Discard",
+		"Verwerfen"
+	],
+	"editor.leave": [
+		"Main menu",
+		"Zum Hauptmenü"
+	],
+	"editor.stay": [
+		"Keep working",
+		"Weiterarbeiten"
+	],
+	"editor.resize": [
+		"Size of the map",
+		"Größe der Karte"
+	],
+	"editor.resize.where": [
+		"Where does the old map go?",
+		"Wohin kommt die alte Karte?"
+	],
+	"editor.heights": [
+		"Heights from a picture",
+		"Höhen aus einem Bild"
+	],
+	"editor.heights.files": [
+		"Pictures",
+		"Bilder"
+	],
+	"editor.heights.bad": [
+		"This picture cannot be read.",
+		"Dieses Bild lässt sich nicht lesen."
+	],
+	"editor.heights.most": [
+		"How high is white?",
+		"Wie hoch ist Weiß?"
+	],
+	"editor.test": [
+		"Try the map",
+		"Karte ausprobieren"
+	],
+	"editor.test.nobody": [
+		"The map has no players.",
+		"Die Karte hat keine Spieler."
+	],
+	"editor.new": [
+		"New map",
+		"Neue Karte anlegen"
+	],
+	"editor.new.empty": [
+		"Empty map",
+		"Leere Karte"
+	],
+	"editor.new.random": [
+		"Random map",
+		"Zufallskarte"
+	],
+	"editor.new.size": [
+		"Size",
+		"Kartengröße"
+	],
+	"editor.new.ground": [
+		"Ground",
+		"Boden"
+	],
+	"editor.new.height": [
+		"Height of the land",
+		"Höhe des Landes"
+	],
+	"editor.new.script": [
+		"Script",
+		"Vorlage"
+	],
+	"editor.new.choose": [
+		"Choose",
+		"Aussuchen"
+	],
+	"editor.new.seed": [
+		"Seed",
+		"Startzahl"
+	],
+	"editor.new.start": [
+		"Create",
+		"Anlegen"
+	],
+	"editor.group.used": [
+		"On this map",
+		"Auf dieser Karte"
+	],
+	"editor.group.aegean-anatolian": [
+		"Aegean and Anatolia",
+		"Ägäis und Anatolien"
+	],
+	"editor.group.african-savanna": [
+		"African savanna",
+		"Afrikanische Savanne"
+	],
+	"editor.group.alpine": [
+		"Alps",
+		"Alpen"
+	],
+	"editor.group.alpine-arctic": [
+		"High mountains",
+		"Hochgebirge"
+	],
+	"editor.group.baltic-nordic": [
+		"Baltic and north",
+		"Ostsee und Norden"
+	],
+	"editor.group.desert": [
+		"Desert",
+		"Wüste"
+	],
+	"editor.group.eurasian-steppe": [
+		"Eurasian steppe",
+		"Eurasische Steppe"
+	],
+	"editor.group.india": [
+		"India",
+		"Indien"
+	],
+	"editor.group.italy": [
+		"Italy",
+		"Italien"
+	],
+	"editor.group.mediterranean": [
+		"Mediterranean",
+		"Mittelmeer"
+	],
+	"editor.group.nubia": [
+		"Nubia",
+		"Nubien"
+	],
+	"editor.group.persia": [
+		"Persia",
+		"Persien"
+	],
+	"editor.group.polar": [
+		"Polar",
+		"Polargebiet"
+	],
+	"editor.group.sahara": [
+		"Sahara",
+		"Sahara"
+	],
+	"editor.group.savanna": [
+		"Savanna",
+		"Savanne"
+	],
+	"editor.group.steppe": [
+		"Steppe",
+		"Steppe"
+	],
+	"editor.group.sudd": [
+		"Sudd",
+		"Sumpf am Nil"
+	],
+	"editor.group.temperate": [
+		"Temperate",
+		"Gemäßigt"
+	],
+	"editor.group.temperate-autumn": [
+		"Autumn",
+		"Herbst"
+	],
+	"editor.group.temperate-europe": [
+		"Central Europe",
+		"Mitteleuropa"
+	],
+	"editor.group.tropic": [
+		"Tropics",
+		"Tropen"
+	],
+	"editor.group.cliff": [
+		"Cliffs",
+		"Felswände"
+	],
+	"editor.group.dirt": [
+		"Earth",
+		"Erde"
+	],
+	"editor.group.forestfloor": [
+		"Forest floor",
+		"Waldboden"
+	],
+	"editor.group.grass": [
+		"Grass",
+		"Gras"
+	],
+	"editor.group.road": [
+		"Roads",
+		"Wege"
+	],
+	"editor.group.sand": [
+		"Sand",
+		"Sand"
+	],
+	"editor.group.shoreline": [
+		"Shore",
+		"Ufer"
+	],
+	"editor.group.snow": [
+		"Snow",
+		"Schnee"
+	],
+	"editor.group.special": [
+		"Special",
+		"Besonderer Boden"
+	],
+	"editor.group.special-lava": [
+		"Lava",
+		"Lava"
+	],
+	"editor.group.water": [
+		"Below the water",
+		"Unter Wasser"
+	],
+	"editor.folder.gaia": [
+		"Animals and others",
+		"Tiere und anderes"
+	],
+	"editor.folder.tree": [
+		"Trees",
+		"Bäume"
+	],
+	"editor.folder.fruit": [
+		"Fruit",
+		"Früchte"
+	],
+	"editor.folder.ore": [
+		"Metal",
+		"Metall"
+	],
+	"editor.folder.rock": [
+		"Stone",
+		"Stein"
+	],
+	"editor.folder.ruins": [
+		"Ruins",
+		"Ruinen"
+	],
+	"editor.folder.treasure": [
+		"Treasures",
+		"Schätze"
+	],
+	"editor.folder.structures": [
+		"Buildings",
+		"Gebäude"
+	],
+	"editor.folder.units": [
+		"Units",
+		"Einheiten"
+	],
+	"flight.skip": [
+		"Skip with Esc",
+		"Überspringen mit Esc"
+	],
+	"demo.finished": [
+		"A building has been finished.",
+		"Ein Gebäude ist fertig."
+	],
+	"demo.trained": [
+		"Somebody has been trained.",
+		"Jemand ist ausgebildet."
+	],
+	"demo.training": [
+		"Somebody will be trained.",
+		"Jemand wird ausgebildet."
+	],
+	"demo.researching": [
+		"Something is being researched.",
+		"Etwas wird erforscht."
+	],
+	"demo.researched": [
+		"Something has been researched.",
+		"Etwas ist erforscht."
+	],
+	"demo.owner": [
+		"Something has a new owner.",
+		"Etwas hat einen neuen Besitzer."
+	],
+	"demo.attacked": [
+		"Somebody is under attack.",
+		"Jemand wird angegriffen."
+	],
+	"editor.flights": [
+		"Flights of the camera",
+		"Kamerafahrten"
+	],
+	"editor.flights.new": [
+		"New flight from here",
+		"Neue Fahrt von hier aus"
+	],
+	"editor.flights.name": [
+		"Flight %d",
+		"Fahrt %d"
+	],
+	"editor.flights.add": [
+		"Add this view",
+		"Diesen Blick anfügen"
+	],
+	"editor.flights.back": [
+		"Remove the last",
+		"Letzten entfernen"
+	],
+	"editor.flights.show": [
+		"Show the flight",
+		"Fahrt zeigen"
+	],
+	"editor.flights.remove": [
+		"Delete the flight",
+		"Fahrt löschen"
+	],
+	"editor.flights.length": [
+		"%d views, %.1f seconds",
+		"%d Blicke, %.1f Sekunden"
+	],
+	"editor.flights.pause": [
+		"Seconds from the one before",
+		"Sekunden ab dem vorigen"
+	],
+	"editor.flights.opening": [
+		"Shown at the beginning",
+		"Zu Beginn zeigen"
+	],
+	"editor.flights.none": [
+		"None",
+		"Keine Fahrt"
+	],
+	"options.particles": [
+		"Smoke, fire and dust",
+		"Rauch, Feuer und Staub"
+	],
+	"options.particles.tip": [
+		"Smoke of hearths, fires, dust and weather. Less of it helps slow graphics cards.",
+		"Rauch der Herde, Feuer, Staub und Wetter. Weniger davon hilft langsamen Grafikkarten."
+	],
+	"end.won": [
+		"Victory!",
+		"Sieg!"
+	],
+	"end.lost_match": [
+		"Defeat",
+		"Niederlage"
+	],
+	"end.stay": [
+		"Keep watching",
+		"Weiter zuschauen"
+	],
+	"end.summary": [
+		"Summary",
+		"Auswertung"
+	],
+	"end.leave": [
+		"Quit",
+		"Beenden"
+	],
+	"end.others": [
+		"Others are still playing. You host the match, so you cannot leave yet.",
+		"Andere spielen noch. Du bist der Gastgeber und kannst deshalb noch nicht gehen."
+	],
+	"end.time": [
+		"Time",
+		"Spielzeit"
+	],
+	"end.killed": [
+		"Defeated units",
+		"Besiegte Einheiten"
+	],
+	"end.lost": [
+		"Lost units",
+		"Verlorene Einheiten"
+	],
+	"end.razed": [
+		"Buildings taken or razed",
+		"Gebäude zerstört oder erobert"
+	],
+	"end.gathered": [
+		"Gathered",
+		"Gesammelt"
+	],
+	"menu.again": [
+		"Play again",
+		"Nochmal spielen"
+	],
+	"menu.again.ask": [
+		"Start this match again from the beginning? What has happened so far will be lost.",
+		"Dieses Spiel noch einmal von vorn beginnen? Der bisherige Verlauf geht verloren."
+	],
+	"reason.lost all critical units and structures": [
+		"You have lost everybody and everything that mattered.",
+		"Du hast alle wichtigen Einheiten und Gebäude verloren."
+	],
+	"reason.lost all units": [
+		"You have lost all your units.",
+		"Du hast alle Einheiten verloren."
+	],
+	"reason.lost all units and critical structures": [
+		"You have lost all units and all important buildings.",
+		"Du hast alle Einheiten und alle wichtigen Gebäude verloren."
+	],
+	"reason.lost all structures": [
+		"You have lost all your buildings.",
+		"Du hast alle Gebäude verloren."
+	],
+	"reason.lost all structures and critical units": [
+		"You have lost all buildings and all important units.",
+		"Du hast alle Gebäude und alle wichtigen Einheiten verloren."
+	],
+	"reason.lost all civic centers": [
+		"You have lost all your civic centres.",
+		"Du hast alle Stadtzentren verloren."
+	],
+	"reason.lost all civic centers and critical units and structures": [
+		"You have lost all civic centres and everything else that mattered.",
+		"Du hast alle Stadtzentren und alle wichtigen Einheiten und Gebäude verloren."
+	],
+	"reason.lost civic center": [
+		"Your civic centre has fallen.",
+		"Dein Stadtzentrum ist gefallen."
+	],
+	"reason.lost hero": [
+		"Your hero has fallen.",
+		"Dein Held ist gefallen."
+	],
+	"reason.has resigned": [
+		"You have resigned.",
+		"Du hast aufgegeben."
+	],
+	"reason.wonder victory": [
+		"Another player has kept a wonder for long enough.",
+		"Jemand anderes hat ein Weltwunder lange genug gehalten."
+	],
+	"reason.Capture the Relic": [
+		"Another player has kept all relics for long enough.",
+		"Jemand anderes hat alle Reliquien lange genug gehalten."
+	],
+	"reason.last player alive": [
+		"You have not survived the others.",
+		"Die anderen haben dich überlebt."
+	],
+	"reason.won.last player alive": [
+		"You have outlived all your enemies.",
+		"Du hast alle deine Feinde überlebt."
+	],
+	"reason.won.wonder victory": [
+		"Your wonder has stood long enough for all the world to admire.",
+		"Dein Weltwunder hat lange genug gestanden, um die ganze Welt staunen zu lassen."
+	],
+	"reason.won.Capture the Relic": [
+		"You have kept all relics for long enough.",
+		"Du hast alle Reliquien lange genug gehalten."
+	],
+	"reason.won.tutorial completed": [
+		"You have finished the tutorial.",
+		"Du hast das Tutorial abgeschlossen."
+	],
+	"reason.won.treasure collected": [
+		"You have collected all treasures.",
+		"Du hast alle Schätze eingesammelt."
+	],
+	"building.house": [
+		"House",
+		"Wohnhaus"
+	],
+	"building.storehouse": [
+		"Storehouse",
+		"Lagerhaus"
+	],
+	"building.farmstead": [
+		"Farmstead",
+		"Bauernhof"
+	],
+	"building.field": [
+		"Field",
+		"Feld"
+	],
+	"building.corral": [
+		"Corral",
+		"Viehgehege"
+	],
+	"building.barracks": [
+		"Barracks",
+		"Kaserne"
+	],
+	"building.stable": [
+		"Stable",
+		"Stall"
+	],
+	"building.range": [
+		"Practice Range",
+		"Schießplatz"
+	],
+	"building.elephant_stable": [
+		"Elephant Stable",
+		"Elefantenstall"
+	],
+	"building.arsenal": [
+		"Arsenal",
+		"Arsenal"
+	],
+	"building.dock": [
+		"Dock",
+		"Hafen"
+	],
+	"building.outpost": [
+		"Outpost",
+		"Außenposten"
+	],
+	"building.tower": [
+		"Tower",
+		"Turm"
+	],
+	"building.wall": [
+		"Wall",
+		"Mauer"
+	],
+	"building.palisade": [
+		"Palisade",
+		"Palisade"
+	],
+	"building.fortress": [
+		"Fortress",
+		"Festung"
+	],
+	"building.temple": [
+		"Temple",
+		"Tempel"
+	],
+	"building.market": [
+		"Market",
+		"Markt"
+	],
+	"building.forge": [
+		"Forge",
+		"Schmiede"
+	],
+	"building.embassy": [
+		"Embassy",
+		"Botschaft"
+	],
+	"building.civil_centre": [
+		"Civic Centre",
+		"Stadtzentrum"
+	],
+	"building.wonder": [
+		"Wonder",
+		"Weltwunder"
+	],
+	"formation.null": [
+		"Loose",
+		"Keine"
+	],
+	"formation.scatter": [
+		"Scatter",
+		"Verstreut"
+	],
+	"formation.box": [
+		"Box",
+		"Karree"
+	],
+	"formation.column_closed": [
+		"Column, closed",
+		"Kolonne, geschlossen"
+	],
+	"formation.column_open": [
+		"Column, open",
+		"Kolonne, offen"
+	],
+	"formation.line_closed": [
+		"Line, closed",
+		"Linie, geschlossen"
+	],
+	"formation.line_open": [
+		"Line, open",
+		"Linie, offen"
+	],
+	"formation.flank": [
+		"Flank",
+		"Flanke"
+	],
+	"formation.skirmish": [
+		"Skirmish",
+		"Plänkler"
+	],
+	"formation.wedge": [
+		"Wedge",
+		"Keil"
+	],
+	"formation.battle_line": [
+		"Battle line",
+		"Schlachtreihe"
+	],
+	"formation.testudo": [
+		"Testudo",
+		"Testudo"
+	],
+	"formation.phalanx": [
+		"Phalanx",
+		"Phalanx"
+	],
+	"formation.syntagma": [
+		"Syntagma",
+		"Syntagma"
+	],
+	"formation.shield_wall": [
+		"Shield wall",
+		"Schildwall"
+	],
+	"formation.anti_cavalry": [
+		"Against cavalry",
+		"Gegen Reiterei"
+	],
+	"keys.buildings": [
+		"Buildings",
+		"Gebäude"
+	],
+	"keys.filters": [
+		"Choosing",
+		"Auswählen"
+	],
+	"keys.formations": [
+		"Formations",
+		"Formationen"
+	],
+	"keys.build": [
+		"Build: %s",
+		"Bauen: %s"
+	],
+	"keys.find": [
+		"Select: %s",
+		"Auswählen: %s"
+	],
+	"keys.formation": [
+		"Formation: %s",
+		"Formation: %s"
+	],
+	"keys.stance": [
+		"Stance: %s",
+		"Haltung: %s"
+	],
+	"keys.all.everyone": [
+		"Select all people",
+		"Alle Leute auswählen"
+	],
+	"keys.all.soldiers": [
+		"Select all soldiers",
+		"Alle Soldaten auswählen"
+	],
+	"keys.all.infantry": [
+		"Select all infantry",
+		"Alle Fußsoldaten auswählen"
+	],
+	"keys.all.cavalry": [
+		"Select all cavalry",
+		"Alle Reiter auswählen"
+	],
+	"keys.all.siege": [
+		"Select all siege engines",
+		"Alle Belagerungsgeräte auswählen"
+	],
+	"keys.all.ships": [
+		"Select all ships",
+		"Alle Schiffe auswählen"
+	],
+	"keys.all.healers": [
+		"Select all healers",
+		"Alle Heiler auswählen"
+	],
+	"keys.all.traders": [
+		"Select all traders",
+		"Alle Händler auswählen"
+	],
+	"keys.all.workers": [
+		"Select all workers",
+		"Alle Arbeiter auswählen"
+	],
+	"keys.all.idle": [
+		"Select all idle workers",
+		"Alle untätigen Arbeiter auswählen"
+	],
+	"keys.all.wounded": [
+		"Select all wounded",
+		"Alle Verletzten auswählen"
+	],
+	"keys.all.food": [
+		"Select everybody gathering food",
+		"Alle auswählen, die Nahrung sammeln"
+	],
+	"keys.all.wood": [
+		"Select everybody gathering wood",
+		"Alle auswählen, die Holz sammeln"
+	],
+	"keys.all.stone": [
+		"Select everybody gathering stone",
+		"Alle auswählen, die Stein sammeln"
+	],
+	"keys.all.metal": [
+		"Select everybody gathering metal",
+		"Alle auswählen, die Metall sammeln"
+	],
+	"keys.all.buildings": [
+		"Select all buildings that train",
+		"Alle Ausbildungsgebäude auswählen"
+	],
+	"keys.filter.wounded": [
+		"Keep only the wounded",
+		"Nur Verletzte behalten"
+	],
+	"keys.filter.healthy": [
+		"Keep only the healthy",
+		"Nur Gesunde behalten"
+	],
+	"keys.filter.rank1": [
+		"Keep only rank 1",
+		"Nur Rang 1 behalten"
+	],
+	"keys.filter.rank2": [
+		"Keep only rank 2",
+		"Nur Rang 2 behalten"
+	],
+	"keys.filter.rank3": [
+		"Keep only rank 3",
+		"Nur Rang 3 behalten"
+	],
+	"keys.filter.infantry": [
+		"Keep only infantry",
+		"Nur Fußsoldaten behalten"
+	],
+	"keys.filter.cavalry": [
+		"Keep only cavalry",
+		"Nur Reiter behalten"
+	],
+	"keys.filter.melee": [
+		"Keep only close combat",
+		"Nur Nahkämpfer behalten"
+	],
+	"keys.filter.ranged": [
+		"Keep only ranged units",
+		"Nur Fernkämpfer behalten"
+	],
+	"keys.filter.siege": [
+		"Keep only siege engines",
+		"Nur Belagerungsgeräte behalten"
+	],
+	"keys.filter.champion": [
+		"Keep only champions",
+		"Nur Elitekrieger behalten"
+	],
+	"keys.filter.hero": [
+		"Keep only heroes",
+		"Nur Helden behalten"
+	],
+	"keys.filter.healer": [
+		"Keep only healers",
+		"Nur Heiler behalten"
+	],
+	"keys.filter.civil": [
+		"Keep only civilians",
+		"Nur Zivilisten behalten"
+	],
+	"keys.filter.half": [
+		"Keep every second one",
+		"Nur jeden Zweiten behalten"
+	],
+	"keys.filter.idle": [
+		"Keep only the idle",
+		"Nur Untätige behalten"
+	],
+	"keys.explore": [
+		"Explore the map on their own",
+		"Karte selbstständig erkunden"
+	],
+	"keys.overview": [
+		"Production overview",
+		"Produktionsübersicht"
+	],
+	"keys.map.enlarge": [
+		"Enlarge the map while held",
+		"Karte vergrößern, solange gedrückt"
+	],
+	"keys.player_table": [
+		"Table of players",
+		"Tabelle der Spieler"
+	],
+	"command.explore": [
+		"Explore",
+		"Erkunden"
+	],
+	"command.explore.tip": [
+		"Rides to all places nobody has seen yet, until you order something else.",
+		"Zieht von selbst zu allen Orten, die noch niemand gesehen hat, bis du etwas anderes befiehlst."
+	],
+	"news.explored": [
+		"There is nothing left to explore.",
+		"Es gibt nichts mehr zu erkunden."
+	],
+	"overview": [
+		"Production overview",
+		"Produktionsübersicht"
+	],
+	"overview.tip": [
+		"Left click selects, right click on a portrait selects only idle buildings, right click on a batch cancels it.",
+		"Linksklick wählt aus, Rechtsklick auf ein Gebäude wählt nur die untätigen, Rechtsklick auf einen Auftrag bricht ihn ab."
+	],
+	"overview.title": [
+		"Production",
+		"Produktion"
+	],
+	"overview.empty": [
+		"You have no building that trains or researches.",
+		"Du hast kein Gebäude, das ausbildet oder forscht."
+	],
+	"overview.pick": [
+		"Left click: select all\nRight click: only those with nothing to do",
+		"Linksklick: alle auswählen\nRechtsklick: nur die ohne Auftrag"
+	],
+	"overview.busy": [
+		"all busy",
+		"alle beschäftigt"
+	],
+	"overview.idle": [
+		"%d with nothing to do",
+		"%d ohne Auftrag"
+	],
+	"overview.chip": [
+		"Right click cancels it.",
+		"Rechtsklick bricht es ab."
+	],
+	"idle_buildings": [
+		"Buildings with nothing to do",
+		"Gebäude ohne Auftrag"
+	],
+	"idle_buildings.tip": [
+		"Left click goes to the next one, right click selects all of them.",
+		"Linksklick springt zum nächsten, Rechtsklick wählt alle aus."
+	],
+	"options.smart_training": [
+		"Endless training adapts to resources and housing",
+		"Dauerausbildung passt sich Vorrat und Wohnraum an"
+	],
+	"options.smart_training.tip": [
+		"Endless training takes as many as there is money and room for, instead of waiting for the full number.",
+		"Die Dauerausbildung nimmt so viele, wie Vorrat und Wohnraum hergeben, statt auf die volle Zahl zu warten."
+	],
+	"options.training_reserve": [
+		"Reserve that endless training leaves alone",
+		"Vorrat, den die Dauerausbildung nicht anrührt"
+	],
+	"options.training_reserve.tip": [
+		"This much of every resource stays untouched.",
+		"So viel bleibt von jedem Rohstoff immer übrig."
+	],
+	"options.decorations": [
+		"Decorations on the map",
+		"Verzierungen auf der Karte"
+	],
+	"options.view_distance": [
+		"How far the camera goes away",
+		"Wie weit die Kamera weggeht"
+	],
+	"options.view.usual": [
+		"As usual",
+		"Wie üblich"
+	],
+	"options.view.far": [
+		"Far",
+		"Weit"
+	],
+	"options.view.farther": [
+		"Farther",
+		"Weiter"
+	],
+	"options.view.farthest": [
+		"Very far",
+		"Sehr weit"
+	],
+	"options.map_size": [
+		"Size of the small map",
+		"Größe der Minikarte"
+	],
+	"options.hero_size": [
+		"Size of the hero portraits",
+		"Größe der Heldenbilder"
+	],
+	"options.panel_place": [
+		"Panels at the bottom",
+		"Leiste unten"
+	],
+	"options.left": [
+		"Left",
+		"Links"
+	],
+	"options.centre": [
+		"In the middle",
+		"In der Mitte"
+	],
+	"options.right": [
+		"Right",
+		"Rechts"
+	],
+	"options.player_table": [
+		"Table with yourself and your allies",
+		"Tabelle mit dir und deinen Verbündeten"
+	],
+	"options.idle_buildings": [
+		"Point out buildings with nothing to do",
+		"Gebäude ohne Auftrag anzeigen"
+	],
+	"options.idle.military": [
+		"Only for soldiers",
+		"Nur für Soldaten"
+	],
+	"options.idle.all": [
+		"All that train",
+		"Alle, die ausbilden"
+	],
+	"setup.start_stop": [
+		"Stop  (%d)",
+		"Halt  (%d)"
+	],
+	"net.starts_in": [
+		"The match starts in %s seconds.",
+		"Das Spiel beginnt in %s Sekunden."
+	],
+	"net.start_stopped": [
+		"The start was called off.",
+		"Der Start wurde abgebrochen."
+	],
+	"options.automatic": [
+		"Automatic",
+		"Automatisch"
+	],
+	"developer.view": [
+		"See as",
+		"Sicht von"
+	],
+	"developer.everything": [
+		"Everything",
+		"Alles"
+	],
+	"developer.control_all": [
+		"Control everybody's units",
+		"Alle Einheiten steuern"
+	],
+	"developer.reveal": [
+		"Reveal the map",
+		"Karte aufdecken"
+	],
+	"developer.promote": [
+		"Promote the selection",
+		"Auswahl befördern"
+	],
+	"developer.cells": [
+		"Passability",
+		"Begehbarkeit"
+	],
+	"developer.use.default": [
+		"On foot",
+		"Zu Fuß"
+	],
+	"developer.use.large": [
+		"Large units",
+		"Große Einheiten"
+	],
+	"developer.use.ship": [
+		"Ships",
+		"Schiffe"
+	],
+	"developer.use.ship_small": [
+		"Small ships",
+		"Kleine Schiffe"
+	],
+	"developer.use.land": [
+		"Building on land",
+		"Bauen an Land"
+	],
+	"developer.use.shore": [
+		"Building at the shore",
+		"Bauen am Ufer"
+	],
+	"developer.use.terrain": [
+		"Terrain only",
+		"Nur Gelände"
+	],
+	"developer.areas": [
+		"Colour connected areas",
+		"Zusammenhängende Gebiete färben"
+	],
+	"developer.obstructions": [
+		"Obstacles",
+		"Hindernisse"
+	],
+	"developer.ways": [
+		"Ways of the units",
+		"Wege der Einheiten"
+	],
+	"developer.ranges": [
+		"Sight and targets",
+		"Sichtweite und Ziele"
+	],
+	"developer.boxes": [
+		"Boxes for the mouse",
+		"Kästen für die Maus"
+	],
+	"developer.free_camera": [
+		"Free camera",
+		"Kamera ohne Grenzen"
+	],
+	"developer.drawn": [
+		"Picture",
+		"Bild"
+	],
+	"developer.drawn.normal": [
+		"Normal",
+		"Normal"
+	],
+	"developer.drawn.unshaded": [
+		"Without light",
+		"Ohne Licht"
+	],
+	"developer.drawn.light": [
+		"Only light",
+		"Nur Licht"
+	],
+	"developer.drawn.overdraw": [
+		"Overlaps",
+		"Überdeckung"
+	],
+	"developer.drawn.wires": [
+		"Wire frame",
+		"Drahtgitter"
+	],
+	"developer.drawn.corners": [
+		"Corner shadows",
+		"Eckenschatten"
+	],
+	"developer.drawn.shadows": [
+		"Shadow map",
+		"Schattenkarte"
+	],
+	"developer.warp": [
+		"Time machine",
+		"Zeitmaschine"
+	],
+	"developer.back": [
+		"Back in time",
+		"Zurück"
+	],
+	"developer.forward": [
+		"Fast forward (hold)",
+		"Vorspulen (halten)"
+	],
+	"developer.saving": [
+		"Check saving and loading",
+		"Speichern und Laden prüfen"
+	],
+	"developer.saving.fine": [
+		"Saving and loading leads to exactly the same match.",
+		"Speichern und Laden führt zu genau derselben Partie."
+	],
+	"developer.state": [
+		"State of the selection",
+		"Zustand der Auswahl"
+	],
+	"developer.nothing": [
+		"Nothing is selected.",
+		"Nichts ausgewählt."
+	],
+	"developer.no_cheats": [
+		"Only possible in matches in which cheats are allowed.",
+		"Nur in Partien möglich, in denen Cheats erlaubt sind."
+	],
+	"developer.opened": [
+		"I have opened the developer tools.",
+		"Ich habe die Entwicklerwerkzeuge geöffnet."
+	],
+	"keys.warp.back": [
+		"Developer: back in time",
+		"Entwickler: in der Zeit zurück"
+	],
+	"options.map_signs": [
+		"Signs for town centres, wonders and ore on the map",
+		"Zeichen für Stadtzentren, Wunder und Erz auf der Karte"
+	],
+	"options.notify_attack": [
+		"Attacks on you",
+		"Angriffe auf dich"
+	],
+	"options.notify_barter": [
+		"Barter of players you watch",
+		"Tauschgeschäfte beim Zuschauen"
+	],
+	"options.phase.completed": [
+		"When they are reached",
+		"Wenn sie erreicht sind"
+	],
+	"options.phase.all": [
+		"Beginning and end",
+		"Beginn und Ende"
+	],
+	"options.notify_flare": [
+		"Flares",
+		"Leuchtfeuer"
+	],
+	"options.flare.observer": [
+		"Only when watching",
+		"Nur beim Zuschauen"
+	],
+	"options.always": [
+		"Always",
+		"Immer"
+	],
+	"options.flare_seconds": [
+		"Seconds that a flare stays on the map",
+		"Sekunden, die ein Leuchtfeuer auf der Karte bleibt"
+	],
+	"options.chat_times": [
+		"Time in front of messages",
+		"Uhrzeit vor Nachrichten"
+	],
+	"options.nick_sound": [
+		"Sound when somebody writes your name",
+		"Ton, wenn jemand deinen Namen schreibt"
+	],
+	"options.join_sound": [
+		"Sound when somebody joins the setup",
+		"Ton, wenn jemand der Partie beitritt"
+	],
+	"options.names": [
+		"Names of units and buildings",
+		"Namen von Einheiten und Gebäuden"
+	],
+	"options.names.0": [
+		"Own language first",
+		"Eigene Sprache zuerst"
+	],
+	"options.names.1": [
+		"Meaning first",
+		"Bedeutung zuerst"
+	],
+	"options.names.2": [
+		"Only own language",
+		"Nur eigene Sprache"
+	],
+	"options.names.3": [
+		"Only meaning",
+		"Nur Bedeutung"
+	],
+	"options.names.tip": [
+		"The own language of a people is “Hoplítēs Athēnaïkós”, the meaning is “Athenian Hoplite”.",
+		"Die eigene Sprache eines Volkes ist „Hoplítēs Athēnaïkós“, die Bedeutung „Athenischer Hoplit“."
+	],
+	"options.tooltip_order": [
+		"Players in the explanation of resources",
+		"Spieler in der Erklärung der Rohstoffe"
+	],
+	"options.order.none": [
+		"As in the match",
+		"Wie in der Partie"
+	],
+	"options.order.up": [
+		"Fewest first",
+		"Wenigste zuerst"
+	],
+	"options.order.down": [
+		"Most first",
+		"Meiste zuerst"
+	],
+	"options.show_experience": [
+		"Show experience above the selection",
+		"Erfahrung über Ausgewählten zeigen"
+	],
+	"options.show_ceasefire": [
+		"Time left of a ceasefire",
+		"Restzeit der Waffenruhe"
+	],
+	"options.silhouettes": [
+		"Outlines of units behind buildings",
+		"Umrisse von Einheiten hinter Gebäuden"
+	],
+	"options.colour_self": [
+		"Diplomacy colours: you",
+		"Farben nach Bündnis: du"
+	],
+	"options.colour_ally": [
+		"Diplomacy colours: allies",
+		"Farben nach Bündnis: Verbündete"
+	],
+	"options.colour_neutral": [
+		"Diplomacy colours: neutral",
+		"Farben nach Bündnis: Neutrale"
+	],
+	"options.colour_enemy": [
+		"Diplomacy colours: enemies",
+		"Farben nach Bündnis: Feinde"
+	],
+	"options.batch_scroll": [
+		"Turns of the wheel for one unit more",
+		"Rasten am Mausrad für eine Einheit mehr"
+	],
+	"options.whole_formations": [
+		"A click selects the whole formation",
+		"Ein Klick wählt die ganze Formation"
+	],
+	"chat.chat": [
+		"Chat",
+		"Chat"
+	],
+	"chat.allies": [
+		"Chat with allies",
+		"Chat mit Verbündeten"
+	],
+	"chat.enemies": [
+		"Chat with enemies",
+		"Chat mit Feinden"
+	],
+	"chat.observers": [
+		"Chat of the watchers",
+		"Chat der Zuschauer"
+	],
+	"chat.private": [
+		"Private chat",
+		"Private Nachrichten"
+	],
+	"chat.network": [
+		"News of the network",
+		"Meldungen des Netzwerks"
+	],
+	"chat.to.observers": [
+		"Watchers",
+		"Zuschauer"
+	],
+	"chat.here": [
+		"Here are: %s",
+		"Dabei sind: %s"
+	],
+	"chat.only_host": [
+		"Only the host of the match can do that.",
+		"Das kann nur, wer die Partie eröffnet hat."
+	],
+	"cheat.number": [
+		"This code needs a number.",
+		"Dieser Code braucht eine Zahl."
+	],
+	"hint.garrison": [
+		"Inside: %d of %d",
+		"Drinnen: %d von %d"
+	],
+	"hint.occupy": [
+		"On the towers: %d of %d",
+		"Auf den Türmen: %d von %d"
+	],
+	"hint.not_controllable": [
+		"Nobody can command this.",
+		"Hier hört niemand auf Befehle."
+	],
+	"train.together": [
+		"This click: %s",
+		"Dieser Klick: %s"
+	],
+	"train.upgrading": [
+		"Cannot train while it is being rebuilt.",
+		"Während des Umbaus wird hier niemand ausgebildet."
+	],
+	"keys.saves.delete.tip": [
+		"Delete the saved game (in the save/load windows).",
+		"Löscht den Spielstand (in den Fenstern zum Speichern und Laden)."
+	],
+	"keys.saves.no_confirmation.tip": [
+		"Don't ask for confirmation when deleting a saved game.",
+		"Löscht einen Spielstand ohne Nachfrage."
+	],
+	"keys.grab_mouse.tip": [
+		"Constrain to window boundaries or release the mouse.",
+		"Hält die Maus im Fenster fest oder gibt sie wieder frei."
+	],
+	"keys.exit.tip": [
+		"Custom hotkey to trigger exit-to-desktop. The native hotkeys (Alt+F4 / Cmd+Q / etc.) are always active.",
+		"Eigene Taste, um das Programm zu beenden. Die Tasten des Systems (Alt+F4, Cmd+Q usw.) gelten immer."
+	],
+	"keys.fps.tip": [
+		"Toggle “frames per second” counter.",
+		"Blendet die Anzeige der Bilder pro Sekunde ein oder aus."
+	],
+	"keys.clock.tip": [
+		"Toggle current display of computer time.",
+		"Blendet die Uhrzeit des Rechners ein oder aus."
+	],
+	"keys.match_time.tip": [
+		"Shows the game time elapsed since the game started.",
+		"Zeigt die seit Spielbeginn vergangene Zeit."
+	],
+	"keys.ceasefire.tip": [
+		"Toggle ceasefire counter.",
+		"Blendet die verbleibende Waffenruhe ein oder aus."
+	],
+	"keys.private_chat.tip": [
+		"Toggle chat window and select the previous private chat partner.",
+		"Öffnet oder schließt das Chatfenster und wählt den letzten privaten Gesprächspartner aus."
+	],
+	"keys.quicksave.tip": [
+		"Make a temporary save of the game that can be loaded with quickload. Quicksaving always overwrites the previous save.",
+		"Speichert das Spiel vorübergehend. Mit „Schnell laden“ kannst du es wieder laden. Jedes Schnellspeichern überschreibt das vorige."
+	],
+	"keys.quickload.tip": [
+		"Load the latest quicksaved game. Does nothing if no quicksaves exist.",
+		"Lädt den letzten Schnellspeicherstand. Gibt es keinen, passiert nichts."
+	],
+	"keys.camera.tilt_up.tip": [
+		"Rotate camera to look upwards.",
+		"Neigt die Kamera nach oben."
+	],
+	"keys.camera.tilt_down.tip": [
+		"Rotate camera to look downwards.",
+		"Neigt die Kamera nach unten."
+	],
+	"keys.camera.drag.tip": [
+		"Enable scrolling by moving the mouse.",
+		"Verschiebt die Kamera mit der Mausbewegung."
+	],
+	"keys.camera.turn_left.tip": [
+		"Rotate camera counterclockwise around terrain.",
+		"Dreht die Kamera gegen den Uhrzeigersinn um das Gelände."
+	],
+	"keys.camera.turn_right.tip": [
+		"Rotate camera clockwise around terrain.",
+		"Dreht die Kamera im Uhrzeigersinn um das Gelände."
+	],
+	"keys.camera.reset.tip": [
+		"Reset camera rotation to default.",
+		"Setzt die Kamera auf die normale Blickrichtung zurück."
+	],
+	"keys.camera.follow.tip": [
+		"Follow the first unit in the selection.",
+		"Folgt der ersten Einheit der Auswahl."
+	],
+	"keys.camera.rally.tip": [
+		"Focus the camera on the rally point of the selected building.",
+		"Richtet die Kamera auf den Sammelpunkt des ausgewählten Gebäudes."
+	],
+	"keys.camera.attack.tip": [
+		"Focus the camera on the position of the last attack notification.",
+		"Richtet die Kamera auf den Ort der letzten Angriffsmeldung."
+	],
+	"keys.camera.birdseye.tip": [
+		"Toggle between regular and bird's eye (top-down) views.",
+		"Wechselt zwischen normaler Ansicht und Vogelperspektive (senkrecht von oben)."
+	],
+	"keys.selection.cancel.tip": [
+		"Un-select all units and cancel building placement.",
+		"Hebt die Auswahl aller Einheiten auf und bricht das Platzieren eines Gebäudes ab."
+	],
+	"keys.selection.offscreen.tip": [
+		"Include offscreen units in selection.",
+		"Nimmt auch Einheiten außerhalb des Bildes in die Auswahl auf."
+	],
+	"keys.selection.single.tip": [
+		"Modifier to select units individually, opposed to per formation.",
+		"Gedrückt halten, um Einheiten einzeln statt als ganze Formation auszuwählen."
+	],
+	"keys.selection.military.tip": [
+		"Add only military units to the selection.",
+		"Fügt nur militärische Einheiten zur Auswahl hinzu."
+	],
+	"keys.selection.civil.tip": [
+		"Add only non-military units to the selection.",
+		"Fügt nur nichtmilitärische Einheiten zur Auswahl hinzu."
+	],
+	"keys.selection.idle.tip": [
+		"Select only idle units.",
+		"Wählt nur untätige Einheiten aus."
+	],
+	"keys.selection.wounded.tip": [
+		"Select only wounded units.",
+		"Wählt nur verletzte Einheiten aus."
+	],
+	"keys.no_confirmation.tip": [
+		"Do not ask confirmation when deleting a building/unit.",
+		"Löscht Gebäude und Einheiten ohne Nachfrage."
+	],
+	"keys.back_to_work.tip": [
+		"The unit will go back to work.",
+		"Die Einheit geht zurück an die Arbeit."
+	],
+	"keys.unload.tip": [
+		"Unload garrisoned units when a building/mechanical unit is selected.",
+		"Lässt einquartierte Einheiten heraus, wenn ein Gebäude oder eine Maschine ausgewählt ist."
+	],
+	"keys.unload_turrets.tip": [
+		"Unload turreted units.",
+		"Holt Einheiten von ihren Posten herunter."
+	],
+	"keys.leave_turret.tip": [
+		"Order an entity to leave a turret point.",
+		"Lässt eine Einheit ihren Posten verlassen."
+	],
+	"keys.unload_kind.tip": [
+		"Modifier to unload all units of type.",
+		"Gedrückt halten, um alle Einheiten einer Art auszuquartieren."
+	],
+	"keys.move.tip": [
+		"Modifier to move to a point instead of another action (e.g. gather).",
+		"Gedrückt halten, um zu einem Punkt zu gehen, statt etwas anderes zu tun (z. B. sammeln)."
+	],
+	"keys.capture.tip": [
+		"Modifier to capture instead of another action (e.g. attack).",
+		"Gedrückt halten, um zu erobern, statt etwas anderes zu tun (z. B. angreifen)."
+	],
+	"keys.attack.tip": [
+		"Modifier to attack instead of another action (e.g. capture).",
+		"Gedrückt halten, um anzugreifen, statt etwas anderes zu tun (z. B. erobern)."
+	],
+	"keys.attack_move.tip": [
+		"Modifier to attackmove when clicking on a point.",
+		"Gedrückt halten und auf einen Punkt klicken: Die Einheiten gehen dorthin und greifen unterwegs Feinde an."
+	],
+	"keys.attack_move_units.tip": [
+		"Modifier to attackmove targeting only units when clicking on a point.",
+		"Gedrückt halten und auf einen Punkt klicken: Die Einheiten gehen dorthin und greifen unterwegs nur Einheiten an."
+	],
+	"keys.garrison.tip": [
+		"Modifier to garrison when clicking on building.",
+		"Gedrückt halten und auf ein Gebäude klicken, um Einheiten darin einzuquartieren."
+	],
+	"keys.occupy.tip": [
+		"Modifier to occupy a turret when clicking on a turret holder.",
+		"Gedrückt halten und auf ein Gebäude oder eine Einheit mit Posten klicken, um einen Posten zu besetzen."
+	],
+	"keys.auto_rally.tip": [
+		"Modifier to set the rally point on the building itself.",
+		"Gedrückt halten, um den Sammelpunkt auf das Gebäude selbst zu setzen."
+	],
+	"keys.guard.tip": [
+		"Modifier to escort/guard when clicking on unit/building.",
+		"Gedrückt halten und auf eine Einheit oder ein Gebäude klicken, um sie zu begleiten und zu beschützen."
+	],
+	"keys.patrol.tip": [
+		"Modifier to patrol a unit.",
+		"Gedrückt halten, um eine Einheit patrouillieren zu lassen."
+	],
+	"keys.repair.tip": [
+		"Modifier to repair when clicking on building/mechanical unit.",
+		"Gedrückt halten und auf ein Gebäude oder eine Maschine klicken, um es zu reparieren."
+	],
+	"keys.queue.tip": [
+		"Modifier to queue unit orders instead of replacing.",
+		"Gedrückt halten, um Befehle aneinanderzureihen, statt sie zu ersetzen."
+	],
+	"keys.front.tip": [
+		"Modifier to execute this order, then go back to the current order.",
+		"Gedrückt halten, um erst diesen Befehl auszuführen und dann den bisherigen fortzusetzen."
+	],
+	"keys.order_one.tip": [
+		"Modifier to order only one entity in selection.",
+		"Gedrückt halten, um nur einer Einheit der Auswahl den Befehl zu geben."
+	],
+	"keys.batch.tip": [
+		"Modifier to train units in batches.",
+		"Gedrückt halten, um Einheiten in Gruppen auszubilden."
+	],
+	"keys.mass_barter.tip": [
+		"Modifier to barter bunch of resources.",
+		"Gedrückt halten, um größere Mengen Rohstoffe zu tauschen."
+	],
+	"keys.mass_tribute.tip": [
+		"Modifier to tribute bunch of resources.",
+		"Gedrückt halten, um größere Mengen Rohstoffe als Tribut zu schicken."
+	],
+	"keys.whole_trade.tip": [
+		"Modifier to put the desired trade resource to 100%.",
+		"Gedrückt halten, um den gewünschten Handelsrohstoff auf 100 % zu setzen."
+	],
+	"keys.deselect_group.tip": [
+		"Modifier to deselect units when clicking group icon, instead of selecting.",
+		"Gedrückt halten, um Einheiten mit einem Klick auf das Gruppensymbol abzuwählen, statt sie auszuwählen."
+	],
+	"keys.turn.right.tip": [
+		"Rotate building placement preview clockwise.",
+		"Dreht die Bauvorschau im Uhrzeigersinn."
+	],
+	"keys.turn.left.tip": [
+		"Rotate building placement preview anticlockwise.",
+		"Dreht die Bauvorschau gegen den Uhrzeigersinn."
+	],
+	"keys.snap.tip": [
+		"Modifier to align new structures with nearby existing structure.",
+		"Gedrückt halten, um neue Gebäude an einem Gebäude in der Nähe auszurichten."
+	],
+	"keys.formation.toggle.tip": [
+		"Switch between null default formation and the last default formation used (defaults to 'box').",
+		"Wechselt zwischen keiner Standardformation und der zuletzt benutzten (zu Beginn „Karree“)."
+	],
+	"keys.auto_queue.on.tip": [
+		"Turn on Auto-Queue for selected structures.",
+		"Schaltet für die ausgewählten Gebäude die Dauerausbildung ein."
+	],
+	"keys.auto_queue.off.tip": [
+		"Turn off Auto-Queue for selected structures.",
+		"Schaltet für die ausgewählten Gebäude die Dauerausbildung aus."
+	],
+	"keys.flare.tip": [
+		"Set the cursor to Flare while this hotkey is pressed.",
+		"Solange du die Taste drückst, setzt die Maus ein Signal."
+	],
+	"keys.flare.start.tip": [
+		"Set the cursor to Flare. The hotkey can be released.",
+		"Die Maus setzt ein Signal. Die Taste kannst du loslassen."
+	],
+	"keys.call_to_arms.tip": [
+		"Send the selected units on attack move to the specified location after dropping resources.",
+		"Die ausgewählten Einheiten liefern ihre Rohstoffe ab, gehen dann zum gewählten Ort und greifen unterwegs Feinde an."
+	],
+	"keys.focus_fire.tip": [
+		"Exclusively control a building's arrows without setting a rallypoint.",
+		"Lenkt nur die Pfeile eines Gebäudes, ohne einen Sammelpunkt zu setzen."
+	],
+	"keys.hud.tip": [
+		"Toggle visibility of the in-game user interface.",
+		"Blendet die Spieloberfläche ein oder aus."
+	],
+	"keys.bars.tip": [
+		"Toggle display of status bars e.g. health indicator for all your buildings/units on the map (including unselected).",
+		"Blendet die Statusbalken, z. B. die Lebenspunkte, für alle deine Gebäude und Einheiten auf der Karte ein oder aus (auch für nicht ausgewählte)."
+	],
+	"keys.guarding.tip": [
+		"Toggle highlight of guarding units.",
+		"Hebt Einheiten hervor, die andere beschützen."
+	],
+	"keys.guarded.tip": [
+		"Toggle highlight of guarded units.",
+		"Hebt Einheiten hervor, die beschützt werden."
+	],
+	"keys.range.attack.tip": [
+		"Toggle display of attack range overlays of selected defensive structures.",
+		"Blendet die Reichweite ausgewählter Verteidigungsgebäude ein oder aus."
+	],
+	"keys.range.aura.tip": [
+		"Toggle display of aura range overlays of selected units and structures.",
+		"Blendet die Aurenradien ausgewählter Einheiten und Gebäude ein oder aus."
+	],
+	"keys.range.heal.tip": [
+		"Toggle display of heal range overlays of selected units.",
+		"Blendet die Heilreichweite ausgewählter Einheiten ein oder aus."
+	],
+	"keys.warp.forward.tip": [
+		"Activate fast-forward mode. The time machine has to be on in the developer tools.",
+		"Spult vor. Dafür muss in den Entwicklerwerkzeugen die Zeitmaschine an sein."
+	],
+	"keys.warp.back.tip": [
+		"Rewind time. The time machine has to be on in the developer tools.",
+		"Spult zurück. Dafür muss in den Entwicklerwerkzeugen die Zeitmaschine an sein."
+	],
+	"keys.group.save.tip": [
+		"Save current selection as Control Group %d.",
+		"Speichert die aktuelle Auswahl als Kontrollgruppe %d."
+	],
+	"keys.group.select.tip": [
+		"Change the current selection to Control Group %d.",
+		"Ersetzt die aktuelle Auswahl durch Kontrollgruppe %d."
+	],
+	"keys.group.add.tip": [
+		"Add Control Group %d to the current selection.",
+		"Fügt Kontrollgruppe %d zur aktuellen Auswahl hinzu."
+	],
+	"keys.camera.jump.tip": [
+		"Go to the view that was kept with “Store view %d”.",
+		"Springt zur Ansicht, die mit „Ansicht %d merken“ gespeichert wurde."
+	],
+	"keys.everything": [
+		"All hotkeys",
+		"Alle Tasten"
+	],
+	"keys.search": [
+		"Search for an action or a key …",
+		"Aktion oder Taste suchen …"
+	],
+	"keys.general": [
+		"General",
+		"Allgemein"
+	],
+	"keys.setup": [
+		"Match setup",
+		"Partie einrichten"
+	],
+	"keys.reset": [
+		"Reset all",
+		"Alle zurücksetzen"
+	],
+	"keys.usual": [
+		"Reset",
+		"Zurücksetzen"
+	],
+	"keys.take": [
+		"Save",
+		"Speichern"
+	],
+	"keys.add": [
+		"Add keys",
+		"Tasten hinzufügen"
+	],
+	"keys.remove": [
+		"Remove",
+		"Entfernen"
+	],
+	"keys.tab.previous": [
+		"Previous page",
+		"Vorige Seite"
+	],
+	"keys.item.next": [
+		"Next entry",
+		"Nächster Eintrag"
+	],
+	"keys.item.previous": [
+		"Previous entry",
+		"Voriger Eintrag"
+	],
+	"keys.saves.delete": [
+		"Delete the stored match",
+		"Spielstand löschen"
+	],
+	"keys.saves.no_confirmation": [
+		"Delete the stored match without asking",
+		"Spielstand ohne Nachfrage löschen"
+	],
+	"keys.browse_maps": [
+		"Browse maps",
+		"Karten ansehen"
+	],
+	"keys.big_screenshot": [
+		"Large screenshot",
+		"Großes Bildschirmfoto"
+	],
+	"keys.big_screenshot.tip": [
+		"Take a picture of the battlefield without the interface, 3840 × 2160 pixels large.",
+		"Macht ein Bild vom Schlachtfeld ohne Oberfläche, 3840 × 2160 Pixel groß."
+	],
+	"keys.grab_mouse": [
+		"Keep the mouse in the window",
+		"Maus im Fenster halten"
+	],
+	"keys.exit": [
+		"Quit Zero Aeterna",
+		"Zero Aeterna beenden"
+	],
+	"keys.text.copy": [
+		"Copy",
+		"Kopieren"
+	],
+	"keys.text.paste": [
+		"Paste",
+		"Einfügen"
+	],
+	"keys.text.cut": [
+		"Cut",
+		"Ausschneiden"
+	],
+	"keys.text.delete_left": [
+		"Delete the word to the left",
+		"Wort links löschen"
+	],
+	"keys.text.delete_right": [
+		"Delete the word to the right",
+		"Wort rechts löschen"
+	],
+	"keys.text.word_left": [
+		"One word to the left",
+		"Ein Wort nach links"
+	],
+	"keys.text.word_right": [
+		"One word to the right",
+		"Ein Wort nach rechts"
+	],
+	"keys.ceasefire": [
+		"Remaining ceasefire",
+		"Verbleibende Waffenruhe"
+	],
+	"keys.camera.drag": [
+		"Drag the camera",
+		"Kamera ziehen"
+	],
+	"keys.camera.tilt_up": [
+		"Tilt up",
+		"Nach oben neigen"
+	],
+	"keys.camera.tilt_down": [
+		"Tilt down",
+		"Nach unten neigen"
+	],
+	"keys.camera.wheel_in": [
+		"Zoom in step by step",
+		"Schrittweise heranzoomen"
+	],
+	"keys.camera.wheel_out": [
+		"Zoom out step by step",
+		"Schrittweise herauszoomen"
+	],
+	"keys.camera.wheel_turn_left": [
+		"Turn left step by step",
+		"Schrittweise nach links drehen"
+	],
+	"keys.camera.wheel_turn_right": [
+		"Turn right step by step",
+		"Schrittweise nach rechts drehen"
+	],
+	"keys.camera.scroll_faster": [
+		"Move faster",
+		"Schneller bewegen"
+	],
+	"keys.camera.scroll_slower": [
+		"Move slower",
+		"Langsamer bewegen"
+	],
+	"keys.camera.turn_faster": [
+		"Turn faster",
+		"Schneller drehen"
+	],
+	"keys.camera.turn_slower": [
+		"Turn slower",
+		"Langsamer drehen"
+	],
+	"keys.camera.zoom_faster": [
+		"Zoom faster",
+		"Schneller zoomen"
+	],
+	"keys.camera.zoom_slower": [
+		"Zoom slower",
+		"Langsamer zoomen"
+	],
+	"keys.selection.cancel": [
+		"Clear the selection",
+		"Auswahl aufheben"
+	],
+	"keys.unload_turrets": [
+		"Call down from turret points",
+		"Von den Posten holen"
+	],
+	"keys.leave_turret": [
+		"Leave the turret point",
+		"Posten verlassen"
+	],
+	"keys.mass_barter": [
+		"Barter large amounts",
+		"Große Mengen tauschen"
+	],
+	"keys.mass_tribute": [
+		"Give large amounts",
+		"Große Mengen Tribut"
+	],
+	"keys.whole_trade": [
+		"Trade only this",
+		"Handel ganz darauf setzen"
+	],
+	"keys.flare.start": [
+		"Signal without holding the key",
+		"Signal ohne Festhalten"
+	],
+	"keys.auto_queue.on": [
+		"Turn autoqueue on",
+		"Dauerausbildung einschalten"
+	],
+	"keys.auto_queue.off": [
+		"Turn autoqueue off",
+		"Dauerausbildung ausschalten"
+	],
+	"keys.silhouettes": [
+		"Outlines of hidden units",
+		"Umrisse verdeckter Einheiten"
+	],
+	"keys.guarding": [
+		"Show the guards",
+		"Beschützer zeigen"
+	],
+	"keys.guarded": [
+		"Show who is guarded",
+		"Beschützte zeigen"
+	],
+	"keys.warp.forward": [
+		"Developer: fast forward",
+		"Entwickler: vorspulen"
+	],
+	"key.MouseLeft": [
+		"Left mouse button",
+		"Linke Maustaste"
+	],
+	"key.MouseRight": [
+		"Right mouse button",
+		"Rechte Maustaste"
+	],
+	"key.MouseMiddle": [
+		"Middle mouse button",
+		"Mittlere Maustaste"
+	],
+	"key.MouseX1": [
+		"Mouse button 4",
+		"Maustaste 4"
+	],
+	"key.MouseX2": [
+		"Mouse button 5",
+		"Maustaste 5"
+	],
+	"key.WheelUp": [
+		"Wheel up",
+		"Mausrad hoch"
+	],
+	"key.WheelDown": [
+		"Wheel down",
+		"Mausrad runter"
+	],
+	"key.Kp Period": [
+		"Num .",
+		"Num ,"
+	],
+	"key.Kp Divide": [
+		"Num /",
+		"Num ÷"
+	],
+	"key.Kp Multiply": [
+		"Num *",
+		"Num ×"
+	],
+	"key.Pause": [
+		"Pause",
+		"Pause"
+	],
+	"key.CapsLock": [
+		"Caps Lock",
+		"Feststelltaste"
+	],
+	"key.Print": [
+		"Print",
+		"Druck"
+	],
+	"key.Menu": [
+		"Menu key",
+		"Menütaste"
+	],
+	"news.phase_started": [
+		"%s is advancing to the %s.",
+		"%s steigt auf: %s."
+	],
+	"news.phase_aborted": [
+		"%s has given up advancing to the %s.",
+		"%s bricht den Aufstieg ab: %s."
+	],
+	"queue.repeated": [
+		"The auto-queue will try to train this later.",
+		"Die Wiederholung versucht, das später auszubilden."
+	],
+	"queue.paused": [
+		"Paused.",
+		"Angehalten."
+	],
+	"queue.room": [
+		"Missing room for people: %d",
+		"Fehlender Platz für Leute: %d"
+	],
+	"top.sort.ascending": [
+		"Fewest first, a click changes the order",
+		"Wenigste zuerst, ein Klick ändert die Reihenfolge"
+	],
+	"top.sort.none": [
+		"Unordered, a click changes the order",
+		"Ungeordnet, ein Klick ändert die Reihenfolge"
+	],
+	"top.sort.descending": [
+		"Most first, a click changes the order",
+		"Meiste zuerst, ein Klick ändert die Reihenfolge"
+	],
+	"view.follow": [
+		"Follow",
+		"Folgen"
+	],
+	"view.follow.tip": [
+		"The camera goes wherever this player gives orders or is attacked.",
+		"Die Kamera geht dorthin, wo dieser Spieler Befehle gibt oder angegriffen wird."
+	],
+	"Burning": [
+		"Burning",
+		"Brennt"
+	],
+	"Poisoned": [
+		"Poisoned",
+		"Vergiftet"
+	],
+	"details.build.first": [
+		"A worker would finish it in %d seconds.",
+		"Ein Arbeiter wäre in %d Sekunden damit fertig."
+	],
+	"details.build.left": [
+		"Ready in %s",
+		"Fertig in %s"
+	],
+	"details.build.another": [
+		"Another worker would make it %d seconds faster.",
+		"Ein weiterer Arbeiter macht es %d Sekunden schneller."
+	],
+	"details.repair.first": [
+		"A worker would repair it in %d seconds.",
+		"Ein Arbeiter würde es in %d Sekunden reparieren."
+	],
+	"details.repair.left": [
+		"Repaired in %s",
+		"Repariert in %s"
+	],
+	"details.repair.another": [
+		"Another worker would make it %d seconds faster.",
+		"Ein weiterer Arbeiter macht es %d Sekunden schneller."
+	],
+	"command.occupy": [
+		"Occupy a turret",
+		"Turm besetzen"
+	],
+	"command.occupy.tip": [
+		"Then click a wall or a tower with a free place on top.",
+		"Danach auf eine Mauer oder einen Turm mit freiem Platz oben klicken."
+	],
+	"net.problem.banned": [
+		"The host does not let you in any more.",
+		"Der Gastgeber lässt dich nicht mehr herein."
+	],
+	"net.problem.needs_password": [
+		"This match has a password.",
+		"Diese Partie hat ein Passwort."
+	],
+	"net.problem.full": [
+		"There is no room left in this match.",
+		"In dieser Partie ist kein Platz mehr."
+	],
+	"net.problem.loading": [
+		"The match is just being loaded. Try again in a moment.",
+		"Die Partie wird gerade geladen. Versuch es gleich noch einmal."
+	],
+	"net.problem.late": [
+		"The match is already running and nobody may watch.",
+		"Die Partie läuft schon, und Zuschauen ist nicht erlaubt."
+	],
+	"net.problem.host_left": [
+		"The host has ended the match.",
+		"Der Gastgeber hat die Partie beendet."
+	],
+	"net.is_ready": [
+		"%s is ready.",
+		"%s ist bereit."
+	],
+	"net.is_not_ready": [
+		"%s is not ready.",
+		"%s ist nicht bereit."
+	],
+	"net.different_now": [
+		"Something in the setup has changed. Please say again when you are ready.",
+		"An der Partie hat sich etwas geändert. Sag bitte noch einmal, wenn du bereit bist."
+	],
+	"net.was_kicked": [
+		"%s was sent away.",
+		"%s wurde hinausgeworfen."
+	],
+	"net.was_banned": [
+		"%s was sent away and may not come back.",
+		"%s wurde hinausgeworfen und darf nicht wiederkommen."
+	],
+	"net.paused_by": [
+		"Paused by %s",
+		"Angehalten von %s"
+	],
+	"net.running_closed": [
+		"already running",
+		"läuft schon"
+	],
+	"net.complete": [
+		"The Tab key completes names of people and settings.",
+		"Die Tabulatortaste ergänzt Namen von Leuten und Einstellungen."
+	],
+	"net.state.waits": [
+		"Not ready yet",
+		"Noch nicht bereit"
+	],
+	"net.state.ready": [
+		"Ready",
+		"Bereit"
+	],
+	"net.state.stays": [
+		"Ready, whatever is changed",
+		"Bereit, egal was sich ändert"
+	],
+	"net.ban": [
+		"Send away for good",
+		"Für immer hinauswerfen"
+	],
+	"net.the_host": [
+		"the host",
+		"Gastgeber"
+	],
+	"net.breaking": [
+		"Losing the connection to %s (%d s)",
+		"Die Verbindung bricht ab (%s, %d s)"
+	],
+	"net.slow": [
+		"Slow connection to %s (%d ms)",
+		"Die Verbindung ist langsam (%s, %d ms)"
+	],
+	"net.leave.ask": [
+		"Leave this match?",
+		"Diese Partie verlassen?"
+	],
+	"net.stay_ready": [
+		"Stay ready",
+		"Bereit bleiben"
+	],
+	"net.ready.tip": [
+		"Say that the match can begin. Whoever stays ready agrees with every change. A right click takes it back.",
+		"Sag, dass es losgehen kann. Wer bereit bleibt, ist mit jeder Änderung einverstanden. Ein Rechtsklick nimmt es zurück."
+	],
+	"setup.warning.population": [
+		"With so many people the match can become slow.",
+		"Mit so vielen Einheiten kann die Partie langsam werden."
+	],
+	"setup.warning.cheats": [
+		"Cheats are allowed.",
+		"Cheats sind erlaubt."
+	],
+	"setup.team": [
+		"Team",
+		"Team"
+	],
+	"setup.count.tip": [
+		"How many places there are for people and computers.",
+		"Wie viele Plätze es für Menschen und Computergegner gibt."
+	],
+	"setup.reset_civs.tip": [
+		"Every player gets any civilization when the match starts.",
+		"Beim Start bekommt jeder irgendein Volk."
+	],
+	"setup.reset_teams.tip": [
+		"Everybody plays alone.",
+		"Alle spielen für sich."
+	],
+	"setup.two_teams.tip": [
+		"The first half of the players against the second.",
+		"Die erste Hälfte der Spieler gegen die zweite."
+	],
+	"setup.filter.tip": [
+		"Only maps of this group are in the list.",
+		"Nur Karten dieser Gruppe stehen in der Liste."
+	],
+	"setup.size.tip": [
+		"Large maps need a faster computer.",
+		"Große Karten brauchen einen schnelleren Rechner."
+	],
+	"setup.biome.tip": [
+		"Plants, animals and the look of the land.",
+		"Pflanzen, Tiere und das Aussehen der Landschaft."
+	],
+	"setup.placement.tip": [
+		"How the players are spread over the map at the beginning.",
+		"Wie die Spieler am Anfang auf der Karte verteilt sind."
+	],
+	"setup.landscape.tip": [
+		"The shape of the land.",
+		"Die Form der Landschaft."
+	],
+	"setup.daytime.tip": [
+		"Whether the match takes place by day or at night.",
+		"Ob die Partie bei Tag oder bei Nacht spielt."
+	],
+	"setup.water.tip": [
+		"How high the water stands.",
+		"Wie hoch das Wasser steht."
+	],
+	"setup.sea_rise.tip": [
+		"When the water begins to rise.",
+		"Wann das Wasser zu steigen beginnt."
+	],
+	"setup.difficulty.tip": [
+		"How hard this map is for the players.",
+		"Wie schwer es diese Karte den Spielern macht."
+	],
+	"rules.resources.tip": [
+		"How much food, wood, stone and metal everybody has at the beginning.",
+		"Wie viel Nahrung, Holz, Stein und Metall jeder am Anfang hat."
+	],
+	"setup.population_kind.tip": [
+		"Whether there is a limit for each player, for each team, or for all together.",
+		"Ob die Grenze für jeden Spieler, für jedes Team oder für alle zusammen gilt."
+	],
+	"rules.population.tip": [
+		"How many units there may be at most.",
+		"Wie viele Einheiten es höchstens geben darf."
+	],
+	"rules.relics.tip": [
+		"How many relics lie on the map. With one or two of them a victory by relics is most likely. With more, they are mostly worth having for what they do.",
+		"Wie viele Reliquien auf der Karte liegen. Mit einer oder zweien ist ein Sieg durch Reliquien am ehesten möglich. Bei mehr lohnen sie sich vor allem wegen ihrer Wirkung."
+	],
+	"setup.relic_minutes.tip": [
+		"How long somebody has to hold all relics to win.",
+		"Wie lange jemand alle Reliquien halten muss, um zu gewinnen."
+	],
+	"setup.wonder_minutes.tip": [
+		"How long a wonder has to stand for its owner to win.",
+		"Wie lange ein Weltwunder stehen muss, damit sein Besitzer gewinnt."
+	],
+	"setup.speed.tip": [
+		"How fast time passes. Even faster speeds can be chosen when only computers play.",
+		"Wie schnell die Zeit vergeht. Noch schneller geht es, wenn nur Computergegner spielen."
+	],
+	"rules.cheats.alone": [
+		"Cheats are always allowed as long as you play alone.",
+		"Solange du allein spielst, sind Cheats immer erlaubt."
+	],
+	"options.network": [
+		"Multiplayer",
+		"Mehrspieler"
+	],
+	"options.everyone": [
+		"Everyone",
+		"Alle"
+	],
+	"options.nobody": [
+		"Nobody",
+		"Niemand"
+	],
+	"options.net_assign": [
+		"Give newcomers a place",
+		"Neuen einen Platz geben"
+	],
+	"options.net_assign.tip": [
+		"Whoever joins your match before it begins gets the first free place. Otherwise they only watch until you give them one.",
+		"Wer deiner Partie vor dem Beginn beitritt, bekommt den ersten freien Platz. Sonst schauen alle nur zu, bis du ihnen einen gibst."
+	],
+	"options.net_late": [
+		"Join as a watcher later",
+		"Später noch zuschauen"
+	],
+	"options.net_late.tip": [
+		"Whether somebody may still come to watch while your match is running. Those who play can always come back.",
+		"Ob noch jemand zum Zuschauen kommen darf, während deine Partie läuft. Wer mitspielt, kann immer zurückkommen."
+	],
+	"options.net_watchers": [
+		"Most watchers",
+		"Höchstens so viele Zuschauer"
+	],
+	"options.net_watchers.tip": [
+		"How many people may watch a running match of yours.",
+		"Wie viele Leute bei deiner laufenden Partie zuschauen dürfen."
+	],
+	"options.net_lag": [
+		"Delay of watchers",
+		"Rückstand der Zuschauer"
+	],
+	"options.net_lag.tip": [
+		"How far watchers may fall behind before the match waits for them.",
+		"Wie weit Zuschauer zurückfallen dürfen, bis die Partie auf sie wartet."
+	],
+	"options.net_warnings": [
+		"Warn about bad connections",
+		"Vor schlechten Verbindungen warnen"
+	],
+	"options.net_warnings.tip": [
+		"Shows during a match with others whose connection is slow or about to be lost.",
+		"Zeigt während einer Partie mit anderen, wessen Verbindung langsam ist oder gleich abbricht."
+	],
+	"setup.regicide_garrison.tip": [
+		"Whether heroes may hide in buildings and ships when their death means defeat.",
+		"Ob sich Helden in Gebäuden und Schiffen verstecken dürfen, wenn ihr Tod die Niederlage bedeutet."
+	],
+	"summary.team": [
+		"Whole team",
+		"Ganzes Team"
+	],
+	"summary.by_team": [
+		"One curve per team",
+		"Eine Kurve je Team"
+	],
+	"part.built": [
+		"Built",
+		"Gebaut"
+	],
+	"part.destroyed": [
+		"Destroyed",
+		"Zerstört"
+	],
+	"part.captured": [
+		"Captured",
+		"Erobert"
+	],
+	"part.lost": [
+		"Lost",
+		"Verloren"
+	],
+	"part.trained": [
+		"Trained",
+		"Ausgebildet"
+	],
+	"part.killed": [
+		"Killed",
+		"Getötet"
+	],
+	"part.gathered": [
+		"Gathered",
+		"Gesammelt"
+	],
+	"part.used": [
+		"Used",
+		"Verbraucht"
+	],
+	"part.stock": [
+		"In store",
+		"Vorrat"
+	],
+	"part.sent": [
+		"Sent",
+		"Verschickt"
+	],
+	"part.received": [
+		"Received",
+		"Erhalten"
+	],
+	"part.bought": [
+		"Received",
+		"Bekommen"
+	],
+	"part.sold": [
+		"Given",
+		"Abgegeben"
+	],
+	"part.succeeded": [
+		"Successful",
+		"Gelungen"
+	],
+	"part.failed": [
+		"Failed",
+		"Gescheitert"
+	],
+	"sort.by": [
+		"Sort by:",
+		"Sortieren nach:"
+	],
+	"saves.date": [
+		"Date",
+		"Datum"
+	],
+	"saves.sort.name": [
+		"Name",
+		"Name"
+	],
+	"saves.map": [
+		"Map",
+		"Karte"
+	],
+	"saves.map_kind": [
+		"Type of map",
+		"Kartenart"
+	],
+	"replays.length": [
+		"Length",
+		"Dauer"
+	],
+	"replays.any_size": [
+		"Any size",
+		"Jede Größe"
+	],
+	"replays.any_population": [
+		"Any population",
+		"Jede Bevölkerung"
+	],
+	"editor.environment.kind": [
+		"Kind of water",
+		"Art des Wassers"
+	],
+	"editor.water.ocean": [
+		"Sea",
+		"Meer"
+	],
+	"editor.water.lake": [
+		"Lake",
+		"See"
+	],
+	"editor.water.clap": [
+		"Choppy",
+		"Kabbelig"
+	],
+	"editor.environment.wind": [
+		"Wind direction",
+		"Windrichtung"
+	],
+	"editor.environment.strength": [
+		"Strength",
+		"Lichtstärke"
+	],
+	"editor.environment.shade": [
+		"Colour of the shade",
+		"Farbe im Schatten"
+	],
+	"editor.environment.air": [
+		"Sky and haze",
+		"Himmel und Dunst"
+	],
+	"editor.environment.sky": [
+		"Sky",
+		"Himmel"
+	],
+	"editor.environment.haze": [
+		"Haze",
+		"Dunst"
+	],
+	"editor.environment.haze.most": [
+		"Haze far away",
+		"Dunst in der Ferne"
+	],
+	"editor.environment.haze.colour": [
+		"Colour of the haze",
+		"Farbe des Dunstes"
+	],
+	"editor.environment.picture": [
+		"Picture",
+		"Bild"
+	],
+	"editor.environment.effect": [
+		"Effect",
+		"Effekt"
+	],
+	"editor.effect.default": [
+		"None",
+		"Kein Effekt"
+	],
+	"editor.effect.hdr": [
+		"Adjust the colours",
+		"Farben anpassen"
+	],
+	"editor.effect.DOF": [
+		"Blur what is far or near",
+		"Fernes und Nahes unscharf"
+	],
+	"editor.environment.brightness": [
+		"Brightness",
+		"Helligkeit"
+	],
+	"editor.environment.contrast": [
+		"Contrast",
+		"Kontrast"
+	],
+	"editor.environment.saturation": [
+		"Saturation",
+		"Sättigung"
+	],
+	"editor.environment.glow": [
+		"Glow",
+		"Leuchten"
+	],
+	"editor.sky.default": [
+		"Usual",
+		"Gewöhnlich"
+	],
+	"editor.sky.cirrus": [
+		"Feather clouds",
+		"Federwolken"
+	],
+	"editor.sky.cloudless": [
+		"Cloudless",
+		"Wolkenlos"
+	],
+	"editor.sky.cumulus": [
+		"Heaped clouds",
+		"Haufenwolken"
+	],
+	"editor.sky.dark": [
+		"Dark",
+		"Dunkel"
+	],
+	"editor.sky.dark2": [
+		"Very dark",
+		"Sehr dunkel"
+	],
+	"editor.sky.desert": [
+		"Desert",
+		"Über der Wüste"
+	],
+	"editor.sky.fog": [
+		"Fog",
+		"Nebel"
+	],
+	"editor.sky.mountainous": [
+		"Mountains",
+		"Über dem Gebirge"
+	],
+	"editor.sky.overcast": [
+		"Overcast",
+		"Bedeckt"
+	],
+	"editor.sky.rain": [
+		"Rain",
+		"Regen"
+	],
+	"editor.sky.stormy": [
+		"Stormy",
+		"Stürmisch"
+	],
+	"editor.sky.stratus": [
+		"Layered clouds",
+		"Schichtwolken"
+	],
+	"editor.sky.stratus_2": [
+		"Broken clouds",
+		"Aufgerissene Wolken"
+	],
+	"editor.sky.sunny": [
+		"Sunny",
+		"Sonnig"
+	],
+	"editor.sky.sunny_1": [
+		"Sunny and pale",
+		"Sonnig und blass"
+	],
+	"editor.sky.sunrise": [
+		"Sunrise",
+		"Sonnenaufgang"
+	],
+	"editor.sky.sunset": [
+		"Sunset",
+		"Sonnenuntergang"
+	],
+	"editor.sky.sunset_1": [
+		"Evening glow",
+		"Abendrot"
+	],
+	"editor.sky.sunset_2": [
+		"Late evening",
+		"Später Abend"
+	],
+	"editor.sky.twilight": [
+		"Twilight",
+		"Dämmerung"
+	],
+	"editor.look": [
+		"Look",
+		"Aussehen"
+	],
+	"editor.look.any": [
+		"Any",
+		"Zufällig"
+	],
+	"editor.chosen.view": [
+		"View",
+		"Betrachten"
+	],
+	"editor.view": [
+		"Viewer",
+		"Betrachter"
+	],
+	"editor.view.begin": [
+		"Look at it from all sides",
+		"Von allen Seiten betrachten"
+	],
+	"editor.view.act": [
+		"Movement",
+		"Bewegung"
+	],
+	"editor.view.pace": [
+		"Speed",
+		"Tempo"
+	],
+	"editor.view.again": [
+		"From the beginning",
+		"Von vorn"
+	],
+	"editor.view.ground": [
+		"Show ground",
+		"Boden zeigen"
+	],
+	"editor.view.place": [
+		"Place this one",
+		"Dieses setzen"
+	],
+	"editor.view.end": [
+		"Back to the map",
+		"Zurück zur Karte"
+	],
+	"editor.view.carry": [
+		"Carry: %s",
+		"Tragen: %s"
+	],
+	"editor.hint.view": [
+		"Drag to turn, the wheel moves closer. Choose something else in the list. Escape leads back to the map.",
+		"Ziehen dreht, das Mausrad geht näher heran. Wähle in der Liste etwas anderes. Escape führt zurück zur Karte."
+	],
+	"editor.act.idle": [
+		"Stand",
+		"Stehen"
+	],
+	"editor.act.walk": [
+		"Walk",
+		"Gehen"
+	],
+	"editor.act.run": [
+		"Run",
+		"Rennen"
+	],
+	"editor.act.melee": [
+		"Fight",
+		"Kämpfen"
+	],
+	"editor.act.ranged": [
+		"Shoot or throw",
+		"Schießen oder werfen"
+	],
+	"editor.act.capture": [
+		"Capture",
+		"Einnehmen"
+	],
+	"editor.act.slaughter": [
+		"Slaughter",
+		"Schlachten"
+	],
+	"editor.act.wood": [
+		"Chop wood",
+		"Holz hacken"
+	],
+	"editor.act.grain": [
+		"Harvest grain",
+		"Getreide ernten"
+	],
+	"editor.act.fruit": [
+		"Pick fruit",
+		"Früchte sammeln"
+	],
+	"editor.act.meat": [
+		"Butcher",
+		"Fleisch zerlegen"
+	],
+	"editor.act.fish": [
+		"Fish",
+		"Fischen"
+	],
+	"editor.act.mine": [
+		"Break stone",
+		"Stein brechen"
+	],
+	"editor.act.ruins": [
+		"Search ruins",
+		"Ruinen durchsuchen"
+	],
+	"editor.act.build": [
+		"Build",
+		"Bauen"
+	],
+	"editor.act.heal": [
+		"Heal",
+		"Heilen"
+	],
+	"editor.act.cheer": [
+		"Cheer",
+		"Jubeln"
+	],
+	"editor.act.treasure": [
+		"Pick up a treasure",
+		"Schatz aufheben"
+	],
+	"editor.act.pack": [
+		"Pack up",
+		"Zusammenpacken"
+	],
+	"editor.act.unpack": [
+		"Unpack",
+		"Aufbauen"
+	],
+	"editor.act.feed": [
+		"Graze",
+		"Fressen"
+	],
+	"editor.act.ready": [
+		"Ready to fight",
+		"Kampfbereit"
+	],
+	"editor.act.death": [
+		"Die",
+		"Sterben"
+	],
+	"editor.load.wood": [
+		"Wood",
+		"Holz"
+	],
+	"editor.load.stone": [
+		"Stone",
+		"Stein"
+	],
+	"editor.load.metal": [
+		"Metal",
+		"Metall"
+	],
+	"editor.load.grain": [
+		"Grain",
+		"Getreide"
+	],
+	"editor.load.fruit": [
+		"Fruit",
+		"Früchte"
+	],
+	"editor.load.meat": [
+		"Meat",
+		"Fleisch"
+	],
+	"editor.load.fish": [
+		"Fish",
+		"Fisch"
+	],
+	"editor.load.goods": [
+		"Goods",
+		"Waren"
+	],
+	"editor.flights.change": [
+		"Change the flight on the map",
+		"Fahrt auf der Karte ändern"
+	],
+	"editor.flights.all": [
+		"Show all flights on the map",
+		"Alle Fahrten auf der Karte zeigen"
+	],
+	"editor.flights.point": [
+		"Camera %d of %d",
+		"Kamera %d von %d"
+	],
+	"editor.flights.point.target": [
+		"Target %d of %d",
+		"Ziel %d von %d"
+	],
+	"editor.flights.insert": [
+		"Insert after it",
+		"Danach einfügen"
+	],
+	"editor.flights.drop": [
+		"Remove",
+		"Entfernen"
+	],
+	"editor.flights.take": [
+		"Take this view",
+		"Diesen Blick nehmen"
+	],
+	"editor.flights.take.tip": [
+		"Put this point where you are looking from right now",
+		"Diesen Punkt dorthin setzen, von wo du gerade schaust"
+	],
+	"editor.flights.speed": [
+		"Speed",
+		"Tempo"
+	],
+	"editor.flights.mode": [
+		"Gentle",
+		"Sanft"
+	],
+	"editor.flights.mode.ease_in": [
+		"At the start",
+		"Beim Anfahren"
+	],
+	"editor.flights.mode.ease_out": [
+		"At the end",
+		"Beim Anhalten"
+	],
+	"editor.flights.mode.ease_inout": [
+		"At both ends",
+		"An beiden Enden"
+	],
+	"editor.flights.mode.ease_outin": [
+		"In the middle",
+		"In der Mitte"
+	],
+	"editor.flights.style": [
+		"How gentle",
+		"Wie sanft"
+	],
+	"editor.flights.style.default": [
+		"Not at all",
+		"Gar nicht"
+	],
+	"editor.flights.style.growth": [
+		"A little",
+		"Etwas"
+	],
+	"editor.flights.style.expo": [
+		"Very",
+		"Sehr"
+	],
+	"editor.flights.style.circle": [
+		"Late",
+		"Spät"
+	],
+	"editor.flights.style.sine": [
+		"Evenly",
+		"Gleichmäßig"
+	],
+	"editor.hint.flight": [
+		"Drag a circle to move the camera, a diamond to move what it looks at, or one of the three axes. Insert adds a point, Delete removes it.",
+		"Ziehe einen Kreis, um die Kamera zu verschieben, eine Raute für ihr Ziel, oder eine der drei Achsen. Einfg fügt einen Punkt ein, Entf löscht ihn."
+	],
+	"editor.map.picture": [
+		"Picture in the lists",
+		"Bild in den Listen"
+	],
+	"editor.map.picture.view": [
+		"This view",
+		"Dieser Blick"
+	],
+	"editor.map.picture.file": [
+		"Own picture",
+		"Eigenes Bild"
+	],
+	"editor.map.picture.above": [
+		"Map from above",
+		"Karte von oben"
+	],
+	"editor.players.orphans": [
+		"%d objects belong to players who will no longer be there. They will be removed.",
+		"%d Objekte gehören Spielern, die es dann nicht mehr gibt. Sie werden entfernt."
+	],
+	"editor.players.orphans.yes": [
+		"Remove them",
+		"Entfernen"
+	],
+	"editor.new.reseed": [
+		"Another one",
+		"Neue Zahl"
+	],
+	"sum.carrying": [
+		"Carried:",
+		"Getragen:"
+	],
+	"sum.capture": [
+		"Capture points:",
+		"Eroberungspunkte:"
+	],
+	"setup.who.open.tip": [
+		"The town stands on the map, but nobody gives orders.",
+		"Die Stadt steht auf der Karte, aber niemand gibt Befehle."
+	],
+	"setup.who.closed.tip": [
+		"This place stays empty.",
+		"Dieser Platz bleibt leer."
+	]
+}

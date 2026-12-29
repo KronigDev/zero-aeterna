@@ -1,0 +1,15 @@
+[package]
+name = "data"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Loads the game data: units, buildings, technologies and civilisations"
+
+[dependencies]
+postcard = { version = "1", default-features = false, features = ["use-std"] }
+roxmltree = "0.21.3"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = { version = "1.0.157", features = ["arbitrary_precision"] }
+
+[dev-dependencies]
+rayon = "1.12.0"
