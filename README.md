@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/niklask52t/zero-aeterna/releases/latest">Download for Windows</a> ·
+  <a href="https://github.com/KronigDev/zero-aeterna/releases/latest">Download for Windows</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="docs/licences.md">Licences</a>
 </p>
@@ -39,7 +39,7 @@ What works differently on purpose, because it is more comfortable, stands in
 
 ## Play
 
-1. Download `Zero.Aeterna.1.0.0.Setup.exe` from the [latest release](https://github.com/niklask52t/zero-aeterna/releases/latest).
+1. Download `Zero.Aeterna.1.0.0.Setup.exe` from the [latest release](https://github.com/KronigDev/zero-aeterna/releases/latest).
 2. Start it. Windows warns about unknown programs, because the installer is not signed: *More info* → *Run anyway*.
 3. Choose *Learn to play* → *Tutorial* in the menu, or start a match right away.
 
@@ -55,7 +55,7 @@ You need [Git LFS](https://git-lfs.com), [Rust](https://rustup.rs) 1.100 and [Go
 
 ```sh
 git lfs install
-git clone https://github.com/niklask52t/zero-aeterna.git
+git clone https://github.com/KronigDev/zero-aeterna.git
 cd zero-aeterna/rust && cargo build --release && cd ..
 godot --headless --path game --import      # the first time twice, because Godot 4.8 crashes at the end of the very first import
 godot --path game

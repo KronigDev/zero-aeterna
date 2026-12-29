@@ -31,5 +31,5 @@ First public release: a complete new game that plays like 0 A.D. Release 28.
 
 - Mistakes of the original that are not repeated here, such as bonuses of heroes that never worked and people who get stuck at each other. See [docs/original-fixes.md](docs/original-fixes.md).
 
-[Unreleased]: https://github.com/niklask52t/zero-aeterna/compare/v1.0.0...dev
-[1.0.0]: https://github.com/niklask52t/zero-aeterna/releases/tag/v1.0.0
+[Unreleased]: https://github.com/KronigDev/zero-aeterna/compare/v1.0.0...dev
+[1.0.0]: https://github.com/KronigDev/zero-aeterna/releases/tag/v1.0.0
