@@ -33,11 +33,65 @@ static func reload() -> void:
 	_previews = {}
 
 
-## A map of somebody else, only for a match with them.
+## Larger pictures and more words than this belong to no map.
+const LARGEST_PICTURE := 1 << 20
+const LONGEST_SIDE := 1024
+const LONGEST_WORDS := 4000
+
+
+## A map of somebody else, only for a match with them. Whatever could do harm is left out.
 static func add_guest(map: String, facts: Dictionary, picture: PackedByteArray) -> void:
-	all()[map] = facts
+	if not map.begins_with("own/") or not sounds_right(map):
+		return
+	var sound: Dictionary = _harmless(facts)
+	for part: Array in [["Name", TYPE_STRING], ["Description", TYPE_STRING], ["Kind", TYPE_STRING], ["PlayerData", TYPE_ARRAY], ["Keywords", TYPE_ARRAY]]:
+		if sound.has(part[0]) and typeof(sound[part[0]]) != part[1]:
+			sound.erase(part[0])
+	if (sound.get("PlayerData", []) as Array).size() > MatchSetup.MOST_PLAYERS + 1:
+		return
+	sound.Kind = "scenario" if sound.get("Kind") != "skirmish" else "skirmish"
+	sound.Own = true
+	all()[map] = sound
 	var image := Image.new()
-	_previews[map] = ImageTexture.create_from_image(image) if not picture.is_empty() and image.load_webp_from_buffer(picture) == OK else null
+	var size := _size_of_webp(picture) if picture.size() <= LARGEST_PICTURE else Vector2i.ZERO
+	var fits := size.x in range(1, LONGEST_SIDE + 1) and size.y in range(1, LONGEST_SIDE + 1)
+	_previews[map] = ImageTexture.create_from_image(image) if fits and image.load_webp_from_buffer(picture) == OK else null
+
+
+## Whether this can be the name of a map: some folders and a file inside the folder of the maps.
+static func sounds_right(map: String) -> bool:
+	var parts := map.split("/")
+	return map.length() <= 120 and parts.size() in range(2, 5) and Array(parts).all(func(p: String) -> bool: return p != "" and not p.begins_with(".") and p.is_valid_filename())
+
+
+## Texts without signs that would change their look, in lists and tables that are not deeper than those of a map.
+static func _harmless(what: Variant, depth := 0) -> Variant:
+	if what is String:
+		return what.replace("[", "(").replace("]", ")").left(LONGEST_WORDS)
+	if what is Array:
+		return what.slice(0, 1000).map(func(w: Variant) -> Variant: return _harmless(w, depth + 1)) if depth < 6 else []
+	if what is Dictionary:
+		var made := {}
+		for name: Variant in what if depth < 6 else {}:
+			if name is String and made.size() < 1000:
+				made[name] = _harmless(what[name], depth + 1)
+		return made
+	return what if what is int or what is float or what is bool else null
+
+
+## Width and height as the head of the picture tells them, before any room is made for it.
+static func _size_of_webp(picture: PackedByteArray) -> Vector2i:
+	if picture.size() < 30 or picture.slice(0, 4).get_string_from_ascii() != "RIFF" or picture.slice(8, 12).get_string_from_ascii() != "WEBP":
+		return Vector2i.ZERO
+	match picture.slice(12, 16).get_string_from_ascii():
+		"VP8 ":
+			return Vector2i(picture.decode_u16(26) & 0x3FFF, picture.decode_u16(28) & 0x3FFF)
+		"VP8L":
+			var both := picture.decode_u32(21)
+			return Vector2i((both & 0x3FFF) + 1, (both >> 14 & 0x3FFF) + 1)
+		"VP8X":
+			return Vector2i((picture.decode_u32(24) & 0xFFFFFF) + 1, (picture.decode_u32(26) >> 8) + 1)
+	return Vector2i.ZERO
 
 
 static func _add_own() -> void:
@@ -64,9 +118,10 @@ static func path_of(map: String) -> String:
 	return ProjectSettings.globalize_path(OWN).path_join(map.trim_prefix("own/")) if map.begins_with("own/") else Civs.folder().path_join("maps").path_join(map)
 
 
-## Text for the player: colours of the original are written as [color="red"].
+## Text for the player: colours of the original are written as [color="red"]. In maps from the editor nothing is coloured.
 static func about(map: String) -> String:
-	return Texts.of(facts(map).get("Description", "")).replace("[color=\"", "[color=").replace("\"]", "]")
+	var words := Texts.of(str(facts(map).get("Description", "")))
+	return Describe.safe(words) if facts(map).get("Own", false) else words.replace("[color=\"", "[color=").replace("\"]", "]")
 
 
 static func fits(map: String, filter: String) -> bool:

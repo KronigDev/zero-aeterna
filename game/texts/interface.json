@@ -6566,5 +6566,1237 @@
 	"setup.who.closed.tip": [
 		"This place stays empty.",
 		"Dieser Platz bleibt leer."
+	],
+	"menu.lobby": [
+		"Game lobby",
+		"Lobby"
+	],
+	"lobby.title": [
+		"Game lobby",
+		"Lobby"
+	],
+	"lobby.way.login": [
+		"Log in",
+		"Anmelden"
+	],
+	"lobby.way.register": [
+		"New account",
+		"Neues Konto"
+	],
+	"lobby.way.recover": [
+		"Password forgotten",
+		"Passwort vergessen"
+	],
+	"lobby.go.login": [
+		"Log in",
+		"Anmelden"
+	],
+	"lobby.go.register": [
+		"Create account",
+		"Konto anlegen"
+	],
+	"lobby.go.recover": [
+		"Set new password",
+		"Neues Passwort setzen"
+	],
+	"lobby.field.name": [
+		"Name",
+		"Name"
+	],
+	"lobby.field.code": [
+		"Recovery code",
+		"Wiederherstellungscode"
+	],
+	"lobby.field.password": [
+		"Password",
+		"Passwort"
+	],
+	"lobby.field.old_password": [
+		"Present password",
+		"Bisheriges Passwort"
+	],
+	"lobby.field.new_password": [
+		"New password",
+		"Neues Passwort"
+	],
+	"lobby.field.again": [
+		"Once more",
+		"Noch einmal"
+	],
+	"lobby.remember": [
+		"Stay logged in",
+		"Angemeldet bleiben"
+	],
+	"lobby.remember.tip": [
+		"Your password is not stored on this computer, only a key that the server accepts. It ends when you log out in the account settings.",
+		"Dein Passwort wird auf diesem Computer nicht gespeichert, nur ein Schlüssel, den der Server annimmt. Er gilt nicht mehr, sobald du dich in den Kontoeinstellungen abmeldest."
+	],
+	"lobby.accept": [
+		"I have read the terms of service, the rules and the privacy policy and accept them.",
+		"Ich habe Nutzungsbedingungen, Regeln und Datenschutzerklärung gelesen und stimme zu."
+	],
+	"lobby.papers": [
+		"Terms, rules and privacy",
+		"Bedingungen, Regeln und Datenschutz"
+	],
+	"lobby.paper.service": [
+		"Terms of service",
+		"Nutzungsbedingungen"
+	],
+	"lobby.paper.rules": [
+		"Rules",
+		"Regeln"
+	],
+	"lobby.paper.privacy": [
+		"Privacy policy",
+		"Datenschutz"
+	],
+	"lobby.terms.new": [
+		"The terms have changed. Please read them and decide.",
+		"Die Bedingungen haben sich geändert. Bitte lies sie und entscheide dich."
+	],
+	"lobby.terms.accept": [
+		"I accept",
+		"Ich stimme zu"
+	],
+	"lobby.terms.refuse": [
+		"I do not accept",
+		"Ich stimme nicht zu"
+	],
+	"lobby.code": [
+		"Your recovery code",
+		"Dein Wiederherstellungscode"
+	],
+	"lobby.code.tip": [
+		"The code that was shown when you made the account.",
+		"Der Code, der beim Anlegen des Kontos angezeigt wurde."
+	],
+	"lobby.code.about": [
+		"Write this code down and keep it safe. It is the only way back into the account %s if you forget the password: the server knows no e-mail address of you.",
+		"Schreib dir diesen Code auf und bewahre ihn gut auf. Nur damit kommst du wieder in das Konto %s, wenn du das Passwort vergisst: Der Server kennt keine E-Mail-Adresse von dir."
+	],
+	"lobby.code.copy": [
+		"Copy",
+		"Kopieren"
+	],
+	"lobby.code.copied": [
+		"Copied.",
+		"Kopiert."
+	],
+	"lobby.code.done": [
+		"I have kept it",
+		"Ich habe ihn notiert"
+	],
+	"lobby.server": [
+		"Address of the server",
+		"Adresse des Servers"
+	],
+	"lobby.server.change": [
+		"Server",
+		"Server"
+	],
+	"lobby.server.tip": [
+		"Use the lobby of another server.",
+		"Die Lobby eines anderen Servers benutzen."
+	],
+	"lobby.server.now": [
+		"Server: %s",
+		"Server: %s"
+	],
+	"lobby.server.about": [
+		"Name or address, with the port behind a colon if it is not the usual one. Empty for the server of this version.",
+		"Name oder Adresse, dahinter mit Doppelpunkt der Port, falls es nicht der übliche ist. Leer für den Server dieser Version."
+	],
+	"lobby.no_server": [
+		"No server is chosen yet. Enter the address of one.",
+		"Es ist noch kein Server eingestellt. Gib die Adresse eines Servers ein."
+	],
+	"lobby.logging_in": [
+		"Connecting …",
+		"Verbinde …"
+	],
+	"lobby.trust.title": [
+		"Do you trust this server?",
+		"Vertraust du diesem Server?"
+	],
+	"lobby.trust": [
+		"You are connecting to %s for the first time. This server vouches for itself, so nobody else confirms who it is. If you know its fingerprint, compare it:\n%s\nThe game remembers it and warns you if it ever changes.",
+		"Du verbindest dich zum ersten Mal mit %s. Dieser Server bürgt nur für sich selbst, niemand sonst bestätigt, wer er ist. Falls du seinen Fingerabdruck kennst, vergleiche ihn:\n%s\nDas Spiel merkt ihn sich und warnt dich, falls er sich je ändert."
+	],
+	"lobby.trust.other": [
+		"Careful: %s shows another fingerprint than before. Perhaps the server was set up again, but perhaps somebody pretends to be this server. Only go on if the operator has told you about it.\n%s",
+		"Vorsicht: %s zeigt einen anderen Fingerabdruck als bisher. Vielleicht wurde der Server neu eingerichtet, vielleicht gibt sich aber auch jemand als dieser Server aus. Mach nur weiter, wenn der Betreiber dir Bescheid gesagt hat.\n%s"
+	],
+	"lobby.trust.yes": [
+		"Trust it",
+		"Vertrauen"
+	],
+	"lobby.no.nonsense": [
+		"The server did not understand that.",
+		"Das hat der Server nicht verstanden."
+	],
+	"lobby.no.login": [
+		"Log in first.",
+		"Melde dich erst an."
+	],
+	"lobby.no.busy": [
+		"The server is busy. Try again in a moment.",
+		"Der Server ist gerade ausgelastet. Versuch es gleich noch einmal."
+	],
+	"lobby.no.closed": [
+		"No new accounts are made on this server at the moment.",
+		"Auf diesem Server werden gerade keine neuen Konten angelegt."
+	],
+	"lobby.no.name": [
+		"A name has 3 to 20 characters: letters without accents, digits, dots, underscores and hyphens, and at least one letter.",
+		"Ein Name hat 3 bis 20 Zeichen: Buchstaben ohne Umlaute, Ziffern, Punkte, Unterstriche und Bindestriche, darunter mindestens ein Buchstabe."
+	],
+	"lobby.no.taken": [
+		"This name is taken.",
+		"Dieser Name ist vergeben."
+	],
+	"lobby.no.weak": [
+		"The password needs at least 8 characters and must not be your name.",
+		"Das Passwort braucht mindestens 8 Zeichen und darf nicht dein Name sein."
+	],
+	"lobby.no.different": [
+		"The passwords are not the same.",
+		"Die Passwörter sind nicht gleich."
+	],
+	"lobby.no.terms": [
+		"The terms have changed in the meantime. Read them again.",
+		"Die Bedingungen haben sich inzwischen geändert. Lies sie noch einmal."
+	],
+	"lobby.no.banned": [
+		"This account is banned.",
+		"Dieses Konto ist gesperrt."
+	],
+	"lobby.no.too_many_accounts": [
+		"Too many accounts were made from your address. Try again later.",
+		"Von deiner Adresse wurden zu viele Konten angelegt. Versuch es später noch einmal."
+	],
+	"lobby.no.too_many_logins": [
+		"Too many attempts. Wait a few minutes.",
+		"Zu viele Versuche. Warte ein paar Minuten."
+	],
+	"lobby.no.wrong": [
+		"Name or password is wrong.",
+		"Name oder Passwort ist falsch."
+	],
+	"lobby.no.token": [
+		"You were logged out. Log in again.",
+		"Du wurdest abgemeldet. Melde dich neu an."
+	],
+	"lobby.no.code": [
+		"Name or recovery code is wrong.",
+		"Name oder Wiederherstellungscode ist falsch."
+	],
+	"lobby.no.empty": [
+		"There is nothing to send.",
+		"Da steht nichts zum Senden."
+	],
+	"lobby.no.muted": [
+		"You are muted and cannot write.",
+		"Du bist stummgeschaltet und kannst nicht schreiben."
+	],
+	"lobby.no.fast": [
+		"Not so fast. Wait a moment.",
+		"Nicht so schnell. Warte einen Moment."
+	],
+	"lobby.no.words": [
+		"That contains words that are not wanted here.",
+		"Darin stehen Wörter, die hier nicht erwünscht sind."
+	],
+	"lobby.no.self": [
+		"That does not work with yourself.",
+		"Das geht nicht mit dir selbst."
+	],
+	"lobby.no.unknown": [
+		"Nobody has this name.",
+		"Niemand hat diesen Namen."
+	],
+	"lobby.no.offline": [
+		"That person is not here at the moment.",
+		"Diese Person ist gerade nicht da."
+	],
+	"lobby.no.role": [
+		"You are not allowed to do that.",
+		"Das darfst du nicht."
+	],
+	"lobby.no.no_match": [
+		"This match does not exist any more.",
+		"Diese Partie gibt es nicht mehr."
+	],
+	"lobby.no.host_away": [
+		"The host of the match has lost the connection to the lobby. Try again in a moment.",
+		"Wer die Partie eröffnet hat, ist gerade nicht mit der Lobby verbunden. Versuch es gleich noch einmal."
+	],
+	"lobby.no.late": [
+		"That is too late.",
+		"Dafür ist es zu spät."
+	],
+	"lobby.no.too_many": [
+		"That is too many at once.",
+		"Das sind zu viele auf einmal."
+	],
+	"lobby.no.not_punished": [
+		"This person is neither muted nor banned.",
+		"Diese Person ist weder stummgeschaltet noch gesperrt."
+	],
+	"lobby.no.broken": [
+		"Something went wrong on the server.",
+		"Auf dem Server ist etwas schiefgegangen."
+	],
+	"lobby.no.gone": [
+		"The connection was gone too soon.",
+		"Die Verbindung war zu früh weg."
+	],
+	"lobby.out.no_server": [
+		"No server is chosen yet. Enter the address of one.",
+		"Es ist noch kein Server eingestellt. Gib die Adresse eines Servers ein."
+	],
+	"lobby.out.nobody": [
+		"The server cannot be reached.",
+		"Der Server ist nicht erreichbar."
+	],
+	"lobby.out.lost": [
+		"The connection to the server was lost.",
+		"Die Verbindung zum Server ist abgebrochen."
+	],
+	"lobby.out.distrusted": [
+		"You are not connected, because you do not trust this server.",
+		"Du bist nicht verbunden, weil du diesem Server nicht vertraust."
+	],
+	"lobby.out.elsewhere": [
+		"You have logged in somewhere else.",
+		"Du hast dich woanders angemeldet."
+	],
+	"lobby.out.logout": [
+		"You have logged out.",
+		"Du hast dich abgemeldet."
+	],
+	"lobby.out.deleted": [
+		"The account was deleted.",
+		"Das Konto wurde gelöscht."
+	],
+	"lobby.out.kicked": [
+		"A moderator has sent you out of the lobby.",
+		"Ein Moderator hat dich aus der Lobby geworfen."
+	],
+	"lobby.out.banned": [
+		"This account is banned for good.",
+		"Dieses Konto ist dauerhaft gesperrt."
+	],
+	"lobby.out.banned_until": [
+		"This account is banned until %s.",
+		"Dieses Konto ist bis %s gesperrt."
+	],
+	"lobby.out.flood": [
+		"Too many messages at once.",
+		"Zu viele Nachrichten auf einmal."
+	],
+	"lobby.out.idle": [
+		"The server has not heard from you for too long.",
+		"Der Server hat zu lange nichts von dir gehört."
+	],
+	"lobby.out.protocol": [
+		"The server needs another version of the game.",
+		"Der Server braucht eine andere Version des Spiels."
+	],
+	"lobby.out.restart": [
+		"The server is being restarted. Try again in a moment.",
+		"Der Server startet gerade neu. Versuch es gleich noch einmal."
+	],
+	"lobby.reason": [
+		"Reason: %s",
+		"Grund: %s"
+	],
+	"lobby.reason.words": [
+		"unwanted words",
+		"unerwünschte Wörter"
+	],
+	"lobby.close": [
+		"Close",
+		"Schließen"
+	],
+	"lobby.leave": [
+		"Leave the lobby",
+		"Lobby verlassen"
+	],
+	"lobby.account": [
+		"Account",
+		"Konto"
+	],
+	"lobby.board": [
+		"Leaderboard",
+		"Rangliste"
+	],
+	"lobby.profile": [
+		"Profiles",
+		"Profile"
+	],
+	"lobby.moderation": [
+		"Moderation",
+		"Moderation"
+	],
+	"lobby.search": [
+		"Search people …",
+		"Leute suchen …"
+	],
+	"lobby.name": [
+		"Name",
+		"Name"
+	],
+	"lobby.rating": [
+		"Rating",
+		"Wertung"
+	],
+	"lobby.rank": [
+		"Rank",
+		"Rang"
+	],
+	"lobby.highest": [
+		"Highest rating",
+		"Höchste Wertung"
+	],
+	"lobby.played": [
+		"Rated matches",
+		"Gewertete Partien"
+	],
+	"lobby.wins": [
+		"Won",
+		"Gewonnen"
+	],
+	"lobby.losses": [
+		"Lost",
+		"Verloren"
+	],
+	"lobby.ratio": [
+		"Share of wins",
+		"Siegquote"
+	],
+	"lobby.since": [
+		"Here since",
+		"Dabei seit"
+	],
+	"lobby.seen": [
+		"Last seen",
+		"Zuletzt da"
+	],
+	"lobby.won": [
+		"Won",
+		"Gewonnen"
+	],
+	"lobby.lost": [
+		"Lost",
+		"Verloren"
+	],
+	"lobby.against": [
+		"against %s, %s, %s",
+		"gegen %s, %s, %s"
+	],
+	"lobby.deleted_person": [
+		"somebody who has left",
+		"jemand, der nicht mehr dabei ist"
+	],
+	"lobby.profile.whose": [
+		"Name of a player",
+		"Name eines Spielers"
+	],
+	"lobby.profile.look": [
+		"Look up",
+		"Nachschlagen"
+	],
+	"lobby.profile.matches": [
+		"Latest rated matches",
+		"Letzte gewertete Partien"
+	],
+	"lobby.profile.none": [
+		"No rated matches yet.",
+		"Noch keine gewerteten Partien."
+	],
+	"lobby.board.again": [
+		"Refresh",
+		"Aktualisieren"
+	],
+	"lobby.board.none": [
+		"Nobody has played a rated match yet.",
+		"Noch niemand hat eine gewertete Partie gespielt."
+	],
+	"lobby.role.0": [
+		"Player",
+		"Spieler"
+	],
+	"lobby.role.1": [
+		"Moderator",
+		"Moderator"
+	],
+	"lobby.role.2": [
+		"Administrator",
+		"Administrator"
+	],
+	"lobby.role.muted": [
+		"Muted",
+		"Stummgeschaltet"
+	],
+	"lobby.state.online": [
+		"In the lobby",
+		"In der Lobby"
+	],
+	"lobby.state.away": [
+		"Away",
+		"Abwesend"
+	],
+	"lobby.state.playing": [
+		"Playing",
+		"Spielt gerade"
+	],
+	"lobby.state.offline": [
+		"Not here",
+		"Nicht da"
+	],
+	"lobby.choose_person": [
+		"Choose somebody to see more.",
+		"Wähle jemanden aus, um mehr zu sehen."
+	],
+	"lobby.menu.profile": [
+		"Show profile",
+		"Profil ansehen"
+	],
+	"lobby.menu.whisper": [
+		"Private message",
+		"Private Nachricht"
+	],
+	"lobby.menu.invite": [
+		"Invite to your match",
+		"In deine Partie einladen"
+	],
+	"lobby.menu.buddy": [
+		"Add as buddy",
+		"Als Freund merken"
+	],
+	"lobby.menu.no_buddy": [
+		"Remove buddy",
+		"Freund entfernen"
+	],
+	"lobby.menu.ignore": [
+		"Ignore",
+		"Ignorieren"
+	],
+	"lobby.menu.no_ignore": [
+		"Stop ignoring",
+		"Nicht mehr ignorieren"
+	],
+	"lobby.menu.complain": [
+		"Report to the moderators",
+		"Den Moderatoren melden"
+	],
+	"lobby.menu.more": [
+		"More",
+		"Mehr"
+	],
+	"lobby.menu.moderation": [
+		"Moderation",
+		"Moderation"
+	],
+	"lobby.menu.mute": [
+		"Mute",
+		"Stummschalten"
+	],
+	"lobby.menu.unmute": [
+		"Unmute",
+		"Wieder schreiben lassen"
+	],
+	"lobby.menu.kick": [
+		"Kick",
+		"Rauswerfen"
+	],
+	"lobby.menu.ban": [
+		"Ban",
+		"Sperren"
+	],
+	"lobby.menu.unban": [
+		"Lift the ban",
+		"Entsperren"
+	],
+	"lobby.menu.promote": [
+		"Make moderator",
+		"Zum Moderator machen"
+	],
+	"lobby.menu.demote": [
+		"Take away moderator role",
+		"Moderatorrechte entziehen"
+	],
+	"lobby.complain.about": [
+		"What has %s done? Only the moderators read this.",
+		"Was hat %s gemacht? Das lesen nur die Moderatoren."
+	],
+	"lobby.done.complain": [
+		"The moderators know about %s now.",
+		"Die Moderatoren wissen jetzt über %s Bescheid."
+	],
+	"lobby.done.invite": [
+		"%s is invited.",
+		"%s ist eingeladen."
+	],
+	"lobby.done.unban": [
+		"%s may come back.",
+		"%s darf wiederkommen."
+	],
+	"lobby.punish.time": [
+		"How long",
+		"Wie lange"
+	],
+	"lobby.punish.why": [
+		"Reason",
+		"Grund"
+	],
+	"lobby.punish.address": [
+		"Also keep out the address",
+		"Auch die Adresse aussperren"
+	],
+	"lobby.punish.address.tip": [
+		"Nobody can log in or make an account from there until the ban ends. This may also affect other people in the same house.",
+		"Von dort kann sich bis zum Ende der Sperre niemand anmelden oder ein Konto anlegen. Das trifft eventuell auch andere Leute im selben Haus."
+	],
+	"lobby.time.10": [
+		"10 minutes",
+		"10 Minuten"
+	],
+	"lobby.time.60": [
+		"1 hour",
+		"1 Stunde"
+	],
+	"lobby.time.1440": [
+		"1 day",
+		"1 Tag"
+	],
+	"lobby.time.10080": [
+		"1 week",
+		"1 Woche"
+	],
+	"lobby.time.43200": [
+		"30 days",
+		"30 Tage"
+	],
+	"lobby.time.0": [
+		"For good",
+		"Für immer"
+	],
+	"lobby.filter.kind": [
+		"Any type",
+		"Jede Art"
+	],
+	"lobby.filter.size": [
+		"Any size",
+		"Jede Größe"
+	],
+	"lobby.filter.players": [
+		"Any number of players",
+		"Jede Spielerzahl"
+	],
+	"lobby.filter.players_n": [
+		"%d players",
+		"%d Spieler"
+	],
+	"lobby.filter.rating": [
+		"Any rating",
+		"Jede Wertung"
+	],
+	"lobby.filter.over": [
+		"from %d",
+		"ab %d"
+	],
+	"lobby.filter.open": [
+		"Only open ones",
+		"Nur offene"
+	],
+	"lobby.match": [
+		"Match",
+		"Partie"
+	],
+	"lobby.players": [
+		"Players",
+		"Spieler"
+	],
+	"lobby.average": [
+		"Rating",
+		"Wertung"
+	],
+	"lobby.match.open": [
+		"You can join this match.",
+		"Dieser Partie kannst du beitreten."
+	],
+	"lobby.match.waiting": [
+		"The match is running, but somebody is missing.",
+		"Die Partie läuft, aber es fehlt jemand."
+	],
+	"lobby.match.running": [
+		"The match is running.",
+		"Die Partie läuft."
+	],
+	"lobby.match.strange": [
+		"This match is played with another version of the game.",
+		"Diese Partie wird mit einer anderen Spielversion gespielt."
+	],
+	"lobby.no_matches": [
+		"No match is open. Open one yourself!",
+		"Gerade ist keine Partie offen. Eröffne doch selbst eine!"
+	],
+	"lobby.no_such_matches": [
+		"No match fits your filters.",
+		"Keine Partie passt zu deinen Filtern."
+	],
+	"lobby.host": [
+		"Host",
+		"Eröffnet von"
+	],
+	"lobby.host.tip": [
+		"Everybody in the lobby sees your match. You do not have to set up anything on your router.",
+		"Alle in der Lobby sehen deine Partie. An deinem Router musst du nichts einstellen."
+	],
+	"lobby.since_when": [
+		"Running since",
+		"Läuft seit"
+	],
+	"lobby.watchers": [
+		"Watching",
+		"Zuschauer"
+	],
+	"lobby.special": [
+		"Special rules",
+		"Besondere Regeln"
+	],
+	"lobby.is_rated": [
+		"This match counts for the rating.",
+		"Diese Partie zählt für die Wertung."
+	],
+	"lobby.is_stored": [
+		"A stored match is continued.",
+		"Eine gespeicherte Partie wird fortgesetzt."
+	],
+	"lobby.strange_version": [
+		"This match needs version %s, you have %s.",
+		"Diese Partie braucht Version %s, du hast %s."
+	],
+	"lobby.place.won": [
+		"won",
+		"gewonnen"
+	],
+	"lobby.place.defeated": [
+		"defeated",
+		"besiegt"
+	],
+	"lobby.place.gone": [
+		"connection lost",
+		"Verbindung verloren"
+	],
+	"lobby.watch": [
+		"Watch",
+		"Zuschauen"
+	],
+	"lobby.watch.ask": [
+		"The match is running already. Do you want to watch?",
+		"Die Partie läuft schon. Möchtest du zuschauen?"
+	],
+	"lobby.rejoin": [
+		"Rejoin",
+		"Zurückkehren"
+	],
+	"lobby.rejoin.ask": [
+		"The match goes on. Do you want to return to it?",
+		"Die Partie geht weiter. Möchtest du zurückkehren?"
+	],
+	"lobby.unlist": [
+		"Take off the list",
+		"Von der Liste nehmen"
+	],
+	"lobby.unlist.ask": [
+		"Why should this match not be on the list? The host will read this.",
+		"Warum soll diese Partie nicht auf der Liste stehen? Wer sie eröffnet hat, bekommt das zu lesen."
+	],
+	"lobby.unlisted": [
+		"A moderator has taken your match off the list. It can be played on, but nobody finds it any more.",
+		"Ein Moderator hat deine Partie von der Liste genommen. Sie läuft weiter, aber niemand findet sie mehr."
+	],
+	"lobby.welcome": [
+		"Welcome! Choose a match to join, or open one yourself.",
+		"Willkommen! Such dir eine Partie zum Mitspielen aus oder eröffne selbst eine."
+	],
+	"lobby.status": [
+		"%d here, %d matches",
+		"%d da, %d Partien"
+	],
+	"lobby.send": [
+		"Send",
+		"Senden"
+	],
+	"lobby.lost_for_now": [
+		"Connection lost, trying again …",
+		"Verbindung verloren, neuer Versuch läuft …"
+	],
+	"lobby.back_again": [
+		"Connected again.",
+		"Wieder verbunden."
+	],
+	"lobby.you_are_muted": [
+		"You are muted.",
+		"Du bist stummgeschaltet."
+	],
+	"lobby.you_are_muted_until": [
+		"You are muted until %s.",
+		"Du bist bis %s stummgeschaltet."
+	],
+	"lobby.not_muted": [
+		"You may write again.",
+		"Du darfst wieder schreiben."
+	],
+	"lobby.announcement": [
+		"Announcement:",
+		"Mitteilung:"
+	],
+	"lobby.whisper.to": [
+		"To %s:",
+		"An %s:"
+	],
+	"lobby.whisper.from": [
+		"From %s:",
+		"Von %s:"
+	],
+	"lobby.came": [
+		"%s has come.",
+		"%s ist gekommen."
+	],
+	"lobby.left": [
+		"%s has left.",
+		"%s ist gegangen."
+	],
+	"lobby.new_subject": [
+		"New subject: %s",
+		"Neues Thema: %s"
+	],
+	"lobby.event.kicked": [
+		"%s was kicked.",
+		"%s wurde rausgeworfen."
+	],
+	"lobby.event.banned": [
+		"%s was banned.",
+		"%s wurde gesperrt."
+	],
+	"lobby.event.unbanned": [
+		"The ban of %s was lifted.",
+		"%s wurde entsperrt."
+	],
+	"lobby.event.muted": [
+		"%s was muted.",
+		"%s wurde stummgeschaltet."
+	],
+	"lobby.event.unmuted": [
+		"%s may write again.",
+		"%s darf wieder schreiben."
+	],
+	"lobby.event.promoted": [
+		"%s has new rights now.",
+		"%s hat jetzt neue Rechte."
+	],
+	"lobby.event.demoted": [
+		"%s has fewer rights now.",
+		"%s hat jetzt weniger Rechte."
+	],
+	"lobby.complaint": [
+		"%s reports %s: %s",
+		"%s meldet %s: %s"
+	],
+	"lobby.rated": [
+		"%s has beaten %s.",
+		"%s hat gegen %s gewonnen."
+	],
+	"lobby.new_rating": [
+		"Your rating is %d now (%s).",
+		"Deine Wertung ist jetzt %d (%s)."
+	],
+	"lobby.counts": [
+		"This match counts for the rating. Whoever leaves before the end loses.",
+		"Diese Partie zählt für die Wertung. Wer vor dem Ende geht, verliert."
+	],
+	"lobby.void.kept_out": [
+		"The rated match does not count, because somebody could not return.",
+		"Die gewertete Partie zählt nicht, weil jemand nicht zurückkehren konnte."
+	],
+	"lobby.void.disagreement": [
+		"The rated match does not count, because both say that they have won.",
+		"Die gewertete Partie zählt nicht, weil beide sich als Sieger melden."
+	],
+	"lobby.void.draw": [
+		"The rated match does not count, because nobody has won.",
+		"Die gewertete Partie zählt nicht, weil niemand gewonnen hat."
+	],
+	"lobby.void.aborted": [
+		"The rated match does not count, because it was not played to the end.",
+		"Die gewertete Partie zählt nicht, weil sie nicht zu Ende gespielt wurde."
+	],
+	"lobby.invited": [
+		"%s invites you to “%s” on %s.",
+		"%s lädt dich zu „%s“ auf %s ein."
+	],
+	"lobby.no_thanks": [
+		"No, thanks",
+		"Nein danke"
+	],
+	"lobby.unknown_command": [
+		"There is no command %s. /help shows all of them.",
+		"Den Befehl %s gibt es nicht. /help zeigt alle."
+	],
+	"lobby.command.away": [
+		"You are away.",
+		"Du bist abwesend."
+	],
+	"lobby.command.back": [
+		"You are here again.",
+		"Du bist wieder da."
+	],
+	"lobby.command.me": [
+		"Tell what you are doing.",
+		"Erzähl, was du gerade tust."
+	],
+	"lobby.command.msg": [
+		"Private message: /msg name text",
+		"Private Nachricht: /msg Name Text"
+	],
+	"lobby.command.invite": [
+		"Invite somebody to your match: /invite name",
+		"Jemanden in deine Partie einladen: /invite Name"
+	],
+	"lobby.command.ignore": [
+		"Ignore somebody or stop doing so: /ignore name",
+		"Jemanden ignorieren oder damit aufhören: /ignore Name"
+	],
+	"lobby.command.clear": [
+		"Empty the chat.",
+		"Den Chat leeren."
+	],
+	"lobby.command.help": [
+		"Show all commands.",
+		"Alle Befehle zeigen."
+	],
+	"lobby.command.mute": [
+		"Mute somebody: /mute name [minutes] [reason]",
+		"Jemanden stummschalten: /mute Name [Minuten] [Grund]"
+	],
+	"lobby.command.unmute": [
+		"Let somebody write again: /unmute name",
+		"Jemanden wieder schreiben lassen: /unmute Name"
+	],
+	"lobby.command.kick": [
+		"Kick somebody: /kick name [reason]",
+		"Jemanden rauswerfen: /kick Name [Grund]"
+	],
+	"lobby.command.ban": [
+		"Ban somebody: /ban name [minutes] [reason]",
+		"Jemanden sperren: /ban Name [Minuten] [Grund]"
+	],
+	"lobby.command.unban": [
+		"Lift a ban: /unban name",
+		"Eine Sperre aufheben: /unban Name"
+	],
+	"lobby.account.name": [
+		"Logged in as %s",
+		"Angemeldet als %s"
+	],
+	"lobby.account.change": [
+		"Change password",
+		"Passwort ändern"
+	],
+	"lobby.account.changed": [
+		"The password is changed. Other computers were logged out.",
+		"Das Passwort ist geändert. Andere Computer wurden abgemeldet."
+	],
+	"lobby.account.code": [
+		"New recovery code",
+		"Neuer Wiederherstellungscode"
+	],
+	"lobby.account.code.tip": [
+		"The old code does not work any more afterwards.",
+		"Der alte Code funktioniert danach nicht mehr."
+	],
+	"lobby.account.code.ask": [
+		"Enter your password.",
+		"Gib dein Passwort ein."
+	],
+	"lobby.account.papers": [
+		"Terms, rules and privacy",
+		"Bedingungen, Regeln und Datenschutz"
+	],
+	"lobby.account.papers.tip": [
+		"What you have agreed to.",
+		"Dem hast du zugestimmt."
+	],
+	"lobby.account.data": [
+		"Get my data",
+		"Meine Daten holen"
+	],
+	"lobby.account.data.tip": [
+		"Everything that the server has stored about you, as a file in your documents.",
+		"Alles, was der Server über dich gespeichert hat, als Datei in deinen Dokumenten."
+	],
+	"lobby.account.data.saved": [
+		"Stored as %s",
+		"Gespeichert als %s"
+	],
+	"lobby.account.data.failed": [
+		"%s cannot be written.",
+		"%s kann nicht geschrieben werden."
+	],
+	"lobby.account.logout": [
+		"Log out",
+		"Abmelden"
+	],
+	"lobby.account.logout.tip": [
+		"This computer forgets the login.",
+		"Dieser Computer vergisst die Anmeldung."
+	],
+	"lobby.account.delete": [
+		"Delete account",
+		"Konto löschen"
+	],
+	"lobby.account.delete.tip": [
+		"Your name, rating and buddies are gone for good.",
+		"Name, Wertung und Freunde sind dann endgültig weg."
+	],
+	"lobby.account.delete.ask": [
+		"This cannot be undone. Enter your password to delete the account.",
+		"Das lässt sich nicht rückgängig machen. Gib dein Passwort ein, um das Konto zu löschen."
+	],
+	"lobby.moderation.lobby": [
+		"Lobby",
+		"Lobby"
+	],
+	"lobby.moderation.subject": [
+		"Subject, shown to everybody on the right",
+		"Thema, das alle rechts sehen"
+	],
+	"lobby.moderation.subject.send": [
+		"Set",
+		"Setzen"
+	],
+	"lobby.moderation.announce": [
+		"Announcement to everybody, also during matches",
+		"Mitteilung an alle, auch während einer Partie"
+	],
+	"lobby.moderation.announce.send": [
+		"Send",
+		"Senden"
+	],
+	"lobby.moderation.muted": [
+		"Muted",
+		"Stummgeschaltet"
+	],
+	"lobby.moderation.banned": [
+		"Banned",
+		"Gesperrt"
+	],
+	"lobby.moderation.log": [
+		"Log",
+		"Protokoll"
+	],
+	"lobby.until": [
+		"until %s",
+		"bis %s"
+	],
+	"lobby.for_good": [
+		"for good",
+		"für immer"
+	],
+	"lobby.by": [
+		"by %s",
+		"von %s"
+	],
+	"lobby.the_server": [
+		"the server",
+		"dem Server"
+	],
+	"lobby.nobody": [
+		"Nobody",
+		"Niemand"
+	],
+	"lobby.log.complaint": [
+		"reports",
+		"meldet"
+	],
+	"lobby.log.mute": [
+		"has muted",
+		"hat stummgeschaltet:"
+	],
+	"lobby.log.unmute": [
+		"has unmuted",
+		"lässt wieder schreiben:"
+	],
+	"lobby.log.kick": [
+		"has kicked",
+		"hat rausgeworfen:"
+	],
+	"lobby.log.ban": [
+		"has banned",
+		"hat gesperrt:"
+	],
+	"lobby.log.unban": [
+		"has lifted the ban of",
+		"hat entsperrt:"
+	],
+	"lobby.log.remove": [
+		"has removed a line of",
+		"hat eine Zeile entfernt von"
+	],
+	"lobby.log.unlist": [
+		"has taken off the list a match of",
+		"hat von der Liste genommen: Partie von"
+	],
+	"lobby.log.subject": [
+		"has set the subject",
+		"hat das Thema gesetzt:"
+	],
+	"lobby.log.announce": [
+		"has announced",
+		"hat mitgeteilt:"
+	],
+	"lobby.log.role": [
+		"has changed the role of",
+		"hat die Rolle geändert von"
+	],
+	"lobby.log.delete": [
+		"has deleted",
+		"hat gelöscht:"
+	],
+	"lobby.log.password": [
+		"has set a new password for",
+		"hat ein neues Passwort gesetzt für"
+	],
+	"net.problem.lobby_only": [
+		"This match can only be joined through the lobby.",
+		"Dieser Partie kann man nur über die Lobby beitreten."
+	],
+	"options.buddies": [
+		"Only buddies",
+		"Nur Freunde"
+	],
+	"options.lobby_history": [
+		"Lobby: earlier messages",
+		"Lobby: frühere Nachrichten"
+	],
+	"options.lobby_history.tip": [
+		"How many messages from before you came are shown.",
+		"So viele Nachrichten aus der Zeit vor deiner Ankunft werden gezeigt."
+	],
+	"options.lobby_rating": [
+		"Lobby: average rating of matches",
+		"Lobby: mittlere Wertung der Partien"
+	],
+	"options.lobby_rating.tip": [
+		"A column with the average rating of the players in the list of matches.",
+		"Eine Spalte mit der mittleren Wertung der Spieler in der Liste der Partien."
+	],
+	"options.lobby_joins": [
+		"Lobby: show who comes and goes",
+		"Lobby: Kommen und Gehen zeigen"
+	],
+	"options.lobby_joins.tip": [
+		"A line in the chat for everybody. Buddies are always shown.",
+		"Eine Zeile im Chat für alle. Freunde werden immer gezeigt."
+	],
+	"options.lobby_buddy_notice": [
+		"Lobby: tell when buddies come",
+		"Lobby: melden, wenn Freunde kommen"
+	],
+	"options.lobby_buddy_notice.tip": [
+		"A small message at the edge of the screen, also during a match.",
+		"Eine kleine Meldung am Bildschirmrand, auch während einer Partie."
+	],
+	"options.lobby_auto_away": [
+		"Lobby: away by itself",
+		"Lobby: von selbst abwesend"
+	],
+	"options.lobby_auto_away.tip": [
+		"After this time without any input the others see that you are away.",
+		"Nach dieser Zeit ohne Eingabe sehen die anderen, dass du abwesend bist."
+	],
+	"replays.any_rating": [
+		"Rated and unrated",
+		"Gewertet und ungewertet"
+	],
+	"replays.rated": [
+		"Rated",
+		"Gewertet"
+	],
+	"replays.unrated": [
+		"Unrated",
+		"Ungewertet"
+	],
+	"rules.rated": [
+		"Rated match",
+		"Gewertete Partie"
+	],
+	"rules.rated.tip": [
+		"The result changes the rating of both players in the lobby. Only possible for two people who are not allied. Teams are locked and cheats are off.",
+		"Das Ergebnis ändert die Wertung beider Spieler in der Lobby. Das geht nur zu zweit und ohne Bündnis. Die Teams stehen fest und Cheats sind aus."
+	],
+	"keys.lobby": [
+		"Game lobby",
+		"Lobby"
+	],
+	"keys.lobby.tip": [
+		"Show or hide the lobby.",
+		"Die Lobby zeigen oder ausblenden."
+	],
+	"lobby.menu.remove": [
+		"Remove this line",
+		"Diese Zeile löschen"
+	],
+	"net.problem.flood": [
+		"Your computer has sent far too much at once.",
+		"Dein Computer hat viel zu viel auf einmal geschickt."
+	],
+	"net.problem.often": [
+		"You have come and gone too often. Try again in a minute.",
+		"Du bist zu oft gekommen und gegangen. Versuch es in einer Minute noch einmal."
+	],
+	"net.problem.nonsense": [
+		"What the host has sent makes no sense.",
+		"Was der Gastgeber geschickt hat, ergibt keinen Sinn."
+	],
+	"net.was_flooding": [
+		"%s has sent far too much at once and had to go.",
+		"%s hat viel zu viel auf einmal geschickt und musste gehen."
+	],
+	"load.stopped": [
+		"Something went wrong while the match was calculated, so it could not go on. The last automatic copy is under “Load”.",
+		"Beim Berechnen der Partie ist etwas schiefgegangen, sie konnte nicht weiterlaufen. Der letzte automatische Spielstand liegt unter „Laden“."
+	],
+	"lobby.void.disputed": [
+		"The rated match does not count: the two games did not agree about what happened in it.",
+		"Die gewertete Partie zählt nicht: Die beiden Spiele waren sich nicht einig, was darin passiert ist."
+	],
+	"lobby.out.nonsense": [
+		"The answer of this server makes no sense. Perhaps it is not a lobby server of Zero Aeterna, or it is much older or newer than the game.",
+		"Die Antwort dieses Servers ergibt keinen Sinn. Vielleicht ist es kein Lobby-Server von Zero Aeterna, oder er ist viel älter oder neuer als das Spiel."
+	],
+	"lobby.no.same_house": [
+		"This match does not count for the rating, because both of you play from the same connection.",
+		"Diese Partie zählt nicht für die Wertung, weil ihr beide über denselben Anschluss spielt."
+	],
+	"lobby.no.often_rated": [
+		"This match does not count for the rating, because the two of you have already played enough rated matches against each other today.",
+		"Diese Partie zählt nicht für die Wertung, weil ihr beide heute schon genug Wertungspartien gegeneinander gespielt habt."
+	],
+	"lobby.void.short": [
+		"The match was over too soon to count for the rating.",
+		"Die Partie war zu schnell vorbei, um für die Wertung zu zählen."
+	],
+	"net.problem.no_way": [
+		"The two computers have not found a way to each other, neither directly nor through the server of the lobby. Perhaps a firewall does not let the game through.",
+		"Die beiden Rechner haben keinen Weg zueinander gefunden, weder direkt noch über den Server der Lobby. Vielleicht lässt eine Firewall das Spiel nicht durch."
+	],
+	"lobby.no.no_udp": [
+		"The server does not hear your game over UDP, so others may not be able to join. Either a firewall on your side blocks it, or the operator of the server has not opened the UDP port.",
+		"Der Server hört dein Spiel nicht über UDP, deshalb können andere vielleicht nicht beitreten. Entweder blockiert das eine Firewall bei dir, oder beim Server ist der UDP-Port nicht freigegeben."
 	]
 }

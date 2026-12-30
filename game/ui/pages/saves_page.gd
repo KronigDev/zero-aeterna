@@ -118,11 +118,11 @@ func _mark(at: int) -> void:
 	var head := _heads[at]
 	if _saving:
 		_name.text = Saves.title_of(head)
-	var text := "[font_size=21]%s[/font_size]\n%s\n%s\n\n" % [Describe._tint(Texts.of(head.title), Look.GOLD), Describe.faint(_kind_of(head.map)), Texts.of("summary.time") % Texts.clock(head.seconds)]
+	var text := "[font_size=21]%s[/font_size]\n%s\n%s\n\n" % [Describe._tint(Describe.safe(Texts.of(head.title)), Look.GOLD), Describe.faint(_kind_of(head.map)), Texts.of("summary.time") % Texts.clock(head.seconds)]
 	for number in range(1, head.players.size()):
 		var player: Dictionary = head.players[number]
 		var colour := Color(player.colour)
-		text += "[color=#%s]■[/color] %s%s  %s\n" % [(colour.lightened(0.3) if colour.get_luminance() < 0.2 else colour).to_html(false), "[b]%s[/b]" % Texts.of(player.name) if number == int(head.viewer) else Texts.of(player.name), " ✝" if player.state == "defeated" else "", Describe.faint(Civs.name_of(player.civ))]
+		text += "[color=#%s]■[/color] %s%s  %s\n" % [(colour.lightened(0.3) if colour.get_luminance() < 0.2 else colour).to_html(false), ("[b]%s[/b]" if number == int(head.viewer) else "%s") % Describe.safe(Texts.of(player.name)), " ✝" if player.state == "defeated" else "", Describe.faint(Civs.name_of(player.civ))]
 	_facts.text = text
 
 

@@ -9,7 +9,7 @@ const DEFAULTS := {
 	"saves.delete": ["Delete", "Backspace"], "saves.no_confirmation": ["Shift"], "browse_maps": ["M"],
 	"pause": ["Pause", "Shift+Space"], "screenshot": ["F2"], "big_screenshot": ["Shift+F2"], "fullscreen": ["Alt+Enter"], "grab_mouse": ["F3"], "exit": [],
 	"summary": ["Ctrl+Tab"], "structree": ["Alt+Shift+T"], "civinfo": ["Alt+Shift+H"], "fps": ["Alt+F"], "clock": ["Alt+T"], "match_time": ["F12"], "ceasefire": [],
-	"chat": ["Enter", "Kp Enter"], "team_chat": ["T"], "private_chat": ["L"], "quicksave": ["Shift+F5"], "quickload": ["Shift+F8"],
+	"chat": ["Enter", "Kp Enter"], "team_chat": ["T"], "private_chat": ["L"], "lobby": ["Alt+L"], "quicksave": ["Shift+F5"], "quickload": ["Shift+F8"],
 	"camera.left": ["A", "Left"], "camera.right": ["D", "Right"], "camera.up": ["W", "Up"], "camera.down": ["S", "Down"],
 	"camera.turn_left": ["E", "Ctrl+D", "Ctrl+Right"], "camera.turn_right": ["Q", "Ctrl+A", "Ctrl+Left"], "camera.tilt_up": ["Ctrl+W", "Ctrl+Up"], "camera.tilt_down": ["Ctrl+S", "Ctrl+Down"],
 	"camera.zoom_in": ["Equal", "Kp Add"], "camera.zoom_out": ["Minus", "Kp Subtract"], "camera.wheel_in": ["WheelUp"], "camera.wheel_out": ["WheelDown"],

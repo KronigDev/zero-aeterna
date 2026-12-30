@@ -7,6 +7,31 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Added
+
+- **Online lobby**: accounts without an e-mail address, chat with commands and private messages, a list of all matches with filters and details, buddies and people to ignore, invitations, profiles, a leaderboard, and ratings for matches of two. It stays within reach while a match is being set up or played, tells you about messages and buddies, and brings you back into a running match after a lost connection.
+- **Matches over the internet without opening a port**: the lobby connects the computers directly, and passes the match on if both routers forbid that, even in the middle of it when a connection breaks.
+- **Moderation**: mute, kick and ban with a time and a reason, remove lines and matches, reports from players, announcements, a subject for the lobby and a log.
+- **Server of the lobby** for everybody who wants to run one: a small program for Linux, ARM and Windows with everything in it. See [docs/lobby-server.md](docs/lobby-server.md).
+- The five tips of the original about playing online, and the lobby in the manual.
+- The texts of the licences of all Rust libraries.
+
+### Security
+
+- Everything that other computers send is checked for its form, its size and how often it comes, before and after they are let in, and their texts cannot change the look of a page.
+- The game notices when a host leaves out or invents orders of its player. Then a rated match does not count.
+- The password of a match is not sent over the network any more, only a proof that somebody knows it, which is worth nothing for any other match.
+
+### Changed
+
+- Whoever wants to come back while the match is still being loaded gets in by itself as soon as it has begun.
+- Matches between version 1.0 and 1.1 are not possible.
+
+### Fixed
+
+- Closing the game while a map or the scene behind the menu is being loaded does not end in a crash any more.
+- The menu is there at once after a match over the network, and its scene does not stay away any more when two things end at the same moment.
+
 ## [1.0.0] - 2026-12-29
 
 First public release: a complete new game that plays like 0 A.D. Release 28.

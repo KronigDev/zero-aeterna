@@ -229,11 +229,11 @@ func ask(text: String, action: Callable) -> void:
 
 
 ## Ask for a word or a number, or for something `secret` that nobody else should see on the screen.
-func ask_text(title: String, start: String, action: Callable, otherwise := Callable(), text := "", secret := false) -> void:
+func ask_text(title: String, start: String, action: Callable, otherwise := Callable(), text := "", secret := false, longest := 60) -> void:
 	var line := LineEdit.new()
 	line.text = start
 	line.secret = secret
-	line.max_length = 60
+	line.max_length = longest
 	line.custom_minimum_size.x = 440
 	var done := func() -> void: action.call(line.text.strip_edges())
 	question(title, text, [["ask.ok", done], ["ask.cancel", otherwise]])

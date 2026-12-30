@@ -14,7 +14,7 @@ Everything that changes the rules is an option in the match setup and is off by 
 - [x] Current and maximum gatherers shown at fields (AutoCiv)
 - [x] Pause message only covers the top edge (AutoCiv)
 - [x] Interface can be arranged and scaled in the game (ModernGUI)
-- [x] One click from the main menu to the multiplayer lobby (Quick Lobby): No lobby server and no login: LAN, join and host are entries of the main menu
+- [x] One click from the main menu to the multiplayer lobby (Quick Lobby): The lobby, LAN, join and host are entries of the main menu, and the game stays logged in
 
 ## Controls
 - [x] Keys to select, place and cycle every kind of building (AutoCiv)

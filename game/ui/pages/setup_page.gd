@@ -81,6 +81,12 @@ func _init(for_windows: Windows, with: MatchSetup, network: Net = null) -> void:
 		Tips.attach(slot, Describe.command(entry[1], entry[0]))
 		slot.pressed.connect(func() -> void: Main.app.menu.look_up(entry[0], _my_civ()))
 		bottom.add_child(slot)
+	if net and net.match_id != 0:
+		var slot := Slot.new(52)
+		slot.show_sign("chat")
+		Tips.attach(slot, Describe.command("menu.lobby", "lobby"))
+		slot.pressed.connect(Main.app.toggle_lobby)
+		bottom.add_child(slot)
 	bottom.add_child(_notice)
 	bottom.add_child(_start)
 	body.add_child(bottom)
@@ -397,7 +403,7 @@ func _build_player_tab() -> void:
 	_add(grid, "rules.population", _choice(func() -> Array: return _with(MatchSetup.POPULATION[setup.population_kind], setup.population), func() -> int: return setup.population, func(n: int) -> String: return Texts.of("setup.population.unlimited") if n >= 10000 else str(n), func(n: int) -> void: setup.put("population", n), 260, true), "rules")
 	_add(grid, "setup.spies", _box("spies", true))
 	var cheats := _box("cheats")
-	_fields.append(func() -> void: cheats.disabled = not may_change or not setup.online or not setup.stored.is_empty())
+	_fields.append(func() -> void: cheats.disabled = not may_change or not setup.online or not setup.stored.is_empty() or setup.rated)
 	_add(grid, "rules.cheats", cheats, "", func() -> String: return "" if setup.online else Texts.of("rules.cheats.alone"))
 	_add(grid, "setup.survivors", _box("survivors"))
 
@@ -436,6 +442,15 @@ func _build_rules_tab() -> void:
 	var last := _box("last_man", true)
 	_fields.append(func() -> void: (last as CheckBox).disabled = not may_change or setup.fixed() or setup.teams_locked)
 	_add(grid, "rules.last", last)
+	if net and net.match_id != 0:
+		var rating := _box("wants_rating")
+		_fields.append(func() -> void:
+			(rating as CheckBox).button_pressed = setup.rated
+			(rating as CheckBox).disabled = not may_change or not setup.can_be_rated())
+		_add(grid, "rules.rated", rating, "", Texts.of("rules.rated.tip"))
+		_fields.append(func() -> void:
+			(teams as CheckBox).disabled = (teams as CheckBox).disabled or setup.rated
+			(last as CheckBox).disabled = (last as CheckBox).disabled or setup.rated)
 
 
 func _minutes(n: int) -> String:
@@ -595,7 +610,7 @@ func _sync() -> void:
 	elif net and problem == "" and not net.everybody_ready():
 		problem = "net.not_all_ready"
 	_start.disabled = problem != ""
-	_notice.text = Describe.bad(Texts.of(problem)) if problem != "" else "[color=#%s]%s[/color]" % [Look.WARN.to_html(false), Texts.of(warning)] if warning != "" else ""
+	_notice.text = Describe.bad(Texts.of(problem)) if problem != "" else "[color=#%s]%s[/color]" % [Look.WARN.to_html(false), Texts.of(warning)] if warning != "" else "[color=#%s]%s[/color]" % [Look.GOLD.to_html(false), Texts.of("lobby.is_rated")] if setup.rated and net else ""
 	_busy = false
 
 

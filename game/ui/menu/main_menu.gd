@@ -87,6 +87,7 @@ func _menu() -> Array:
 		["menu.continue_campaign", "history", Campaigns.continue_current.bind(windows), running], ["menu.new_campaign", "campaign", Campaigns.choose.bind(windows)], ["menu.load_campaign", "load", Campaigns.load_run.bind(windows)],
 		["menu.replays", "replay", Replays.open.bind(windows)]]
 	var others := [
+		["menu.lobby", "chat", Main.app.open_lobby],
 		["menu.lan", "multiplayer", Main.app.network.bind("lan")], ["menu.join", "player", Main.app.network.bind("join")], ["menu.host", "plus", Main.app.network.bind("host")],
 		["menu.host_saved", "load", Main.app.network.bind("host_saved")], ["menu.replays", "replay", Replays.open.bind(windows)]]
 	var settings := [
@@ -162,7 +163,7 @@ func ask_to_quit() -> void:
 
 func _process(_delta: float) -> void:
 	# While a large window is open nothing else has to be seen.
-	var covered := windows.page is SetupPage or windows.page is MapPage or windows.page is TreePage
+	var covered := windows.page is SetupPage or windows.page is MapPage or windows.page is TreePage or windows.page is LobbyPage
 	for child: Control in get_children():
 		if child != windows and child != _curtain:
 			child.modulate.a = move_toward(child.modulate.a, 0.0 if covered else 1.0, _delta * 6.0) if child != _more or not covered else 0.0

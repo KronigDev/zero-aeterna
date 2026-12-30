@@ -38,6 +38,7 @@ func _init(for_windows: Windows) -> void:
 	_filter(filters, "length", "replays.any_length", range(LENGTHS.size()).map(func(i: int) -> String: return _length_name(i)), false)
 	_filter(filters, "kind", "replays.any_kind", [Texts.of("menu.play"), Texts.of("menu.multiplayer"), Texts.of("campaign.title")], false)
 	_filter(filters, "condition", "replays.any_condition", MatchWords.conditions().values().map(func(c: Dictionary) -> String: return Texts.of(c.Title)), false)
+	_filter(filters, "rated", "replays.any_rating", [Texts.of("replays.rated"), Texts.of("replays.unrated")], false)
 	body.add_child(filters)
 	body.add_child(sorter([["date", "saves.date"], ["people", "replays.people"], ["map", "saves.map"], ["size", "setup.size"], ["population", "resource.population"], ["length", "replays.length"]], _order[0], _order[1], func(name: String, up: bool) -> void:
 		_order = [name, up]
@@ -129,6 +130,8 @@ func _passes(replay: Dictionary) -> bool:
 			return false
 		3 when replay.campaign.is_empty():
 			return false
+	if _choices.rated.selected > 0 and bool(_settings_of(replay).get("RatingEnabled", false)) != (_choices.rated.selected == 1):
+		return false
 	if _choices.condition.selected > 0:
 		if MatchWords.conditions().keys()[_choices.condition.selected - 1] not in _settings_of(replay).get("VictoryConditions", []):
 			return false
@@ -180,7 +183,7 @@ func _mark(replay: Dictionary) -> void:
 	if replay.is_empty():
 		_facts.text = ""
 		return
-	var text := "[font_size=21]%s[/font_size]\n%s\n\n" % [Describe._tint(Texts.of(replay.title), Look.GOLD), Texts.of("summary.time") % Texts.clock(replay.length)]
+	var text := "[font_size=21]%s[/font_size]\n%s\n\n" % [Describe._tint(Describe.safe(Texts.of(replay.title)), Look.GOLD), Texts.of("summary.time") % Texts.clock(replay.length)]
 	var settings := _settings_of(replay)
 	var facts: PackedStringArray = []
 	if _size_name(int(settings.get("Size", 0))) != "":
@@ -189,11 +192,13 @@ func _mark(replay: Dictionary) -> void:
 		facts.append("%s: %s" % [Texts.of("resource.population"), _population_name(int(settings.PopulationCap))])
 	for condition: String in settings.get("VictoryConditions", []):
 		facts.append(Texts.of(MatchWords.condition(condition).get("Title", condition)))
+	if settings.get("RatingEnabled", false):
+		facts.append(Texts.of("replays.rated"))
 	text += Describe.faint(" · ".join(facts)) + "\n\n"
 	for number in range(1, replay.players.size()):
 		var player: Dictionary = replay.players[number]
 		var colour := Color(player.colour)
-		text += "[color=#%s]■[/color] %s  %s\n" % [(colour.lightened(0.3) if colour.get_luminance() < 0.2 else colour).to_html(false), "[b]%s[/b]" % Texts.of(player.name) if number == int(replay.viewer) else Texts.of(player.name), Describe.faint(Civs.name_of(player.civ))]
+		text += "[color=#%s]■[/color] %s  %s\n" % [(colour.lightened(0.3) if colour.get_luminance() < 0.2 else colour).to_html(false), ("[b]%s[/b]" if number == int(replay.viewer) else "%s") % Describe.safe(Texts.of(player.name)), Describe.faint(Civs.name_of(player.civ))]
 	_facts.text = text
 
 

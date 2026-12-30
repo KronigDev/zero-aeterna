@@ -27,7 +27,7 @@ static func run(text: String, session: Session) -> bool:
 			log.clear()
 			return true
 		"/list":
-			log.say(Texts.of("chat.here") % ", ".join(names(session)), null, "network")
+			log.say(Texts.of("chat.here") % Describe.safe(", ".join(names(session))), null, "network")
 			return true
 		"/kick", "/ban", "/kickspecs", "/banspecs":
 			if session.net == null or session.net.role != Net.Role.HOST:

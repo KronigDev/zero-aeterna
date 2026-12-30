@@ -58,13 +58,17 @@
 						},
 						{
 							"term": "Multiplayer",
-							"text": "Play against human opponents over the network."
+							"text": "Play against or together with other people, over the internet or in the same network."
 						}
 					]
 				},
 				{
 					"type": "text",
-					"text": "To set up a multiplayer game, one player must select the “Host game” option. Other players can then select “Join game” and enter the host's IP address."
+					"text": "Playing over the internet is easiest in the lobby: choose “Multiplayer”, then “Lobby”, and make an account. There you find people to play with, open matches and a chat. Nobody has to change anything in a router. Matches of two people can be rated."
+				},
+				{
+					"type": "text",
+					"text": "Without the lobby, one player must select the “Host game” option. Other players can then select “Join game” and enter the host's IP address."
 				}
 			]
 		},
@@ -642,13 +646,17 @@
 						},
 						{
 							"term": "Mehrspieler",
-							"text": "Spiele über das Netzwerk gegen andere Menschen."
+							"text": "Spiele mit oder gegen andere Menschen, übers Internet oder im selben Netzwerk."
 						}
 					]
 				},
 				{
 					"type": "text",
-					"text": "Für eine Mehrspielerpartie wählt einer von euch „Spiel ausrichten“. Alle anderen wählen „Spiel beitreten“ und geben die IP-Adresse des Gastgebers ein."
+					"text": "Über das Internet spielst du am einfachsten in der Lobby: Wähle „Mehrspieler“, dann „Lobby“, und leg dir ein Konto an. Dort findest du Mitspieler, offene Partien und einen Chat. Niemand muss etwas am Router einstellen. Partien zu zweit können für die Wertung zählen."
+				},
+				{
+					"type": "text",
+					"text": "Ohne die Lobby wählt einer von euch „Spiel ausrichten“. Alle anderen wählen „Spiel beitreten“ und geben die IP-Adresse des Gastgebers ein."
 				}
 			]
 		},

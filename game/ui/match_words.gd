@@ -30,7 +30,7 @@ static func describe(settings: Dictionary, state := "active", players: Array[Dic
 	add.call("rules.last" if settings.get("LastManStanding", false) else "rules.allied", Texts.of("rules.last.tip" if settings.get("LastManStanding", false) else "rules.allied.tip"))
 	var peace := int(settings.get("Ceasefire", 0))
 	add.call("rules.ceasefire", Texts.of("rules.ceasefire.none") if peace == 0 else Texts.of("rules.ceasefire.tip") % peace)
-	add.call("rules.map", Texts.of(settings.get("Name", "")))
+	add.call("rules.map", Describe.safe(Texts.of(str(settings.get("Name", "")))))
 	add.call("rules.about", Texts.of(settings.get("Description", "")))
 	if settings.has("StartingResources"):
 		add.call("rules.resources", str(int(settings.StartingResources)))
@@ -52,7 +52,7 @@ static func describe(settings: Dictionary, state := "active", players: Array[Dic
 			tint = tint.lightened(0.45)
 		# Maps leave out what every player has anyway, so ask the match.
 		var facts: Dictionary = players[number] if number < players.size() else {"name": player.get("Name", ""), "civ": player.get("Civ", "random")}
-		var line := "[b][color=#%s]%s[/color][/b] — %s" % [tint.to_html(false), Texts.of(facts.name), Civs.name_of(facts.civ)]
+		var line := "[b][color=#%s]%s[/color][/b] — %s" % [tint.to_html(false), Describe.safe(Texts.of(facts.name)), Civs.name_of(facts.civ)]
 		if player.get("Team", -1) >= 0:
 			line += ", " + Texts.of("team.number") % (int(player.Team) + 1)
 		if str(player.get("AI", "")) != "":

@@ -7,7 +7,10 @@ var _people := VBoxContainer.new()
 var _text := Look.rich("", 16)
 var _scroll: ScrollContainer
 var _input := LineEdit.new()
-var _lines: PackedStringArray = []
+## So many lines stay.
+const MOST := 200
+
+var _shown := 0
 var _addresses := Look.rich("", 15)
 ## Who was there when the list was written the last time.
 var _seen: Array = []
@@ -19,7 +22,7 @@ func _init(net: Net) -> void:
 	add_theme_constant_override("separation", 6)
 	_people.add_theme_constant_override("separation", 3)
 	add_child(_people)
-	if net.hosts():
+	if net.hosts() and net.match_id == 0:
 		var row := Look.row([_addresses], 8)
 		_addresses.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		_addresses.text = Describe.faint(Texts.of("net.your_address") % ("%s : %d" % [", ".join(Net.own_addresses()), net.port]))
@@ -60,14 +63,15 @@ func _init(net: Net) -> void:
 
 
 func _on_said(from: String, text: String, _to: int) -> void:
-	var words := text.replace("[", "[lb]")
-	write("* [b]%s[/b] %s" % [_net.name_of(from), words.trim_prefix("/me ")] if text.begins_with("/me ") else "[b]%s[/b]: %s" % [_net.name_of(from), words])
+	var words := Describe.safe(text)
+	var name := Describe.safe(_net.name_of(from))
+	write("* [b]%s[/b] %s" % [name, words.trim_prefix("/me ")] if text.begins_with("/me ") else "[b]%s[/b]: %s" % [name, words])
 	if from != _net.my_id and Settings.on("nick_sound") and _net.name_of(_net.my_id).to_lower() in text.to_lower():
 		Sounds.here.own("called")
 
 
 func _on_notice(text: String) -> void:
-	write(Describe.faint(text))
+	write(Describe.faint(Describe.safe(text)))
 
 
 ## Carry out what begins with a slash, as during a match. Returns false for everything else.
@@ -75,9 +79,9 @@ func _command(text: String) -> bool:
 	var command := text.get_slice(" ", 0)
 	match command:
 		"/list":
-			write(Describe.faint(Texts.of("chat.here") % ", ".join(_net.names())))
+			write(Describe.faint(Texts.of("chat.here") % Describe.safe(", ".join(_net.names()))))
 		"/clear":
-			_lines.clear()
+			_shown = 0
 			_text.text = ""
 		"/kick", "/ban", "/kickspecs", "/banspecs":
 			if not _net.hosts():
@@ -95,8 +99,13 @@ func _command(text: String) -> bool:
 
 
 func write(text: String) -> void:
-	_lines.append("%s %s" % [Describe.faint("[lb]%s[rb]" % Time.get_time_string_from_system().left(5)), text] if Settings.on("chat_times") else text)
-	_text.text = "\n".join(_lines)
+	if _shown > 0:
+		_text.newline()
+	_text.append_text("%s %s" % [Describe.faint("[lb]%s[rb]" % Time.get_time_string_from_system().left(5)), text] if Settings.on("chat_times") else text)
+	_shown += 1
+	if _shown > MOST:
+		_text.remove_paragraph(0, true)
+		_shown -= 1
 	await get_tree().process_frame
 	if is_inside_tree():
 		_scroll.scroll_vertical = 1 << 24
@@ -117,7 +126,7 @@ func show_people() -> void:
 		sign.custom_minimum_size = Vector2(20, 20)
 		sign.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		sign.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		var name := Look.label(person.name, 17, Look.CREAM if place >= 0 else Look.MUTED)
+		var name := Look.label(_net.shown_name(who), 17, Look.CREAM if place >= 0 else Look.MUTED)
 		name.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var row := Look.row([sign, name], 8)
 		if place < 0:

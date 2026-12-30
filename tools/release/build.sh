@@ -4,7 +4,7 @@
 # Programs: GODOT and INNO; TEMPLATE is the export template of Godot, without it the installed ones of Godot are used.
 # Result: .build/release/Zero Aeterna (runs from any folder) and .build/release/Zero Aeterna <version> Setup.exe
 set -e
-root=$(cd "$(dirname "$0")/../.." && pwd -W 2>/dev/null || pwd); version=${1:-1.0.0}
+root=$(cd "$(dirname "$0")/../.." && pwd -W 2>/dev/null || pwd); version=${1:-1.1.0}
 godot=${GODOT:-/e/tools/godot-4.8/Godot_v4.8-stable_win64_console.exe}; inno=${INNO:-/e/tools/inno-7.1.1/ISCC.exe}
 template=${TEMPLATE:-/e/tools/godot-4.8/templates/windows_release_x86_64.exe}
 target="$root/.build/release/Zero Aeterna"

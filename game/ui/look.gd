@@ -313,3 +313,9 @@ static func clear(parent: Node) -> void:
 	for child in parent.get_children():
 		parent.remove_child(child)
 		child.queue_free()
+
+
+## Let the keyboard write here. When this is called later, the page may be gone already.
+static func focus(field: Variant) -> void:
+	if is_instance_valid(field) and field.is_inside_tree():
+		field.grab_focus()

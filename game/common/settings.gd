@@ -16,6 +16,7 @@ const DEFAULTS := {
 	"pause_in_background": true, "autosave": 5, "computer_level": 3, "computer_behaviour": "random", "keep_setup": true, "setup": {}, "templates": {}, "campaign": "", "welcomed": false, "menu_scene": true, "tips": true, "one_group": true,
 	"map_size": 1.0, "hero_size": 1.0, "panel_place": "middle", "player_table": false, "idle_buildings": 0, "smart_training": false, "training_reserve": 0.0, "decorations": true, "view_distance": 200.0,
 	"net_key": "", "net_port": 20595, "net_join_port": 20595, "net_address": "", "net_assign": "everyone", "net_late": "everyone", "net_watchers": 8, "net_lag": -1, "net_warnings": true, "setup_online": {},
+	"lobby_server": "", "lobby_name": "", "lobby_remember": true, "lobby_logins": {}, "lobby_certificates": {}, "lobby_reports": [], "lobby_history": 50, "lobby_joins": false, "lobby_rating": false, "lobby_buddy_notice": true, "lobby_auto_away": 10,
 }
 
 static var _values := {}

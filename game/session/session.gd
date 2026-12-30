@@ -333,13 +333,13 @@ func say(text: String, to: int) -> void:
 
 ## Somebody has said something. `name` is only needed for those who watch.
 func hear(from: int, name: String, text: String, to: int) -> void:
-	var who: String = hud.player_tag(from) if from > 0 else "[b]%s[/b]" % (name if name != "" else Texts.of("chat.observer"))
+	var who: String = hud.player_tag(from) if from > 0 and from < game.player_count() else "[b]%s[/b]" % Describe.safe(name if name != "" else Texts.of("chat.observer"))
 	var aim := ""
 	if to >= 100:
 		aim = Describe.faint(" " + Texts.of({100: "chat.to.allies", 101: "chat.to.enemies"}.get(to, "chat.to.observers")))
-	elif to > 0 and to < 100:
-		aim = Describe.faint(" " + (Texts.of("chat.to_you") if to == mine else "> " + Texts.of(game.player(to).name)))
-	var words := text.replace("[", "[lb]")
+	elif to > 0 and to < game.player_count():
+		aim = Describe.faint(" " + (Texts.of("chat.to_you") if to == mine else "> " + Describe.safe(Texts.of(game.player(to).name))))
+	var words := Describe.safe(text)
 	var line := "%s%s: %s" % [who, aim, words]
 	if text.begins_with("/me "):
 		line = "* %s%s %s" % [who, aim, words.trim_prefix("/me ")]

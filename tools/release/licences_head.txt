@@ -14,4 +14,4 @@ https://creativecommons.org/licenses/by/3.0/ , changed into reliefs of bronze an
 Fonts: Alegreya, Alegreya Sans (Juan Pablo del Peral, Huerta Tipografica) and Cinzel (Natanael Gama), SIL Open Font License 1.1.
 
 godot-rust (https://godot-rust.github.io), Mozilla Public License 2.0. Other Rust libraries: MIT, Apache 2.0, BSD, Zlib or
-Unicode licence; the list with their sources is in rust/Cargo.lock of the source code.
+Unicode licence. Their texts are in "Licences of the Rust libraries.txt".

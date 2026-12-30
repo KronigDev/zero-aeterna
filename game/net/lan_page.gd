@@ -129,9 +129,9 @@ class HostPage extends Page:
 	var _secret := LineEdit.new()
 	var _trouble := Look.rich("", 17)
 
-	func _init(for_windows: Windows, stored := {}) -> void:
+	func _init(for_windows: Windows, stored := {}, in_lobby := false) -> void:
 		super(for_windows, Texts.of("menu.host_saved" if not stored.is_empty() else "menu.host"), Vector2(620, 0))
-		_title.text = Texts.of("net.match_of") % MatchSetup.my_name()
+		_title.text = Texts.of("net.match_of") % (Main.app.online.my_name() if in_lobby else MatchSetup.my_name())
 		_title.max_length = 50
 		_door.text = str(int(Settings.number("net_port")))
 		_door.max_length = 5
@@ -147,7 +147,11 @@ class HostPage extends Page:
 			(pair[1] as LineEdit).size_flags_horizontal = Control.SIZE_EXPAND_FILL
 			grid.add_child(pair[1])
 		body.add_child(grid)
-		var hint := Look.rich(Describe.faint(Texts.of("net.host.tip")), 16)
+		if in_lobby:
+			# The lobby finds the way to this computer, whatever the port is.
+			_door.visible = false
+			grid.get_child(_door.get_index() - 1).visible = false
+		var hint := Look.rich(Describe.faint(Texts.of("lobby.host.tip" if in_lobby else "net.host.tip")), 16)
 		hint.custom_minimum_size.x = 560
 		body.add_child(hint)
 		body.add_child(_trouble)
@@ -157,7 +161,7 @@ class HostPage extends Page:
 				_trouble.text = Describe.bad(Texts.of("net.problem.port_number"))
 				return
 			Settings.put("net_port", port)
-			var problem := Main.app.host(_title.text.strip_edges(), port, _secret.text, stored)
+			var problem := Main.app.host(_title.text.strip_edges(), port, _secret.text, stored, in_lobby)
 			if problem != "":
 				_trouble.text = Describe.bad(Texts.of(problem)), "play")
 		open.size_flags_horizontal = Control.SIZE_SHRINK_END

@@ -54,7 +54,14 @@ var difficulty := 3
 var seed := -1
 var stance := ""
 var survivors := false
+## The match counts for the rating of both players in the lobby.
 var rated := false
+## The host wants it to count if that is possible.
+var wants_rating := true
+## The name of the host in a match with others.
+var own_name := ""
+## The match is on the list of the lobby.
+var may_rate := false
 ## Names of the people in a network by the short name they have as `who`.
 var nicks := {}
 ## A stored match that goes on: only who plays which place is still open.
@@ -311,6 +318,21 @@ func put(name: String, value: Variant) -> void:
 	changed.emit()
 
 
+## Only a match between two people who are not allied can count.
+func can_be_rated() -> bool:
+	var active := players.filter(func(p: Dictionary) -> bool: return p.who != "closed")
+	return may_rate and stored.is_empty() and active.size() == 2 and active.all(func(p: Dictionary) -> bool: return p.who != "computer") and (active[0].team < 0 or active[0].team != active[1].team)
+
+
+## Decide whether the match counts, and what follows from it: fixed teams and no cheats.
+func settle_rating() -> void:
+	rated = wants_rating and can_be_rated()
+	if rated:
+		teams_locked = true
+		last_man = false
+		cheats = false
+
+
 ## What keeps the match from starting, or an empty text.
 func problem() -> String:
 	if map == "":
@@ -389,7 +411,7 @@ func settings() -> Dictionary:
 		"PlayerData": data, "VictoryConditions": Array(conditions), "RelicCount": relic_count, "RelicDuration": relic_minutes, "WonderDuration": wonder_minutes, "RegicideGarrison": regicide_garrison,
 		"Ceasefire": ceasefire, "LockTeams": teams_locked, "LastManStanding": last_man, "StartingResources": resources, "PopulationCapType": population_kind, "PopulationCap": population,
 		"DisableSpies": not spies, "CheatsEnabled": cheats or not online, "DisableTreasures": not treasures, "Nomad": nomad, "ExploreMap": explored, "RevealMap": revealed, "AllyView": allied_view, "Seed": number, "TriggerDifficulty": difficulty,
-		"Survivors": survivors,
+		"Survivors": survivors, "RatingEnabled": rated,
 	}, true)
 	if stance != "":
 		made.DefaultStance = stance
@@ -414,7 +436,7 @@ func chosen_map() -> String:
 func name_for(number: int) -> String:
 	var player := players[number]
 	if player.who == "me":
-		return my_name()
+		return own_name if own_name != "" else my_name()
 	if nicks.has(player.who):
 		return nicks[player.who]
 	return player.name if player.name != "" else "Player %d" % (number + 1)
@@ -448,16 +470,37 @@ func store_for_net(my_id: String) -> Dictionary:
 	return kept
 
 
-## Show what the host has decided.
+## Show what the host has decided. Whatever makes no sense stays as it was.
 func take_from_net(kept: Dictionary, my_id: String) -> void:
 	for name in KEPT:
-		set(name, PackedStringArray(kept[name]) if get(name) is PackedStringArray else kept[name])
-	nicks = kept.nicks
-	stored = kept.stored
-	players.assign(kept.players)
-	for player in players:
+		var new: Variant = kept.get(name)
+		if get(name) is PackedStringArray:
+			if new is Array and new.size() < 20 and new.all(func(w: Variant) -> bool: return w is String):
+				set(name, PackedStringArray(new))
+		elif typeof(new) == typeof(get(name)):
+			set(name, new)
+	if map != "random" and not Maps.sounds_right(map):
+		map = "random"
+	nicks.clear()
+	for who: Variant in kept.nicks if kept.get("nicks") is Dictionary else {}:
+		if who is String and nicks.size() < 100:
+			nicks[who] = Net._plain(kept.nicks[who])
+	stored = {}
+	if kept.get("stored") is Dictionary and kept.stored.has("title"):
+		stored.title = Net._plain(kept.stored.title, 80)
+	players.clear()
+	for told: Variant in kept.players if kept.get("players") is Array else []:
+		if not told is Dictionary or players.size() >= MOST_PLAYERS:
+			continue
+		var player := fresh_player(players.size())
+		for part: String in told:
+			if part == "civ_fixed" and told[part] is bool or player.has(part) and typeof(told[part]) == typeof(player[part]):
+				player[part] = told[part]
+		player.name = Net._plain(player.name)
+		player.colour = player.colour if player.colour.is_valid_html_color() else COLOURS[players.size()]
 		if player.who == my_id:
 			player.who = "me"
+		players.append(player)
 	_watches = my_number() < 0
 	changed.emit()
 
@@ -491,7 +534,7 @@ func use_stored(head: Dictionary) -> void:
 # Keeping what was chosen
 
 
-const KEPT: PackedStringArray = ["kind", "filter", "map", "size", "conditions", "relic_count", "relic_minutes", "wonder_minutes", "regicide_garrison", "ceasefire", "speed", "teams_locked", "last_man", "resources", "population_kind", "population", "spies", "cheats", "treasures", "nomad", "explored", "revealed", "allied_view", "biome", "placement", "landscape", "daytime", "water_level", "sea_rise", "difficulty", "seed", "stance", "survivors"]
+const KEPT: PackedStringArray = ["kind", "filter", "map", "size", "conditions", "relic_count", "relic_minutes", "wonder_minutes", "regicide_garrison", "ceasefire", "speed", "teams_locked", "last_man", "resources", "population_kind", "population", "spies", "cheats", "treasures", "nomad", "explored", "revealed", "allied_view", "biome", "placement", "landscape", "daytime", "water_level", "sea_rise", "difficulty", "seed", "stance", "survivors", "rated", "wants_rating"]
 
 
 func store() -> Dictionary:

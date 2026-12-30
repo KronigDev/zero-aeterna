@@ -14,6 +14,7 @@ Zero Aeterna is free software. Different parts have different licences:
 | Fonts Alegreya, Alegreya Sans and Cinzel (`game/art/ui/fonts`) | [SIL Open Font License 1.1](https://openfontlicense.org) |
 
 The licences of the Godot Engine and of all its parts are in [`tools/release/licences`](../tools/release/licences).
-The Rust libraries have the licences MIT, Apache 2.0, MPL 2.0, BSD, Zlib or Unicode; `rust/Cargo.lock` lists them.
+The Rust libraries have the licences MIT, Apache 2.0, MPL 2.0, BSD, ISC, Zlib or Unicode. Their texts are in the same folder,
+and for the lobby server in its packages; `tools/release/licences_rust.py` collects them.
 
 Zero Aeterna is a fan project. It is not made, endorsed or supported by Wildfire Games. "0 A.D." is a name of Wildfire Games.

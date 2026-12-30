@@ -1675,5 +1675,102 @@
 				"Wer in Mehrspielerpartien schummelt, verdirbt den anderen den Spaß und entwertet die eigenen Erfolge. Werde lieber durch Übung besser als durch Tricks."
 			]
 		}
+	},
+	{
+		"name": "password_safety",
+		"category": "Multiplayer",
+		"image": [
+			"give_them_a_volley.png"
+		],
+		"en": {
+			"title": "PASSWORD SAFETY",
+			"text": [
+				"Never share your password, even with friends or family. Be cautious about entering your password on public or shared devices.",
+				"The staff and the moderators of the lobby will never ask you for your password."
+			]
+		},
+		"de": {
+			"title": "SICHERES PASSWORT",
+			"text": [
+				"Gib dein Passwort niemals weiter, auch nicht an Freunde oder Familie. Sei vorsichtig, wenn du es an öffentlichen oder gemeinsam genutzten Geräten eingibst.",
+				"Betreiber und Moderatoren der Lobby fragen dich nie nach deinem Passwort."
+			]
+		}
+	},
+	{
+		"name": "report_violations",
+		"category": "Multiplayer",
+		"image": [
+			"meeting.png"
+		],
+		"en": {
+			"title": "REPORT VIOLATIONS OF THE TERMS OF USE",
+			"text": [
+				"If you see someone breaking the rules, report it to one of the moderators."
+			]
+		},
+		"de": {
+			"title": "VERSTÖSSE MELDEN",
+			"text": [
+				"Wenn jemand gegen die Regeln verstößt, melde es den Moderatoren: Rechtsklick auf den Namen in der Lobby."
+			]
+		}
+	},
+	{
+		"name": "stay_friendly",
+		"category": "Multiplayer",
+		"image": [
+			"on_the_line.png"
+		],
+		"en": {
+			"title": "STAY FRIENDLY",
+			"text": [
+				"Treat others online as you would in real life. Empathy can prevent toxic behavior and foster a welcoming community."
+			]
+		},
+		"de": {
+			"title": "BLEIB FREUNDLICH",
+			"text": [
+				"Geh online mit anderen so um wie im echten Leben. Mit etwas Einfühlungsvermögen bleibt der Ton angenehm, und alle fühlen sich willkommen."
+			]
+		}
+	},
+	{
+		"name": "prevent_phishing",
+		"category": "Multiplayer",
+		"image": [
+			"denial.png"
+		],
+		"en": {
+			"title": "SUSPICIOUS LINKS AND PHISHING",
+			"text": [
+				"Do not open unexpected or suspicious links, especially those asking for login credentials. Always verify the authenticity of a link."
+			]
+		},
+		"de": {
+			"title": "VERDÄCHTIGE LINKS",
+			"text": [
+				"Öffne keine unerwarteten oder verdächtigen Links, vor allem keine, die nach Anmeldedaten fragen. Prüfe immer, ob ein Link echt ist."
+			]
+		}
+	},
+	{
+		"name": "unauthorized_software",
+		"category": "Multiplayer",
+		"image": [
+			"defense_tower.png"
+		],
+		"en": {
+			"title": "UNAUTHORIZED SOFTWARE",
+			"text": [
+				"Do not use bots, hacks, or unauthorized software when playing multiplayer games. Such tools can result in bans or other penalties."
+			]
+		},
+		"de": {
+			"title": "UNERLAUBTE PROGRAMME",
+			"text": [
+				"Benutze in Partien mit anderen keine Bots, Hacks oder andere unerlaubte Programme. Wer das tut, kann gesperrt werden."
+			]
+		}
 	}
 ]

@@ -61,6 +61,8 @@ func _do(steps: PackedStringArray) -> void:
 		match parts[0]:
 			"wait":
 				await get_tree().create_timer(float(words)).timeout
+			"lobby":                                         # lobby:<name>/<part>, see lobby.gd
+				await load("res://tests/lobby.gd").new().run(main, words)
 			"shot":
 				await _shot(words)
 			"key":

@@ -22,8 +22,8 @@ TEXTS = BASE + "game/texts/"
 # The source of the original, to find texts that are only named there.
 ORIG = os.environ.get("ORIGINAL", "E:/0ad-modern") + "/binaries/data/mods/public/"
 
-SKIPPED_TIPS = {"password_safety", "prevent_phishing", "report_violations",
-                "unauthorized_software", "stay_friendly"}
+# The people who run the lobby have another name here.
+RENAMED_TIPS = {"Wildfire Games staff or moderators will never ask you for your password.": "The staff and the moderators of the lobby will never ask you for your password."}
 
 
 def read(path):
@@ -336,15 +336,13 @@ def compare(name, source, target, report):
 
 
 def tip_source():
-    """Alle Tipps des Originals außer denen für die Online-Lobby."""
+    """Alle Tipps des Originals."""
     out = []
     for category in load(ORIG + "gui/reference/tips/tipfiles.json"):
         for tip in category["files"]:
             name = tip["textFile"][:-4]
-            if name in SKIPPED_TIPS:
-                continue
             lines = read(ORIG + "gui/reference/tips/texts/" + name + ".txt").split("\n")
-            lines = [l.strip() for l in lines if l.strip()]
+            lines = [RENAMED_TIPS.get(l.strip(), l.strip()) for l in lines if l.strip()]
             out.append({"name": name, "category": category["name"], "image": tip["imageFiles"],
                         "en": {"title": lines[0], "text": lines[1:]}})
     return out

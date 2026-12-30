@@ -22,7 +22,8 @@ know it from 0 A.D. The rules, values, maps and technologies are the same. Every
 - **15 civilisations**, each with its own architecture, soldiers, heroes, ships and technologies
 - **84 random maps** and all skirmishes, scenarios, tutorials and the campaign of the original, plus two new random maps
 - **Computer opponents** with all levels and behaviours of the original
-- **Multiplayer** for up to eight people and watchers, over the local network or an address
+- **Multiplayer** for up to eight people and watchers, with coming back after a lost connection
+- **Online lobby** with accounts, chat, buddies, a list of matches, ratings and moderation. Nobody has to change anything in a router
 - **Map editor**, replays, saved matches, a summary with curves, a structure tree and an encyclopaedia
 - **The original soundtrack**, new sounds, and spoken answers in eleven languages
 - **English and German**
@@ -39,14 +40,21 @@ What works differently on purpose, because it is more comfortable, stands in
 
 ## Play
 
-1. Download `Zero.Aeterna.1.0.0.Setup.exe` from the [latest release](https://github.com/KronigDev/zero-aeterna/releases/latest).
+1. Download `Zero.Aeterna.1.1.0.Setup.exe` from the [latest release](https://github.com/KronigDev/zero-aeterna/releases/latest).
 2. Start it. Windows warns about unknown programs, because the installer is not signed: *More info* → *Run anyway*.
 3. Choose *Learn to play* → *Tutorial* in the menu, or start a match right away.
 
 You need Windows 10 or 11 (64 bit) and a graphics card with Vulkan 1.2. A GeForce GTX 1050 with 2 GB is enough for
 60 pictures per second at 1920 × 1200. Matches, replays and settings are kept in `%APPDATA%\Zero Aeterna`.
 
-For a match over the internet the host has to open UDP port 20595 in the router. There is no public lobby.
+For a match over the internet choose *Multiplayer* → *Lobby*. The players find each other there, and the lobby connects them.
+Without it the host has to open UDP port 20595 in the router and tell the others the address.
+
+## Run a lobby of your own
+
+The server of the lobby is a small program for Linux, Docker or Windows that needs nothing else, and any computer that is
+always on will do. How to set it up: [docs/lobby-server.md](docs/lobby-server.md). Every player can choose the server in the
+game.
 
 ## Build it yourself
 
@@ -64,15 +72,18 @@ godot --path game
 The finished program and its installer (with [Inno Setup](https://jrsoftware.org/isinfo.php) 7), in Git Bash:
 
 ```sh
-GODOT=/path/to/godot TEMPLATE=/path/to/windows_release_x86_64.exe INNO=/path/to/ISCC.exe sh tools/release/build.sh 1.0.0
+GODOT=/path/to/godot TEMPLATE=/path/to/windows_release_x86_64.exe INNO=/path/to/ISCC.exe sh tools/release/build.sh 1.1.0
 ```
 
 ### Tests
 
 ```sh
 sh tools/test_sim.sh                 # the rules
-cd rust && cargo test --release      # data, maps, computer opponents, bridge
+cd rust && cargo test --release      # data, maps, computer opponents, bridge, lobby server
+sh tools/test_lobby.sh .build/lobby  # two copies of the game play a rated match through a lobby on this computer
 sh tools/check_scripts.sh            # all scripts of the interface
+godot --headless --path game --script tests/crossing.gd  # two computers behind all kinds of routers
+godot --headless --path game --script tests/hostile.gd   # players and hosts who do not keep to the rules
 python tools/texts/check.py          # translations (ORIGINAL=folder with the source of 0 A.D.)
 ```
 
@@ -85,11 +96,12 @@ python tools/texts/check.py          # translations (ORIGINAL=folder with the so
 | `rust/maps` | Random maps |
 | `rust/ai` | Computer opponents |
 | `rust/bridge` | Connects all of it to Godot and draws the crowds |
+| `rust/lobby` | Server of the online lobby |
 | `game` | Godot project: graphics, sound, menus, network, editor |
 | `data` | Values, maps and campaigns |
 | `tools/world`, `tools/figures`, `tools/modelkit` | Build all models with Blender 5.3 (the results are already in `game/art`) |
 | `tools/audio`, `tools/icons`, `tools/ground`, `tools/effects` | Make sounds, signs, ground and effects |
-| `tools/release` | Program and installer |
+| `tools/release` | Program, installer and packages of the lobby server |
 
 Development happens on `dev`; `main` holds the last released state.
 

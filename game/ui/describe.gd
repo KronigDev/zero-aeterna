@@ -7,6 +7,11 @@ const DAMAGES: PackedStringArray = ["Hack", "Pierce", "Crush", "Fire", "Poison"]
 const RANKS: PackedStringArray = ["Basic", "Advanced", "Elite", "Hero"]
 
 
+## Words that somebody has written, so that they cannot change how the text looks.
+static func safe(text: String) -> String:
+	return text.replace("[", "[lb]")
+
+
 static func _tint(text: String, colour: Color) -> String:
 	return "[color=#%s]%s[/color]" % [colour.to_html(false), text]
 

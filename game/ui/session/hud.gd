@@ -335,7 +335,7 @@ func player_tag(number: int) -> String:
 	var colour := colour_of(number)
 	if colour.get_luminance() < 0.35:
 		colour = colour.lightened(0.45)
-	return "[b][color=#%s]%s[/color][/b]" % [colour.to_html(false), Texts.of(facts.get("name", ""))]
+	return "[b][color=#%s]%s[/color][/b]" % [colour.to_html(false), Describe.safe(Texts.of(facts.get("name", "")))]
 
 
 func confirm(text: String, action: Callable) -> void:

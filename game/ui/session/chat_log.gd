@@ -4,6 +4,8 @@ extends Control
 
 const STAYS := 24.0
 const MOST := 12
+## So many lines the chat window can still show later.
+const REMEMBERED := 1000
 ## An alarm stands for everything that happens so close to it, and that long after the last blow close by.
 const SAME_FIGHT := 160.0
 const SAME_PLACE := 80.0
@@ -49,6 +51,8 @@ func clear() -> void:
 func say(text: String, place: Variant = null, sort := "news", player := -1, to := 0) -> void:
 	var entry := {"text": text, "sort": sort, "player": player, "to": to, "clock": Time.get_time_string_from_system().left(5)}
 	history.append(entry)
+	if history.size() > REMEMBERED + 200:
+		history = history.slice(-REMEMBERED)
 	added.emit(entry)
 	var time := Describe.faint("[lb]%s[rb] " % entry.clock) if Settings.on("chat_times") else ""
 	var line := Look.rich("[outline_size=6][outline_color=#000000b8]%s[/outline_color][/outline_size]" % (time + text), 17)

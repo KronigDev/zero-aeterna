@@ -6,10 +6,10 @@ extends Page
 func _init(for_windows: Windows) -> void:
 	super(for_windows, Texts.of("menu.title"), Vector2(360, 0))
 	var watching: bool = session.watching
-	for entry: Array in [["menu.continue", func() -> void: windows.close(), "play"], ["menu.save", func() -> void: windows.open_above("save", SavesPage.new(windows, true), windows.toggle.bind("menu")), "save"], ["menu.load", func() -> void: windows.open_above("load", SavesPage.new(windows, false), windows.toggle.bind("menu")), "load"], ["menu.summary", _above("summary"), "summary"], ["menu.structree", _above("structree"), "tree"], ["menu.civinfo", _above("civinfo"), "history"], ["menu.manual", _above("manual"), "tutorial"], ["menu.options", _above("options"), "settings"], ["menu.hotkeys", _above("hotkeys"), "hotkeys"], ["menu.pause", func() -> void:
+	for entry: Array in [["menu.continue", func() -> void: windows.close(), "play"], ["menu.save", func() -> void: windows.open_above("save", SavesPage.new(windows, true), windows.toggle.bind("menu")), "save"], ["menu.load", func() -> void: windows.open_above("load", SavesPage.new(windows, false), windows.toggle.bind("menu")), "load"], ["menu.summary", _above("summary"), "summary"], ["menu.lobby", _lobby, "chat"], ["menu.structree", _above("structree"), "tree"], ["menu.civinfo", _above("civinfo"), "history"], ["menu.manual", _above("manual"), "tutorial"], ["menu.options", _above("options"), "settings"], ["menu.hotkeys", _above("hotkeys"), "hotkeys"], ["menu.pause", func() -> void:
 			session.pause(not session.paused_here())
 			windows.close(), "pause"], ["menu.resign", _resign, "resign"], ["menu.again", _again, "replay"], ["menu.leave", _leave, "exit"]]:
-		if entry[0] == "menu.resign" and (watching or session.me().state != "active") or entry[0] in ["menu.load", "menu.again"] and session.online or entry[0] == "menu.again" and session.replaying:
+		if entry[0] == "menu.resign" and (watching or session.me().state != "active") or entry[0] in ["menu.load", "menu.again"] and session.online or entry[0] == "menu.again" and session.replaying or entry[0] == "menu.lobby" and not Main.app.online.inside():
 			continue
 		var button := Look.button(Texts.of(entry[0]), entry[1], entry[2])
 		button.alignment = HORIZONTAL_ALIGNMENT_LEFT
@@ -22,6 +22,10 @@ func _above(name: String) -> Callable:
 		var kept := windows._before.duplicate()
 		windows.toggle(name)
 		windows._before = kept
+
+
+func _lobby() -> void:
+	windows.open_above("lobby", LobbyPage.new(windows, Main.app.online), windows.toggle.bind("menu"))
 
 
 func _resign() -> void:

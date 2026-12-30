@@ -15,6 +15,8 @@ var options := {}
 var music := MusicPlayer.new()
 var sounds := Sounds.new()
 var net := Net.new()
+var online := Online.new(net)
+var notices: Notices
 ## What the running match was started with, to be able to repeat it.
 var played := {}
 var editor: MapEditor
@@ -52,11 +54,20 @@ func _ready() -> void:
 	add_child(music)
 	add_child(sounds)
 	add_child(net)
+	add_child(online)
+	notices = Notices.new(online)
+	add_child(notices)
 	net.changed.connect(_on_net_changed)
 	net.ended.connect(_on_net_ended)
 	net.beginning.connect(_on_net_beginning)
 	net.said.connect(_on_said)
 	net.noticed.connect(_on_noticed)
+	net.forged.connect(_dispute)
+	online.told.connect(func(message: Dictionary) -> void:
+		if message.is == "claim":
+			_on_claim(int(message.id))
+		elif message.is == "no" and message.to == "begin":
+			_rated = 0)
 	_layer.add_child(NetWarnings.new(net))
 	if options.has("map"):
 		var what := {"map": options.map, "settings": options.get("settings", ""), "viewer": int(options.get("player", "1"))}
@@ -169,7 +180,10 @@ func play(what: Dictionary) -> String:
 	music.use_civilisation(data, session.game.player(maxi(what.viewer, 1)).civ)
 	music.state = MusicPlayer.State.PEACE
 	session.turned.connect(_on_turned)
-	session.ended.connect(func(won: bool, _reason: String) -> void: music.state = MusicPlayer.State.VICTORY if won else MusicPlayer.State.DEFEAT)
+	session.game.stopped.connect(_on_stopped)
+	session.ended.connect(func(won: bool, _reason: String) -> void:
+		music.state = MusicPlayer.State.VICTORY if won else MusicPlayer.State.DEFEAT
+		_report("won" if won else "lost"))
 	Display.apply(self)
 	_since_save = 0.0
 	# The first pictures take longer because everything goes to the graphics card.
@@ -183,9 +197,22 @@ func play(what: Dictionary) -> String:
 	session.game.set_speed(what.get("speed", 1.0))
 	if session.online:
 		net.attach(session)
+		_begin_rated()
 	_loading.finish()
 	_loading = null
 	return ""
+
+
+## The world cannot be calculated any further. That should never happen, but if it does the player has to know.
+func _on_stopped() -> void:
+	_report("disputed")
+	await get_tree().process_frame
+	if session == null:
+		return
+	leave()
+	net.close()
+	show_menu()
+	menu.windows.tell(Texts.of("load.failed"), Texts.of("load.stopped"))
 
 
 ## The music follows what happens.
@@ -213,7 +240,7 @@ func try_to_play(what: Dictionary) -> void:
 			await to_menu()
 			editor_panel.windows.tell(Texts.of("load.failed"), Texts.of(problem))
 			return
-		await show_menu()
+		show_menu()
 		menu.windows.tell(Texts.of("load.failed"), Texts.of(problem))
 
 
@@ -252,6 +279,8 @@ func resume(head: Dictionary) -> void:
 
 ## End the match without showing anything else.
 func leave() -> void:
+	if session:
+		_report("left")
 	if hud:
 		hud.queue_free()
 		hud = null
@@ -266,6 +295,7 @@ func leave() -> void:
 
 func to_menu() -> void:
 	var campaign: Dictionary = session.campaign if session else {}
+	var from_lobby := net.match_id != 0
 	leave()
 	leave_editor()
 	net.close()
@@ -274,14 +304,16 @@ func to_menu() -> void:
 		_workbench = {}
 		await edit(map)
 		return
-	await show_menu()
+	show_menu()
 	if not campaign.is_empty():
 		Campaigns.show_run(menu.windows, campaign.run)
+	elif from_lobby and online.state != Online.State.OFF:
+		open_lobby()
 
 
+## The menu is there at once, only the scene behind it takes a moment. Whoever waits for this function waits for the scene too.
 func show_menu() -> void:
 	_start += 1
-	var mine := _start
 	if menu == null:
 		menu = MainMenu.new()
 		_layer.add_child(menu)
@@ -292,12 +324,12 @@ func show_menu() -> void:
 		menu.windows.toggle("welcome")
 	if not Settings.on("menu_scene") or _backdrop != null:
 		return
-	_backdrop = Backdrop.new()
-	add_child(_backdrop)
-	await _backdrop.begin(data, options.get("scene", ""))
-	if mine != _start:
-		return
-	menu.reveal()
+	var scene := Backdrop.new()
+	_backdrop = scene
+	add_child(scene)
+	await scene.begin(data, options.get("scene", ""))
+	if menu and is_instance_valid(scene) and _backdrop == scene:
+		menu.reveal()
 
 
 func leave_menu() -> void:
@@ -344,25 +376,125 @@ func network(way: String) -> void:
 			menu.windows.open("network", LanPage.new(menu.windows, way), true)
 
 
+## The lobby, or its door for whoever is not logged in yet.
+func open_lobby() -> void:
+	var windows := hud.windows if hud else menu.windows if menu else null
+	if windows == null:
+		return
+	if not online.inside():
+		windows.open("lobby", EntryPage.new(windows, online), true)
+		return
+	windows.open("lobby", LobbyPage.new(windows, online), true)
+	if online.recovery != "":
+		windows.cover(AccountPage.CodePage.new(windows, online))
+
+
+## Show the lobby above what is open, for example while a match is prepared.
+func toggle_lobby() -> void:
+	var windows := hud.windows if hud else menu.windows if menu else null
+	if windows == null:
+		return
+	if windows.page is LobbyPage or windows.page is EntryPage:
+		if not windows.on_key("cancel"):
+			windows.close()
+	elif net.match_id != 0 or online.inside():
+		windows.cover(LobbyPage.new(windows, online), "lobby")
+	elif session == null and net.role == Net.Role.NONE and windows.page == null:
+		open_lobby()
+
+
+func join_in_lobby(id: int, title: String, secret: String) -> void:
+	var problem := net.join_in_lobby(id, title, secret)
+	if problem != "":
+		menu.windows.tell(Texts.of("net.title"), Texts.of(problem))
+		return
+	menu.windows.question(title, Texts.of("net.connecting"), [["ask.cancel", net.close]])
+
+
+func accept_invitation(id: int) -> void:
+	var entry: Dictionary = online.matches.get(id, {})
+	if entry.is_empty() or menu == null or net.role != Net.Role.NONE:
+		return
+	if entry.facts.password:
+		menu.windows.ask_text(Texts.of("net.password"), "", func(secret: String) -> void: join_in_lobby(id, entry.facts.title, secret), Callable(), "", true)
+	else:
+		join_in_lobby(id, entry.facts.title, "")
+
+
+# Rated matches
+
+
+## Number of the match in the lobby that counts for the rating of this player and is not over yet.
+var _rated := 0
+## Number of one that does not count any more because the two games do not agree about it.
+var _disputed := 0
+## Seconds that a slow computer may be behind the other one.
+static var claim_wait := 60.0
+
+
+func _begin_rated() -> void:
+	_rated = 0
+	var number: int = net.me().get("number", -1)
+	if net.match_id <= 0 or number <= 0 or not session.match_settings().get("RatingEnabled", false):
+		return
+	for person: Dictionary in net.people.values():
+		if person.number > 0 and person.number != number:
+			_rated = net.match_id
+			online.say({"do": "resume" if _rated in online.counting else "begin", "id": _rated, "against": person.name})
+	if _disputed == net.match_id:
+		_dispute()
+
+
+## Tell the lobby how a rated match has ended, once.
+func _report(outcome: String) -> void:
+	if _rated > 0 and session and not session.replaying:
+		online.report(_rated, outcome, session.game.seconds() if session.game else 0.0)
+	_rated = 0
+
+
+## The host has done something that cannot be right, by mistake or on purpose. Then the match goes on, but nobody wins or loses points.
+func _dispute() -> void:
+	_disputed = net.match_id
+	if _rated > 0:
+		_report("disputed")
+		_on_noticed(Texts.of("lobby.void.disputed"))
+
+
+## The other game says that it has won. If the match is not over here after a while, one of the two is wrong.
+func _on_claim(id: int) -> void:
+	if session == null or _rated != id:
+		online.say({"do": "report", "id": id, "outcome": "cut", "seconds": 0})
+		return
+	var mine := session
+	await get_tree().create_timer(claim_wait).timeout
+	if session == mine and _rated == id:
+		_dispute()
+
+
 ## Open a match for others. Returns what went wrong.
-func host(title: String, port: int, secret: String, stored := {}) -> String:
-	var problem := net.open(title if title != "" else MatchSetup.my_name(), port, secret)
+func host(title: String, port: int, secret: String, stored := {}, in_lobby := false) -> String:
+	var problem := net.open(title if title != "" else MatchSetup.my_name(), port, secret, in_lobby)
 	if problem != "":
 		return problem
 	var setup := MatchSetup.new(true)
+	setup.may_rate = in_lobby
 	if not stored.is_empty():
 		setup.use_stored(stored)
 	else:
 		setup.take_last()
 	net.setup = setup
 	setup.changed.connect(func() -> void:
+		setup.settle_rating()
+		setup.own_name = net.shown_name(net.my_id)
 		setup.nicks.clear()
 		for who: String in net.people:
-			setup.nicks[who] = net.people[who].name
+			setup.nicks[who] = net.shown_name(who)
 		net.unready()
 		net.tell_lobby())
 	_show_lobby()
 	setup.changed.emit()
+	if in_lobby:
+		online.show_match_again()
 	return ""
 
 
@@ -380,8 +512,11 @@ func _show_lobby() -> void:
 	_lobby = page
 	page.started.connect(_begin_with_others)
 	page.left.connect(func() -> void:
+		var from_lobby := net.match_id != 0
 		menu.windows.close()
-		net.close())
+		net.close()
+		if from_lobby and online.state != Online.State.OFF:
+			open_lobby())
 	menu.windows.open("setup", page)
 
 
@@ -394,6 +529,7 @@ func _begin_with_others() -> void:
 		var head := setup.stored
 		var content := Saves.content_of(head.path)
 		var settings: Dictionary = JSON.parse_string(head.settings)
+		settings.RatingEnabled = false
 		what.merge({"settings": JSON.stringify(settings), "state": content.get("state", PackedByteArray()), "map_bytes": content.get("map", PackedByteArray()), "title": Texts.of(head.title)}, true)
 	else:
 		what.map = setup.chosen_map()
@@ -411,20 +547,38 @@ func _on_net_changed() -> void:
 
 
 func _on_net_beginning(what: Dictionary) -> void:
+	# In the middle of a match the host only sends its world if this computer has calculated something else.
+	if session and _rated == net.match_id:
+		_dispute()
 	what.merge({"online": true, "guest": true}, true)
 	try_to_play(what)
 
 
-func _on_net_ended(reason: String) -> void:
+func _on_net_ended(reason: String, id := 0) -> void:
+	var played_on := session != null and not session.watching
+	if session:
+		_report("cut")
 	if session or _loading:
 		_start += 1
 		if _loading:
 			_loading.queue_free()
 			_loading = null
 		leave()
-		await show_menu()
-	elif not menu.windows.page is LanPage:
+		show_menu()
+	elif not menu.windows.page is LanPage and not (id > 0 and menu.windows.page is LobbyPage):
 		menu.windows.close_all()
+	if id > 0:
+		if online.state != Online.State.OFF and not menu.windows.page is LobbyPage:
+			open_lobby()
+		var entry: Dictionary = online.matches.get(id, {})
+		if reason in ["net.problem.needs_password", "net.problem.password"]:
+			menu.windows.ask_text(Texts.of("net.password"), "", func(secret: String) -> void: join_in_lobby(id, entry.get("facts", {}).get("title", ""), secret), Callable(), Texts.of(reason), true)
+		elif reason == "net.problem.lost" and played_on and not entry.is_empty():
+			# The match goes on without this player, who can come back.
+			menu.windows.question(Texts.of("net.over"), Texts.of(reason) + "\n\n" + Texts.of("lobby.rejoin.ask"), [["lobby.rejoin", join_in_lobby.bind(id, entry.facts.title, "")], ["ask.no", Callable()]])
+		else:
+			menu.windows.tell(Texts.of("net.over"), Texts.of(reason))
+		return
 	if reason in ["net.problem.needs_password", "net.problem.password"]:
 		menu.windows.ask_text(Texts.of("net.password"), "", func(secret: String) -> void: join(net.address, net.port, secret), Callable(), Texts.of(reason), true)
 	else:
@@ -438,7 +592,7 @@ func _on_said(from: String, text: String, to: int) -> void:
 
 func _on_noticed(text: String) -> void:
 	if hud:
-		hud.log.say(Describe.faint(text))
+		hud.log.say(Describe.faint(Describe.safe(text)))
 
 
 # Map editor
@@ -472,7 +626,7 @@ func edit(what := {}) -> void:
 	if problem != "":
 		printerr("PROBLEM ", problem)
 		leave_editor()
-		await show_menu()
+		show_menu()
 		menu.windows.tell(Texts.of("editor.title"), Texts.of(problem))
 
 
@@ -537,6 +691,8 @@ func _unhandled_key_input(event: InputEvent) -> void:
 			"fullscreen":
 				Settings.put("fullscreen", not Settings.on("fullscreen"))
 				Display.apply(self)
+			"lobby":
+				toggle_lobby()
 			"fps":
 				Settings.put("show_fps", not Settings.on("show_fps"))
 			_:

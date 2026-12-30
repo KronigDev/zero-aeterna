@@ -5,16 +5,22 @@ extends Node
 
 signal changed                                   # people or setup
 signal said(from: String, text: String, to: int)
-signal ended(reason: String)                     # the connection is gone
+signal ended(reason: String, id: int)            # the connection is gone; `id` is the number of the match in the lobby
 signal beginning(what: Dictionary)               # the match has to be loaded
 signal noticed(text: String)                     # something about the others that everybody should know
+signal forged                                    # the host has given orders in the name of the player who sits here
 
 const PORT := 20595
 const SEARCH_PORT := 20596
-const PROTOCOL := 2
+const PROTOCOL := 4
+const MOST_KNOCKS := 30
 const CHANNELS := 2
 ## Eight players, 32 who watch, and one more who can be told that there is no room.
 const MOST_PEOPLE := 41
+## Computers that have not said yet who they are, and how many milliseconds they have to do so.
+const MOST_SHY := 16
+const MOST_SHY_FROM_ONE := 4
+const SHYNESS := 6000
 const QUESTION := "zero-aeterna?"
 ## Turns that the host may be ahead of the slowest guest.
 const LEASH := 15
@@ -39,7 +45,16 @@ const FASTEST_PLAYED := 2.0
 const FASTEST := 20.0
 ## The host tells the guests with this number that the match is over for everybody.
 const FAREWELL := 1
-const LARGEST_STATE := 1 << 29
+## Nothing that arrives may be larger than this: before somebody has said who they are, from guests, and a world unpacked.
+const LARGEST_HELLO := 2048
+const LARGEST_WORDS := 1 << 16
+const LARGEST_STATE := 1 << 28
+const MOST_EARLY := 1 << 16
+## What a guest may send: [how much at once, how much of it comes back every second]. Whoever sends far too much has to go,
+## and of the rest only as much is heard as people can do.
+const LIMITS := {"messages": [3000.0, 600.0], "bytes": [2097152.0, 262144.0], "say": [8.0, 1.0], "flare": [6.0, 1.0], "pause": [6.0, 0.5], "ready": [10.0, 2.0], "wish": [20.0, 5.0], "come": [6.0, 0.2]}
+## Longer than this, in microseconds, the picture does not wait for messages.
+const MOST_LISTENING := 12000
 
 enum Role { NONE, HOST, GUEST }
 
@@ -56,6 +71,10 @@ var setup: MatchSetup
 var session: Session
 ## The match is being loaded or played.
 var running := false
+## Number of the match in the lobby: 0 for a match without it, -1 as long as the server has not said it.
+var match_id := 0
+## The way through routers, only for matches of the lobby.
+var crossing: Crossing
 ## Names of those who have stopped the match. It goes on when all of them want it to.
 var pausing: PackedStringArray = []
 
@@ -74,28 +93,56 @@ var _reported := 0
 var _tried := 0.0
 var _waits_for := ""
 var _router: Thread
+var _finishing: Array[Thread] = []               # threads of earlier matches that still talk to the router
+var _router_unit: UPNP                           # the router that lets others in
+var _router_address := ""
+var _server: Array = []                          # addresses and port of the lobby
+var _server_port := 0
+var _tickets := {}                               # for the host: ticket -> {name, rating, role} of people whom the lobby has announced
+var _ticket := ""                                # for a guest: the own one
+var _knocks := 0                                 # how often it has asked again because the host was loading
+var _inner_port := 0                             # where the host seems to be when the way leads through `crossing`
 ## The host has already given the sign to begin.
 var _may_go := false
 var _known_maps := {}                           # peer -> own map of the host that it knows
 var _last_places := {}                          # name -> place in the setup, for those who come back
 var _banned: PackedStringArray = []              # names, keys and addresses
 var _heard := {}                                 # peer -> when something came from there
+var _shy := {}                                   # peer that has not said yet who it is -> since when
+var _left := {}                                  # what somebody may still send: name of the limit and who -> [amount, when]
+var _nonce := ""                                 # of this match, so that no host learns how guests show themselves to others
+var _sent: Array = []                            # marks of the own orders that have not come back in a turn yet
+var _sent_before: Array = []                     # the same from before the world was loaded anew
+var _sent_in := 0                                # number of the match in the lobby that they belong to
+var _settles := 0                                # turns in which orders from before may still come, and whether they are known
+var _remembers := true
 var _since_measured := 0.0
 
 
 func _exit_tree() -> void:
 	close()
+	for thread in _finishing:
+		thread.wait_to_finish()
 
 
 # Connection
 
 
-## Wait for others. Returns what went wrong.
-func open(name: String, for_port: int, secret: String) -> String:
+## Wait for others. In a match of the lobby everybody comes through `crossing`. Returns what went wrong.
+func open(name: String, for_port: int, secret: String, in_lobby := false) -> String:
 	close()
 	_connection = ENetConnection.new()
-	if _connection.create_host_bound("*", for_port, MOST_PEOPLE, CHANNELS) != OK:
+	if in_lobby:
+		crossing = Crossing.new()
+		crossing.use_server(_server, _server_port)
+		if not crossing.open(for_port):
+			close()
+			return "net.problem.port"
+		for_port = crossing.port
+		match_id = -1
+	if _connection.create_host_bound("127.0.0.1" if in_lobby else "*", 0 if in_lobby else for_port, MOST_PEOPLE + MOST_SHY, CHANNELS) != OK:
 		_connection = null
+		close()
 		return "net.problem.port"
 	_connection.compress(ENetConnection.COMPRESS_RANGE_CODER)
 	role = Role.HOST
@@ -104,10 +151,18 @@ func open(name: String, for_port: int, secret: String) -> String:
 	port = for_port
 	my_id = "p1"
 	_next_id = 2
-	people = {my_id: _person(my_id, MatchSetup.my_name(), _key())}
+	_nonce = Crypto.new().generate_random_bytes(12).hex_encode()
+	people = {my_id: _person(my_id, MatchSetup.my_name(), "")}
 	people[my_id].ready = STAYS_READY
-	_search = PacketPeerUDP.new()
-	_search.bind(SEARCH_PORT)
+	if in_lobby:
+		people[my_id].merge({"name": _online().my_name(), "rating": _online().me.rating}, true)
+		if not Main.app.testing():
+			open_router(func(outer: String) -> void:
+				if outer != "" and hosts() and match_id > 0:
+					_online().show_match_again())
+	else:
+		_search = PacketPeerUDP.new()
+		_search.bind(SEARCH_PORT)
 	return ""
 
 
@@ -131,17 +186,169 @@ func join(at: String, for_port: int, secret: String) -> String:
 	return ""
 
 
+## Join a match of the lobby. The server tells both sides how they reach each other.
+func join_in_lobby(id: int, name: String, secret: String) -> String:
+	close()
+	_connection = ENetConnection.new()
+	crossing = Crossing.new()
+	crossing.use_server(_server, _server_port)
+	if not crossing.open(0) or _connection.create_host_bound("127.0.0.1", 0, 1, CHANNELS) != OK:
+		_connection = null
+		close()
+		return "net.problem.port"
+	_connection.compress(ENetConnection.COMPRESS_RANGE_CODER)
+	role = Role.GUEST
+	match_id = id
+	title = name
+	password = secret
+	_tried = 0.0
+	_knocks = 0
+	_knock()
+	return ""
+
+
+## Ask the host of a match in the lobby to be let in.
+func _knock() -> void:
+	_online().say({"do": "join", "id": match_id, "proof": proof_of(match_id, password), "locals": Array(outside_addresses()), "port": crossing.port})
+
+
+static func _online() -> Online:
+	return Main.app.online
+
+
+## Shows that somebody knows the password of a match without telling it.
+static func proof_of(id: int, secret: String) -> String:
+	return ("%d:%s" % [id, secret]).sha256_text() if secret != "" else ""
+
+
+## The same for a match without the lobby. Whoever overhears it cannot use it for another match.
+static func word_of(nonce: String, secret: String) -> String:
+	return ("%s:%s" % [nonce, secret]).sha256_text() if secret != "" else ""
+
+
+func use_server(addresses: Array, at: int) -> void:
+	_server = addresses
+	_server_port = at
+	if crossing:
+		crossing.use_server(addresses, at)
+
+
+## The lobby has put the own match on its list.
+func on_hosting(message: Dictionary) -> void:
+	if role != Role.HOST or crossing == null:
+		_online().say({"do": "unhost"})
+		return
+	match_id = int(message.id)
+	title = message.title
+	crossing.show_itself(message.token)
+	changed.emit()
+
+
+## The server has seen from which address this computer speaks.
+func on_outside() -> void:
+	if crossing:
+		crossing.was_seen()
+
+
+## Somebody in the lobby wants to join. Returns why that is not possible, or an empty text.
+func answer_knock(knock: Dictionary) -> String:
+	if role != Role.HOST or crossing == null:
+		return "net.problem.host_left"
+	var key := _account_key(knock.name)
+	# Whoever has been here before does not need the password again.
+	var may_enter: bool = password == "" or knock.proof == proof_of(match_id, password) or running and _known(key) != ""
+	var problem := _refusal(knock.name, key, "", may_enter, knock.proof == "")
+	if problem == "":
+		_tickets[knock.ticket] = {"name": knock.name, "rating": knock.rating, "role": knock.role}
+	return problem
+
+
+func on_joining(message: Dictionary) -> void:
+	if role == Role.GUEST and crossing and match_id == int(message.id):
+		_ticket = message.ticket
+		crossing.show_itself(message.token)
+
+
+func on_way(way: Dictionary) -> void:
+	if crossing == null or match_id != int(way.id):
+		return
+	if role == Role.HOST:
+		if _tickets.has(way.ticket):
+			crossing.connect_side(way, _connection.get_local_port())
+	elif way.ticket == _ticket and _inner_port == 0:
+		_inner_port = crossing.connect_side(way)
+
+
+func on_refused(message: Dictionary) -> void:
+	if role != Role.GUEST or match_id != int(message.id) or _tried < 0.0:
+		return
+	if message.why == "net.problem.loading" and _knocks < MOST_KNOCKS:
+		# The host will be ready in a moment.
+		_knocks += 1
+		var mine := _connection
+		await get_tree().create_timer(2.0).timeout
+		if _connection == mine and _connection != null:
+			_tried = 0.0
+			_knock()
+	else:
+		_end({"no_answer": "net.problem.nobody", "no_match": "net.problem.host_left"}.get(str(message.why), _reason(str(message.why))))
+
+
+## In the lobby everybody is known by the name of the account.
+static func _account_key(name: String) -> String:
+	return "lobby:" + name.to_lower()
+
+
+## Addresses that the server cannot see: those inside the house, the lasting ones of IPv6, and the one that the router has told.
+func outside_addresses() -> PackedStringArray:
+	var found := own_addresses().slice(0, 4)
+	var lasting := Array(IP.get_local_addresses()).filter(func(a: String) -> bool: return a.contains(":") and a.left(1) in ["2", "3"] and not a.begins_with("2001:0:"))
+	found.append_array(PackedStringArray(lasting.slice(0, 2)))
+	if _router_address != "":
+		found.append(_router_address)
+	return found
+
+
+func outside_port() -> int:
+	return crossing.port if crossing else port
+
+
+## The map of the running match, which may have been chosen by chance.
+func played_map() -> String:
+	return _what.get("map", setup.map if setup else "")
+
+
+## The name as it stands in the match, with the rating of the lobby behind it.
+func shown_name(who: String) -> String:
+	var rating: Variant = people[who].get("rating")
+	return "%s (%d)" % [people[who].name, rating] if rating != null else people[who].name
+
+
+static func without_rating(name: String) -> String:
+	var at := name.rfind(" (")
+	return name.left(at) if at > 0 and name.ends_with(")") and name.substr(at + 2).trim_suffix(")").is_valid_int() else name
+
+
 func close() -> void:
 	if _connection:
 		for peer: ENetPacketPeer in _connection.get_peers():
 			if peer.is_active():
 				peer.peer_disconnect_now(FAREWELL if role == Role.HOST else 0)
+		if crossing:
+			crossing.pump()
 		_connection.destroy()
+	_close_router()
+	if crossing:
+		crossing.close()
+		crossing = null
+	if match_id != 0 and role == Role.HOST:
+		_online().say({"do": "unhost"})
+	match_id = 0
+	_tickets.clear()
+	_ticket = ""
+	_inner_port = 0
 	if _search:
 		_search.close()
-	if _router:
-		_router.wait_to_finish()
-		_router = null
 	_connection = null
 	_search = null
 	_host_peer = null
@@ -157,6 +364,10 @@ func close() -> void:
 	_last_places.clear()
 	_banned.clear()
 	_heard.clear()
+	_shy.clear()
+	_left.clear()
+	_nonce = ""
+	my_id = ""
 	if role == Role.GUEST:
 		Maps.reload()
 	role = Role.NONE
@@ -165,18 +376,19 @@ func close() -> void:
 	setup = null
 
 
-## A number that only this computer knows, to recognise somebody who comes back.
-static func _key() -> String:
+## By this a host recognises somebody who comes back. It is made of a number that only this computer knows, and different in every
+## match, so that no host can pretend to be a guest somewhere else.
+static func _key(nonce: String) -> String:
 	var key := str(Settings.value("net_key"))
 	if key == "":
 		key = Crypto.new().generate_random_bytes(12).hex_encode()
 		Settings.put("net_key", key)
 	# Several copies of the game on one computer are different people.
-	return key + (str(OS.get_process_id()) if OS.has_feature("editor") else "")
+	return (key + (str(OS.get_process_id()) if OS.has_feature("editor") else "") + ":" + nonce).sha256_text()
 
 
 func _person(who: String, name: String, key: String) -> Dictionary:
-	return {"who": who, "name": name, "key": key, "ready": NOT_READY, "number": -1, "loaded": false, "done": 0, "ping": 0, "silent": 0, "here": true}
+	return {"who": who, "name": name, "rating": null, "key": key, "ready": NOT_READY, "number": -1, "loaded": false, "done": 0, "ping": 0, "silent": 0, "here": true}
 
 
 func hosts() -> bool:
@@ -188,7 +400,7 @@ func me() -> Dictionary:
 
 
 func name_of(who: String) -> String:
-	return people[who].name if people.has(who) else who
+	return people[who].name if people.has(who) else "?"
 
 
 ## Everybody but the one who sits here, as the setup page lists them.
@@ -225,27 +437,46 @@ func watches(who: String) -> bool:
 
 
 func _process(delta: float) -> void:
+	for thread in _finishing.duplicate():
+		if not thread.is_alive():
+			thread.wait_to_finish()
+			_finishing.erase(thread)
 	if _connection == null:
 		return
-	while _connection:
+	if crossing:
+		crossing.pump()
+		if role == Role.GUEST and _host_peer == null and _inner_port > 0 and crossing.reaches(_inner_port):
+			_host_peer = _connection.connect_to_host("127.0.0.1", _inner_port, CHANNELS)
+	var begun := Time.get_ticks_usec()
+	while _connection and Time.get_ticks_usec() - begun < MOST_LISTENING:
 		var event := _connection.service()
 		match event[0]:
 			ENetConnection.EVENT_CONNECT:
-				if role == Role.GUEST:
+				if role == Role.HOST:
+					_on_stranger(event[1])
+				elif event[1] == _host_peer:
 					_tried = -1.0
 					_host_peer.set_timeout(0, 8000, 20000)
-					_send(_host_peer, ["hello", PROTOCOL, _version(), MatchSetup.my_name(), _key(), password])
+					_begin_to_speak()
+				else:
+					(event[1] as ENetPacketPeer).reset()
 			ENetConnection.EVENT_DISCONNECT:
-				_on_gone(event[1], event[2])
+				if role == Role.HOST or event[1] == _host_peer:
+					_on_gone(event[1], event[2])
 			ENetConnection.EVENT_RECEIVE:
-				_heard[event[1]] = Time.get_ticks_msec()
-				_on_packet(event[1], (event[1] as ENetPacketPeer).get_packet())
+				var packet: PackedByteArray = (event[1] as ENetPacketPeer).get_packet()
+				if role == Role.HOST or event[1] == _host_peer:
+					_heard[event[1]] = Time.get_ticks_msec()
+					_on_packet(event[1], packet)
 			_:
 				break
+	if crossing:
+		crossing.pump()
 	if role == Role.GUEST and _tried >= 0.0:
 		_tried += delta
-		if _tried > 8.0:
-			_end("net.problem.nobody")
+		# The host may be loading something, and the best way has to be found first.
+		if _tried > (25.0 if crossing else 8.0):
+			_end("net.problem.no_way" if crossing else "net.problem.nobody")
 			return
 	_answer_searchers()
 	_since_measured += delta
@@ -254,9 +485,14 @@ func _process(delta: float) -> void:
 		_measure()
 	if role == Role.HOST:
 		_look_after()
+		for peer: ENetPacketPeer in _shy.keys():
+			if Time.get_ticks_msec() - int(_shy[peer]) > SHYNESS:
+				_shy.erase(peer)
+				peer.peer_disconnect_now()
 	elif role == Role.GUEST and session and session.game:
 		var orders: PackedByteArray = session.game.take_orders()
 		if not orders.is_empty():
+			_sent.append_array(Array(session.game.marks_of(orders, 0)))
 			_send(_host_peer, ["orders", orders])
 
 
@@ -282,26 +518,81 @@ func _peer_of(who: String) -> ENetPacketPeer:
 
 
 func _end(reason: String) -> void:
+	var id := match_id
 	close()
-	ended.emit(reason)
+	ended.emit(reason, id)
 
 
 # Messages
 
 
+## Somebody has connected and should say now who it is.
+func _on_stranger(peer: ENetPacketPeer) -> void:
+	var from := peer.get_remote_address()
+	var same: Array = _shy.keys().filter(func(p: ENetPacketPeer) -> bool: return p.get_remote_address() == from)
+	# In a match of the lobby everybody seems to be on this computer.
+	if crossing == null and same.size() >= MOST_SHY_FROM_ONE or _shy.size() >= MOST_SHY:
+		peer.peer_disconnect_now()
+		return
+	_shy[peer] = Time.get_ticks_msec()
+	_send(peer, ["match", _nonce])
+
+
+## The host says first which match this is. One of an earlier version does not, and will tell that it is a different one.
+func _begin_to_speak() -> void:
+	var mine := _connection
+	await get_tree().create_timer(5.0).timeout
+	if _connection == mine and _connection != null and _nonce == "":
+		_say_hello("")
+
+
+func _say_hello(nonce: String) -> void:
+	# In a match of the lobby the ticket says everything, and the password has been proved before.
+	_send(_host_peer, ["hello", PROTOCOL, _version(), "", "", "", _ticket] if crossing else ["hello", PROTOCOL, _version(), MatchSetup.my_name(), _key(nonce), word_of(nonce, password), ""])
+
+
 func _on_packet(peer: ENetPacketPeer, bytes: PackedByteArray) -> void:
+	if role == Role.HOST:
+		if not _peers.has(peer):
+			var hello: Variant = bytes_to_var(bytes) if bytes.size() <= LARGEST_HELLO else null
+			if hello is Array and not hello.is_empty() and hello[0] is String and hello[0] == "hello" and _fits(hello, [TYPE_STRING, TYPE_INT, TYPE_STRING, TYPE_STRING, TYPE_STRING, TYPE_STRING, TYPE_STRING]) and _shy.erase(peer):
+				_welcome(peer, hello)
+			return
+		var who: String = _peers[peer]
+		if people[who].get("sent_away", false):
+			return
+		if bytes.size() > LARGEST_WORDS or not _may("messages", who) or not _may("bytes", who, bytes.size()):
+			_send_away(who, "net.problem.flood", "net.was_flooding")
+			return
 	# Texts and numbers only; whatever else somebody sends is thrown away.
 	var message: Variant = bytes_to_var(bytes)
 	if not message is Array or message.is_empty() or not message[0] is String:
 		return
 	if role == Role.HOST:
-		if not _peers.has(peer):
-			if message[0] == "hello" and _fits(message, [TYPE_STRING, TYPE_INT, TYPE_STRING, TYPE_STRING, TYPE_STRING, TYPE_STRING]):
-				_welcome(peer, message)
-			return
 		_from_guest(peer, _peers[peer], message)
 	else:
 		_from_host(message)
+
+
+## Whether somebody may still do something, see LIMITS.
+func _may(what: String, who: String, amount := 1.0) -> bool:
+	var limit: Array = LIMITS[what]
+	var now := Time.get_ticks_msec() / 1000.0
+	var name := what + " " + who
+	var left: Array = _left.get(name, [limit[0], now])
+	var have := minf(left[0] + (now - left[1]) * limit[1], limit[0])
+	_left[name] = [have - amount if have >= amount else have, now]
+	return have >= amount
+
+
+## A reason that this version knows. Whatever else the other side writes is not shown.
+static func _reason(key: String) -> String:
+	return key if key.begins_with("net.problem.") and Texts.of(key) != key else "net.problem.host_left"
+
+
+## What somebody else has written, in one line and without signs that would change its look.
+static func _plain(text: Variant, longest := 60) -> String:
+	return str(text).replace("[", "(").replace("]", ")").strip_escapes().left(longest)
 
 
 static func _fits(message: Array, types: Array) -> bool:
@@ -319,6 +610,13 @@ func _welcome(peer: ENetPacketPeer, hello: Array) -> void:
 		_send(peer, ["no", problem])
 		peer.peer_disconnect_later()
 		return
+	var rating: Variant = null
+	if crossing:
+		# Who somebody is has been checked by the lobby.
+		var ticket: Dictionary = _tickets[hello[6]]
+		hello[3] = ticket.name
+		hello[4] = _account_key(ticket.name)
+		rating = ticket.rating
 	var who := _known(hello[4])
 	if who != "" and people[who].here:
 		# Back again before the end of the old connection was noticed.
@@ -330,6 +628,7 @@ func _welcome(peer: ENetPacketPeer, hello: Array) -> void:
 		who = "p%d" % _next_id
 		_next_id += 1
 		people[who] = _person(who, _free_name(hello[3]), hello[4])
+	people[who].rating = rating if rating == null else int(rating)
 	people[who].here = true
 	people[who].ready = NOT_READY
 	_peers[peer] = who
@@ -350,17 +649,29 @@ func _welcome(peer: ENetPacketPeer, hello: Array) -> void:
 func _objection(peer: ENetPacketPeer, hello: Array) -> String:
 	if hello[1] != PROTOCOL or hello[2] != _version():
 		return "net.problem.version"
-	if hello[4] in _banned or peer.get_remote_address() in _banned or (hello[3] as String).to_lower() in _banned:
+	# Everybody who comes gets the whole world, which takes this computer some time.
+	if running and not _may("come", _account_key(_tickets[hello[6]].name) if crossing and _tickets.has(hello[6]) else peer.get_remote_address()):
+		return "net.problem.often"
+	if crossing:
+		if not _tickets.has(hello[6]):
+			return "net.problem.lobby_only"
+		var name: String = _tickets[hello[6]].name
+		return _refusal(name, _account_key(name), "", true, false)
+	return _refusal(hello[3], hello[4], peer.get_remote_address(), password == "" or hello[5] == word_of(_nonce, password), hello[5] == "")
+
+
+func _refusal(name: String, key: String, from: String, may_enter: bool, said_nothing: bool) -> String:
+	if key in _banned or from in _banned or name.to_lower() in _banned:
 		return "net.problem.banned"
-	if password != "" and hello[5] != password:
-		return "net.problem.needs_password" if hello[5] == "" else "net.problem.password"
+	if not may_enter:
+		return "net.problem.needs_password" if said_nothing else "net.problem.password"
 	if _peers.size() >= MOST_PEOPLE - 1:
 		return "net.problem.full"
 	if not running:
 		return ""
 	if session == null or not _may_go:
 		return "net.problem.loading"
-	var who := _known(hello[4])
+	var who := _known(key)
 	if who == "" and str(Settings.value("net_late")) == "nobody":
 		return "net.problem.late"
 	# There is always room for those who play.
@@ -373,21 +684,22 @@ func _objection(peer: ENetPacketPeer, hello: Array) -> String:
 ## The short name of somebody who has been here before.
 func _known(key: String) -> String:
 	for who: String in people:
-		if people[who].key == key and who != my_id:
+		if key != "" and people[who].key == key and who != my_id:
 			return who
 	return ""
 
 
 ## The place for somebody who comes: the one from before, the one with this name in a stored match, or the first without a person.
 func _place_for(name: String) -> int:
-	if str(Settings.value("net_assign")) == "nobody":
+	var wanted := str(Settings.value("net_assign"))
+	if wanted == "nobody" or wanted == "buddies" and crossing and not _online().is_buddy(name):
 		return -1
 	var free := range(setup.players.size()).filter(_is_free)
 	if _last_places.get(name, -1) in free:
 		return _last_places[name]
 	if not setup.stored.is_empty():
 		for i: int in free:
-			if setup.players[i].name == name:
+			if without_rating(setup.players[i].name) == name:
 				return i
 	return free[0] if not free.is_empty() else -1
 
@@ -399,7 +711,7 @@ func _is_free(place: int) -> bool:
 
 ## Names may not pretend to be somebody else's or contain formatting.
 func _free_name(wanted: String) -> String:
-	var name := wanted.replace("[", "(").replace("]", ")").strip_edges().strip_escapes().left(LONGEST_NAME)
+	var name := _plain(wanted, LONGEST_NAME).strip_edges()
 	if name == "":
 		name = "?"
 	var free := name
@@ -412,6 +724,8 @@ func _free_name(wanted: String) -> String:
 
 func _from_guest(peer: ENetPacketPeer, who: String, message: Array) -> void:
 	var person: Dictionary = people[who]
+	if LIMITS.has(message[0]) and not _may(message[0], who):
+		return
 	match message[0]:
 		"say" when _fits(message, [TYPE_STRING, TYPE_STRING, TYPE_INT]):
 			_pass_on(who, (message[1] as String).strip_escapes().left(LONGEST_TEXT), message[2])
@@ -438,70 +752,168 @@ func _from_guest(peer: ENetPacketPeer, who: String, message: Array) -> void:
 			_flare(who, message[1])
 
 
+## What the host may say, and of which types it consists.
+const WORDS_OF_HOST := {
+	"match": [TYPE_STRING, TYPE_STRING], "no": [TYPE_STRING, TYPE_STRING], "welcome": [TYPE_STRING, TYPE_STRING, TYPE_STRING], "map": [TYPE_STRING, TYPE_STRING, TYPE_DICTIONARY, TYPE_PACKED_BYTE_ARRAY],
+	"lobby": [TYPE_STRING, TYPE_DICTIONARY, TYPE_DICTIONARY], "said": [TYPE_STRING, TYPE_STRING, TYPE_STRING, TYPE_INT], "notice": [TYPE_STRING, TYPE_STRING, TYPE_STRING], "prepare": [TYPE_STRING, TYPE_DICTIONARY],
+	"turn": [TYPE_STRING, TYPE_INT, TYPE_PACKED_BYTE_ARRAY], "go": [TYPE_STRING], "wait": [TYPE_STRING, TYPE_STRING], "pause": [TYPE_STRING, TYPE_STRING, TYPE_BOOL, TYPE_PACKED_STRING_ARRAY],
+	"speed": [TYPE_STRING, TYPE_FLOAT], "flare": [TYPE_STRING, TYPE_INT, TYPE_VECTOR3], "links": [TYPE_STRING, TYPE_DICTIONARY]}
+
+
 func _from_host(message: Array) -> void:
+	if not _fits(message, WORDS_OF_HOST.get(message[0], [])):
+		return
 	match message[0]:
+		"match" when my_id == "" and _nonce == "":
+			_nonce = message[1].left(64) if message[1] != "" else "?"
+			_say_hello(message[1].left(64))
 		"no":
-			_end(message[1])
-		"welcome":
+			_end(_reason(message[1]))
+		"welcome" when my_id == "":
 			my_id = message[1]
-			title = message[2]
+			title = _plain(message[2])
 		"map":
 			Maps.add_guest(message[1], message[2], message[3])
-		"lobby":
-			people = message[1]
+		"lobby" when my_id != "":
+			var list := _sound_people(message[1])
+			if not list.has(my_id):
+				return
+			people = list
 			if not running:
 				if setup == null:
 					setup = MatchSetup.new(true)
 				setup.take_from_net(message[2], my_id)
 			changed.emit()
 		"said":
-			said.emit(message[1], message[2], message[3])
+			said.emit(message[1], message[2].strip_escapes().left(LONGEST_TEXT), message[3])
 		"notice":
-			noticed.emit(Texts.of(message[1]).replace("%s", message[2]))
-		"prepare":
+			if message[1].begins_with("net."):
+				noticed.emit(Texts.of(message[1]).replace("%s", _plain(message[2])))
+		"prepare" when my_id != "":
+			var what := _sound_match(message[1])
+			if what.is_empty():
+				_end("net.problem.nonsense")
+				return
 			running = true
 			session = null
 			_may_go = false
 			_waits_for = ""
 			_early.clear()
 			_reported = 0
-			_what = message[1]
+			_what = what
 			pausing = _what.pausing
-			for part: String in ["map_bytes", "state"]:
-				_what[part] = _unpack(_what[part])
+			_expect_orders()
 			beginning.emit(_what)
 		"turn":
+			_check_orders(message[2])
 			if session and session.game:
 				session.game.feed(message[1], message[2])
-			else:
+			elif _early.size() < MOST_EARLY:
 				_early.append([message[1], message[2]])
 		"go":
 			_may_go = true
+			_settles = 1
 			_show_state()
 		"wait":
-			_waits_for = message[1]
+			_waits_for = _plain(message[1])
 			_show_state()
 		"pause":
-			pausing = message[3]
-			noticed.emit(Texts.of("net.paused" if message[2] else "net.unpaused") % message[1])
+			pausing = _plain_names(message[3])
+			noticed.emit(Texts.of("net.paused" if message[2] else "net.unpaused") % _plain(message[1]))
 			_show_state()
 		"speed":
 			if session:
-				session.game.set_speed(message[1])
+				session.game.set_speed(clampf(message[1], 0.0, FASTEST))
 		"flare":
-			if session:
+			if session and message[1] < session.game.player_count():
 				session.show_flare(message[1], message[2])
 		"links":
-			for who: String in message[1]:
-				if people.has(who):
-					people[who].merge({"ping": message[1][who][0], "silent": message[1][who][1]}, true)
+			for who: Variant in message[1]:
+				var link: Variant = message[1][who]
+				if people.has(who) and link is Array and _fits(link, [TYPE_INT, TYPE_INT]):
+					people[who].merge({"ping": link[0], "silent": link[1]}, true)
+
+
+static func _plain_names(list: PackedStringArray) -> PackedStringArray:
+	return PackedStringArray(Array(list.slice(0, MOST_PEOPLE)).map(func(n: String) -> String: return _plain(n)))
+
+
+## The people as the host tells them, without anything that does not belong there.
+func _sound_people(list: Dictionary) -> Dictionary:
+	var sound := {}
+	for who: Variant in list:
+		var told: Variant = list[who]
+		if not who is String or not told is Dictionary or sound.size() >= MOST_PEOPLE:
+			continue
+		var person := _person(who.left(12), "?", "")
+		for part: String in person:
+			if told.has(part) and (typeof(told[part]) == typeof(person[part]) or part == "rating" and told[part] is int):
+				person[part] = told[part]
+		person.who = who
+		person.name = _plain(person.name, 40)
+		person.ready = clampi(person.ready, NOT_READY, STAYS_READY)
+		person.number = clampi(person.number, -1, MatchSetup.MOST_PLAYERS)
+		sound[who] = person
+	return sound
+
+
+## The match that the host wants to begin, or nothing if it makes no sense.
+static func _sound_match(told: Dictionary) -> Dictionary:
+	var sound := {"map": "", "settings": "", "title": "", "speed": 1.0, "viewer": -1, "pausing": PackedStringArray()}
+	for part: String in sound:
+		if typeof(told.get(part)) != typeof(sound[part]):
+			return {}
+		sound[part] = told[part]
+	if not Maps.sounds_right(sound.map) or sound.settings != "" and not JSON.parse_string(sound.settings) is Dictionary:
+		return {}
+	sound.title = _plain(sound.title, 80)
+	sound.speed = clampf(sound.speed, 0.0, FASTEST)
+	sound.viewer = clampi(sound.viewer, -1, MatchSetup.MOST_PLAYERS)
+	sound.pausing = _plain_names(sound.pausing)
+	for part: String in ["map_bytes", "state"]:
+		var packed: Variant = told.get(part)
+		if not packed is Array or not _fits(packed, [TYPE_INT, TYPE_PACKED_BYTE_ARRAY]) or packed[0] >= LARGEST_STATE:
+			return {}
+		sound[part] = _unpack(packed)
+	return sound
+
+
+# Whether the host is honest
+
+
+## The world is loaded anew. Orders from before may already be part of it, may still come, or are lost.
+func _expect_orders() -> void:
+	_remembers = _sent_in == match_id
+	_sent_before = _sent_before + _sent if _remembers else []
+	_sent = []
+	_sent_in = match_id
+	_settles = MOST_EARLY
+
+
+## The orders of the player who sits here have to come back from the host just as they were sent, and none besides.
+func _check_orders(orders: PackedByteArray) -> void:
+	var number: int = me().get("number", -1)
+	if number > 0 and match_id > 0:
+		for mark: int in ClassDB.class_call_static("Game", "marks_of", orders, number):
+			if not _sent.is_empty() and _sent[0] == mark:
+				_sent.remove_at(0)
+			elif _settles > 0 and mark in _sent_before:
+				_sent_before = _sent_before.slice(_sent_before.find(mark) + 1)
+			elif _settles <= 0 or _remembers:
+				forged.emit()
+				return
+	if _settles > 0:
+		_settles -= 1
+		if _settles == 0:
+			_sent_before.clear()
 
 
 func _on_gone(peer: ENetPacketPeer, farewell := 0) -> void:
 	if role == Role.GUEST:
-		_end("net.problem.nobody" if _tried >= 0.0 else "net.problem.host_left" if farewell == FAREWELL else "net.problem.lost")
+		_end(("net.problem.no_way" if crossing else "net.problem.nobody") if _tried >= 0.0 else "net.problem.host_left" if farewell == FAREWELL else "net.problem.lost")
 		return
 	_heard.erase(peer)
+	_shy.erase(peer)
 	if not _peers.has(peer):
 		return
 	var who: String = _peers[peer]
@@ -617,7 +1029,9 @@ func _send_away(who: String, reason: String, news: String) -> void:
 	if role != Role.HOST or peer == null:
 		return
 	if news == "net.was_banned":
-		_banned.append_array([people[who].key, people[who].name.to_lower(), peer.get_remote_address()])
+		_banned.append_array([people[who].key, people[who].name.to_lower()])
+		if crossing == null:
+			_banned.append(peer.get_remote_address())
 	announce(news, people[who].name, who)
 	people[who].sent_away = true
 	_send(peer, ["no", reason])
@@ -938,11 +1352,38 @@ func open_router(answer: Callable) -> void:
 	if _router:
 		return
 	_router = Thread.new()
-	var wanted := port
+	var wanted := outside_port()
 	_router.start(func() -> void:
 		var router := UPNP.new()
-		var address := ""
+		var outer := ""
 		if router.discover(2000, 2, "InternetGatewayDevice") == UPNP.UPNP_RESULT_SUCCESS and router.get_gateway() and router.get_gateway().is_valid_gateway():
 			if router.add_port_mapping(wanted, wanted, "Zero Aeterna", "UDP", 6 * 3600) == UPNP.UPNP_RESULT_SUCCESS or router.add_port_mapping(wanted, wanted, "Zero Aeterna", "UDP") == UPNP.UPNP_RESULT_SUCCESS:
-				address = router.query_external_address()
-		answer.call_deferred(address))
+				outer = router.query_external_address()
+		_on_router.call_deferred(router, wanted, outer, answer))
+
+
+func _on_router(router: UPNP, wanted: int, outer: String, answer: Callable) -> void:
+	if role == Role.HOST and outside_port() == wanted:
+		_router_unit = router if outer != "" else null
+		_router_address = outer
+		answer.call(outer)
+	elif outer != "":
+		# The match is over already.
+		_shut(router, wanted)
+
+
+## The router closes the way in again when the match is over.
+func _close_router() -> void:
+	if _router:
+		_finishing.append(_router)
+		_router = null
+	if _router_unit:
+		_shut(_router_unit, outside_port())
+	_router_unit = null
+	_router_address = ""
+
+
+func _shut(router: UPNP, at: int) -> void:
+	var thread := Thread.new()
+	thread.start(func() -> void: router.delete_port_mapping(at, "UDP"))
+	_finishing.append(thread)
