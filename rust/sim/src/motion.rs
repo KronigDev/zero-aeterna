@@ -379,9 +379,10 @@ impl<'a> Around<'a> {
 
     fn units(&self, from: (i32, i32), to: (i32, i32)) -> impl Iterator<Item = (Id, &Mark)> {
         let n = self.per_side;
-        (from.1.max(0)..=to.1.min(n - 1)).flat_map(move |z| {
+        let inside = move |at: i32| at.clamp(0, n - 1);
+        (inside(from.1)..=inside(to.1)).flat_map(move |z| {
             let row = z * n;
-            &self.members[self.starts[(row + from.0.max(0)) as usize] as usize..self.starts[(row + to.0.min(n - 1)) as usize + 1] as usize]
+            &self.members[self.starts[(row + inside(from.0)) as usize] as usize..self.starts[(row + inside(to.0).max(inside(from.0))) as usize + 1] as usize]
         }).map(|&id| (id, &self.marks[id as usize]))
     }
 

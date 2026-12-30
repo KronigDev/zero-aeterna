@@ -11,6 +11,7 @@ use crate::town::Rally;
 use crate::work::{BESIDE, Order, Task};
 use crate::world::{Event, GAIA, World};
 use serde::{Deserialize, Serialize};
+use std::collections::BTreeSet;
 use std::sync::Arc;
 
 /// What enemies to look for on the way; the lists of classes are written like `Structure Unit+!Animal`.
@@ -146,6 +147,115 @@ pub enum Command {
     Cheat(Cheat),
     /// A lesson of a tutorial has been read.
     Ready,
+}
+
+/// So many things one can have in mind for later.
+pub(crate) const MOST_QUEUED: usize = 500;
+/// How far outside of the map a place may be. Clicks just beside it are fine.
+const BESIDE_THE_MAP: i32 = 100;
+
+impl Command {
+    /// Orders come from other computers, and those may send anything. Bring what makes no sense into the range that the
+    /// rules can deal with; false if there is nothing to save. `side` is the length of the map.
+    pub fn tidy(&mut self, side: i32) -> bool {
+        const MOST_IDS: usize = 5000;
+        const MOST_TEXT: usize = 500;
+        let on_map = |place: &mut Vec2| {
+            let (from, to) = (Fixed::int(-BESIDE_THE_MAP), Fixed::int(side + BESIDE_THE_MAP));
+            *place = Vec2::new(place.x.clamp(from, to), place.z.clamp(from, to));
+        };
+        let turned = |angle: &mut Fixed| *angle = (*angle).clamp(PI * -8, PI * 8);
+        let short = |text: &str| text.len() <= MOST_TEXT;
+        let hunts = |hunt: &Hunt| hunt.veto.len() <= MOST_IDS && hunt.only.as_deref().is_none_or(short) && hunt.except.as_deref().is_none_or(short);
+        match self {
+            Self::Units { ids, duty, formation, .. } => {
+                let fine = match duty {
+                    Duty::Walk(place) | Duty::TreasureNear(place) => {
+                        on_map(place);
+                        true
+                    }
+                    Duty::AttackWalk(place, hunt) | Duty::Patrol(place, hunt) | Duty::CallToArms(place, hunt) => {
+                        on_map(place);
+                        hunts(hunt)
+                    }
+                    Duty::GatherNear { place, resource, kind } => {
+                        on_map(place);
+                        short(resource) && short(kind)
+                    }
+                    Duty::Trade { route, .. } => {
+                        route.iter_mut().for_each(on_map);
+                        route.len() <= MOST_QUEUED
+                    }
+                    _ => true,
+                };
+                fine && ids.len() <= MOST_IDS && formation.as_deref().is_none_or(short)
+            }
+            Self::Spread { places, hunt, .. } => {
+                places.iter_mut().for_each(|p| on_map(&mut p.1));
+                places.len() <= MOST_IDS && hunt.as_ref().is_none_or(hunts)
+            }
+            Self::Formation { ids, name } => ids.len() <= MOST_IDS && short(name),
+            Self::Train { ids, kind, count, .. } => {
+                *count = (*count).min(10_000);
+                ids.len() <= MOST_IDS && short(kind)
+            }
+            Self::Research { name, .. } => short(name),
+            Self::Construct { ids, kind, place, angle, formation, .. } => {
+                on_map(place);
+                turned(angle);
+                ids.len() <= MOST_IDS && short(kind) && formation.as_deref().is_none_or(short)
+            }
+            Self::Site { kind, place, angle, .. } => {
+                on_map(place);
+                turned(angle);
+                short(kind)
+            }
+            Self::Wall { ids, pieces, .. } => {
+                for piece in pieces.iter_mut() {
+                    on_map(&mut piece.place);
+                    turned(&mut piece.angle);
+                }
+                ids.len() <= MOST_IDS && pieces.len() <= MOST_QUEUED && pieces.iter().all(|p| short(&p.kind))
+            }
+            Self::Rally { ids, points, .. } => {
+                let fine = points.iter_mut().all(|p| {
+                    on_map(&mut p.place);
+                    match &p.errand {
+                        Errand::AttackWalk(hunt) | Errand::Patrol(hunt) => hunts(hunt),
+                        Errand::GatherNear { resource, kind } => short(resource) && short(kind),
+                        _ => true,
+                    }
+                });
+                fine && ids.len() <= MOST_IDS && points.len() <= MOST_QUEUED
+            }
+            Self::UnloadKind { holders: ids, group, .. } => ids.len() <= MOST_IDS && short(group),
+            Self::Upgrade { ids, kind } => ids.len() <= MOST_IDS && short(kind),
+            Self::BackToWork(ids)
+            | Self::RemoveGuard(ids)
+            | Self::CancelPack(ids)
+            | Self::LeaveTurret(ids)
+            | Self::Delete(ids)
+            | Self::UnloadAll(ids)
+            | Self::UnloadOwn(ids)
+            | Self::UnloadTurrets(ids)
+            | Self::CancelUpgrade(ids)
+            | Self::Stance { ids, .. }
+            | Self::Pack { ids, .. }
+            | Self::AutoQueue { ids, .. }
+            | Self::FocusFire { ids, .. }
+            | Self::Unload { ids, .. }
+            | Self::Alarm { ids, .. }
+            | Self::LockGate { ids, .. }
+            | Self::ShareDropsites { ids, .. }
+            | Self::Cheat(Cheat::Convert { ids, .. } | Cheat::Kill(ids) | Cheat::Promote(ids)) => ids.len() <= MOST_IDS,
+            Self::Cheat(Cheat::Create { kinds, count, .. }) => {
+                *count = (*count).min(1000);
+                kinds.len() <= 20 && kinds.iter().all(|k| short(k))
+            }
+            Self::Cheat(Cheat::Research(name)) => short(name),
+            _ => true,
+        }
+    }
 }
 
 /// Requests to players controlled by the computer.
@@ -477,7 +587,13 @@ impl World {
             Command::Ready => Ordered::Ready,
             _ => Ordered::Other,
         });
-        let own = |world: &Self, ids: &[Id]| ids.iter().copied().filter(|i| world.controls(player, *i)).collect::<Vec<Id>>();
+        // Nobody is meant twice, whatever has been sent.
+        let own = |world: &Self, ids: &[Id]| {
+            let mut found: Vec<Id> = Vec::with_capacity(ids.len());
+            let mut seen = BTreeSet::new();
+            found.extend(ids.iter().copied().filter(|i| world.controls(player, *i) && seen.insert(*i)));
+            found
+        };
         match command {
             Command::Ready => {}
             Command::Units { ids, duty, queued, front, formation } => {
@@ -583,7 +699,7 @@ impl World {
             }
             Command::Delete(ids) => {
                 for id in own(self, ids) {
-                    let object = self.object(id).unwrap();
+                    let Some(object) = self.object(id) else { continue };
                     let kind = &object.kind;
                     let lost = kind.capture.as_ref().is_some_and(|c| object.fight.points[player as usize] < c.points / 2);
                     let game = kind.supply.as_ref().is_some_and(|s| s.kill_first);
@@ -599,6 +715,9 @@ impl World {
                         continue;
                     }
                     let focus = &mut self.object_mut(id).unwrap().fight.volley.focus;
+                    if focus.len() >= MOST_QUEUED {
+                        continue;
+                    }
                     match (queued, front) {
                         (true, _) => focus.push(*target),
                         (_, true) => focus.insert(0, *target),
@@ -612,7 +731,7 @@ impl World {
                     if !queued {
                         rally.clear();
                     }
-                    rally.extend(points.iter().cloned());
+                    rally.extend(points.iter().take(MOST_QUEUED.saturating_sub(rally.len())).cloned());
                 }
             }
             Command::Unload { holder, ids } => {

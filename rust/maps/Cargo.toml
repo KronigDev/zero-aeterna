@@ -6,7 +6,7 @@ license.workspace = true
 description = "Creates the random maps and draws pictures of maps"
 
 [dependencies]
-data = { version = "1.0.0", path = "../data" }
+data = { version = "1.1.0", path = "../data" }
 libm = "0.2"
 png = "0.18"
 rayon = "1.12.0"
@@ -14,4 +14,4 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1.0.157"
 
 [dev-dependencies]
-sim = { version = "1.0.0", path = "../sim" }
+sim = { version = "1.1.0", path = "../sim" }

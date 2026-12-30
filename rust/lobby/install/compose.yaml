@@ -1,0 +1,21 @@
+# docker compose up -d --build
+# Settings and database are in the folder data next to this file. It has to belong to the user below:
+# mkdir -p data && sudo chown 1000:1000 data
+services:
+  lobby:
+    build: .
+    image: zero-aeterna-lobby
+    container_name: zero-aeterna-lobby
+    restart: unless-stopped
+    user: "1000:1000"
+    # The server has to see the real addresses of the players to connect them with each other.
+    network_mode: host
+    volumes:
+      - ./data:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    logging:
+      driver: json-file
+      options: { max-size: 10m, max-file: "3" }

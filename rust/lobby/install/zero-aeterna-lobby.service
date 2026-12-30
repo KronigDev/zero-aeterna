@@ -1,0 +1,43 @@
+[Unit]
+Description=Game lobby of Zero Aeterna
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/zero-aeterna-lobby --data /var/lib/zero-aeterna-lobby run
+User=zero-lobby
+Group=zero-lobby
+Restart=always
+RestartSec=3
+TimeoutStopSec=15
+LimitNOFILE=16384
+
+# The server needs nothing but its own folder and the network.
+UMask=0077
+ReadWritePaths=/var/lib/zero-aeterna-lobby
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectClock=true
+ProtectControlGroups=true
+ProtectHostname=true
+ProtectKernelLogs=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+ProtectProc=invisible
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+MemoryMax=1G
+
+[Install]
+WantedBy=multi-user.target

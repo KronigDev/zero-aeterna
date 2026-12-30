@@ -17,12 +17,15 @@ use sim::obstacles::Id;
 use sim::path;
 use sim::world::World;
 use std::collections::VecDeque;
+use std::hash::{DefaultHasher, Hasher};
 use std::path::Path;
 use std::sync::Arc;
 use std::sync::mpsc::TryRecvError;
 
 /// The next turn is calculated this long before it is needed, so that orders take effect as soon as possible.
 const LEAD_SECONDS: f64 = 0.045;
+/// More orders of one guest do not fit into a turn.
+const MOST_ORDERS: usize = 2000;
 
 fn place(v: Vector3) -> Vec2 {
     Vec2::new(fixed(v.x), fixed(-v.z))
@@ -231,6 +234,10 @@ impl Game {
     #[signal]
     fn checked(number: i64, checksum: i64);
 
+    /// Something went so wrong while calculating that the match cannot go on.
+    #[signal]
+    fn stopped();
+
     /// Take part in a network, as its host or as a guest. Before `start`.
     #[func]
     fn connect_as(&mut self, host: bool) {
@@ -253,8 +260,27 @@ impl Game {
     #[func]
     fn add_orders(&mut self, player: i64, orders: PackedByteArray) -> bool {
         let Ok(orders) = postcard::from_bytes::<Vec<Command>>(orders.as_slice()) else { return false };
-        self.orders.extend(orders.into_iter().map(|o| (player as u8, o)));
+        // Nobody gives that many orders in one turn, and all others would have to calculate them.
+        let room = MOST_ORDERS.saturating_sub(self.orders.iter().filter(|o| o.0 == player as u8).count());
+        self.orders.extend(orders.into_iter().take(room).map(|o| (player as u8, o)));
         true
+    }
+
+    /// A number for every single order, to recognise it again: for the own orders as `take_orders` gives them (`player` 0),
+    /// or for those that a turn of the host contains in the name of a player.
+    #[func]
+    fn marks_of(orders: PackedByteArray, player: i64) -> PackedInt64Array {
+        let mark = |order: &Command| {
+            let mut hasher = DefaultHasher::new();
+            hasher.write(&postcard::to_stdvec(order).unwrap_or_default());
+            hasher.finish() as i64
+        };
+        if player == 0 {
+            let orders = postcard::from_bytes::<Vec<Command>>(orders.as_slice()).unwrap_or_default();
+            return orders.iter().map(mark).collect();
+        }
+        let orders = postcard::from_bytes::<Orders>(orders.as_slice()).unwrap_or_default();
+        orders.iter().filter(|o| i64::from(o.0) == player).map(|o| mark(&o.1)).collect()
     }
 
     /// The orders of the next turn from the host. Returns false if they make no sense or are not those that were expected.
@@ -520,6 +546,7 @@ impl Game {
             Err(TryRecvError::Disconnected) => {
                 godot_error!("The simulation has stopped");
                 self.runner = None;
+                self.base_mut().emit_signal("stopped", &[]);
             }
         }
     }

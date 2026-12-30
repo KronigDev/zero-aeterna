@@ -1,0 +1,61 @@
+# Settings of the lobby server of Zero Aeterna.
+# Lines that begin with "#: " show the defaults. To change one, remove "#: " and write another value, then start the server again.
+
+# The name of the server, and whom people can turn to (shown in the terms and the privacy policy, for example an e-mail address).
+#: name = "Zero Aeterna"
+#: operator = ""
+
+# Where the server listens. The same number is used for TCP (chat, list of matches) and UDP (connections between players);
+# both have to be reachable from the internet. "[::]" means every address of this computer, IPv4 and IPv6.
+#: listen = "[::]:20597"
+
+# Only if the games have to use another address or port for UDP than for TCP, for example because TCP goes through a proxy.
+#: udp_host = ""
+#: udp_port = 0
+
+# The name or address of the own network in the internet, for example "home.example.org". Only needed if people play in the same house
+# where the server stands: the server sees them with an address that nobody outside can use, and tells the others this one instead.
+#: home_address = ""
+
+# Encryption:
+#   "own"    the server makes its own certificate
+#   "files"  the files below, for example from Let's Encrypt; they are read again when they change
+#   "off"    a proxy such as nginx, Caddy or Traefik encrypts. It has to pass on WebSocket connections and to set X-Forwarded-For.
+#            Its address or network has to stand in proxies, such as ["127.0.0.1", "172.16.0.0/12"].
+#: tls = "own"
+#: certificate = ""
+#: key = ""
+#: proxies = []
+
+# New accounts. 0 per hour means as many as somebody wants from one address.
+#: registration = true
+#: registrations_per_hour = 3
+#: logins_per_minute = 10
+
+# How many games may be connected, from one address and altogether.
+#: connections_per_address = 16
+#: connections = 2000
+
+# So many lines of the chat are kept for those who come later, and so many days the log of the moderators.
+#: history = 100
+#: keep_log_days = 90
+
+# If two computers cannot reach each other, their match goes through this server. The first limit is for each pair, the second one for
+# all together: it should be smaller than what the line of the server can upload (2500000 bytes are 20 Mbit).
+#: relay = true
+#: relay_bytes_per_second = 400000
+#: relay_bytes_per_second_for_all = 2500000
+
+# Rated matches: whoever stays away for so long has lost when the other one wins; matches that are over sooner than the shortest do
+# not count; and only so many of one day count for the same two players (0 means all). People in the same house, who share an
+# address, can collect points with two accounts of one person, so somebody who runs a large server may not want that to count.
+#: absent_minutes = 5
+#: shortest_rated_minutes = 3
+#: rated_matches_per_day = 5
+#: rate_same_house = true
+
+# Words that nobody may use in the chat, in names and in titles of matches. Who tries again and again is muted for a while.
+#: words = []
+
+# So many daily copies of the database are kept in the folder backups.
+#: backups = 7

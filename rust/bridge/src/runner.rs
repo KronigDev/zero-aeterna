@@ -288,6 +288,8 @@ impl Worker {
     fn step(&mut self, game: &mut Match, brain: &mut Brain, mut orders: Vec<(u8, Command)>) {
         let world = &mut game.world;
         world.events.clear();
+        let (players, side) = (world.players.len(), world.ground.side());
+        orders.retain_mut(|(player, order)| usize::from(*player) < players && order.tidy(side));
         if let Some(entry) = self.recording.as_ref().and_then(|r| r.entries.get(&self.number)) {
             if entry.checksum.is_some_and(|c| c != world.checksum()) {
                 eprintln!("the recording has left its way before turn {}", self.number);

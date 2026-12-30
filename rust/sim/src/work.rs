@@ -118,7 +118,7 @@ impl World {
             return;
         }
         let Some(object) = self.object(id) else { return };
-        if object.inside.is_some() {
+        if object.inside.is_some() || object.orders.list.len() >= crate::commands::MOST_QUEUED && (queued || front) {
             return;
         }
         let packing = matches!(object.orders.list.front().map(|o| &o.task), Some(Task::Pack | Task::Unpack)) && matches!(object.orders.stage, Stage::Waiting(_));
