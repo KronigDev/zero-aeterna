@@ -7,9 +7,13 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-30
+
+An online lobby like that of the original, and the server for it.
+
 ### Added
 
-- **Online lobby**: accounts without an e-mail address, chat with commands and private messages, a list of all matches with filters and details, buddies and people to ignore, invitations, profiles, a leaderboard, and ratings for matches of two. It stays within reach while a match is being set up or played, tells you about messages and buddies, and brings you back into a running match after a lost connection.
+- **Online lobby**: accounts without an e-mail address, chat with commands and private messages, a list of all matches with filters and details, buddies and people to ignore, invitations, profiles, a leaderboard, and ratings for matches of two. It stays within reach while a match is being set up or played, tells you about messages and buddies, and brings you back into a running match after a lost connection. The game comes without a server: enter the address of one under *Multiplayer* → *Lobby* → *Server*.
 - **Matches over the internet without opening a port**: the lobby connects the computers directly, and passes the match on if both routers forbid that, even in the middle of it when a connection breaks.
 - **Moderation**: mute, kick and ban with a time and a reason, remove lines and matches, reports from players, announcements, a subject for the lobby and a log.
 - **Server of the lobby** for everybody who wants to run one: a small program for Linux, ARM and Windows with everything in it. See [docs/lobby-server.md](docs/lobby-server.md).
@@ -56,5 +60,6 @@ First public release: a complete new game that plays like 0 A.D. Release 28.
 
 - Mistakes of the original that are not repeated here, such as bonuses of heroes that never worked and people who get stuck at each other. See [docs/original-fixes.md](docs/original-fixes.md).
 
-[Unreleased]: https://github.com/KronigDev/zero-aeterna/compare/v1.0.0...dev
+[Unreleased]: https://github.com/KronigDev/zero-aeterna/compare/v1.1.0...dev
+[1.1.0]: https://github.com/KronigDev/zero-aeterna/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/KronigDev/zero-aeterna/releases/tag/v1.0.0

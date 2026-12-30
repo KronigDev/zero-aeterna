@@ -79,7 +79,8 @@ schtasks /Run /TN "Zero Aeterna Lobby"
 
 ### The server of your own version of the game
 
-What the game connects to when nobody has changed the server stands in `game/net/lobby.json`:
+The published game knows no server; the players enter the address under *Multiplayer* → *Lobby* → *Server*. Whoever builds
+the game for their own group can write a server into `game/net/lobby.json`, and nobody has to enter anything:
 
 ```json
 { "server": "lobby.example.org", "certificate": "-----BEGIN CERTIFICATE-----\n…\n-----END CERTIFICATE-----\n" }

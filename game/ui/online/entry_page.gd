@@ -108,7 +108,7 @@ func _use(way: String) -> void:
 	_papers.visible = way == "register"
 	_go.text = Texts.of("lobby.go." + way)
 	_waits = false
-	_say("")
+	_say(_no_server())
 	if way == "register" and is_inside_tree() and _online.terms.is_empty() and Online.chosen_server() != "":
 		_online.ask_terms()
 	_check()
@@ -125,6 +125,11 @@ func _ask_server() -> void:
 		_check()
 		if _way == "register" and text != "":
 			_online.ask_terms(), Callable(), Describe.faint(Texts.of("lobby.server.about")), false, 200)
+
+
+## Nothing works without a server, and the game brings none.
+func _no_server() -> String:
+	return Texts.of("lobby.no_server") if Online.chosen_server() == "" else ""
 
 
 func _show_server() -> void:
@@ -154,8 +159,8 @@ func _check() -> void:
 	_go.disabled = problem != "" or _waits or Online.chosen_server() == ""
 	if not _waits and problem not in ["", "-"]:
 		_say(Describe.bad(Texts.of(problem)))
-	elif not _waits and is_inside_tree() and Online.chosen_server() != "":
-		_say("")
+	elif not _waits and is_inside_tree():
+		_say(_no_server())
 
 
 func _press() -> void:

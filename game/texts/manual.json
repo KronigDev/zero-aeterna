@@ -64,7 +64,7 @@
 				},
 				{
 					"type": "text",
-					"text": "Playing over the internet is easiest in the lobby: choose “Multiplayer”, then “Lobby”, and make an account. There you find people to play with, open matches and a chat. Nobody has to change anything in a router. Matches of two people can be rated."
+					"text": "Playing over the internet is easiest in the lobby: choose “Multiplayer”, then “Lobby”, enter the address of a lobby server under “Server”, and make an account. The game has no server of its own; everybody can run one. There you find people to play with, open matches and a chat. Nobody has to change anything in a router. Matches of two people can be rated."
 				},
 				{
 					"type": "text",
@@ -652,7 +652,7 @@
 				},
 				{
 					"type": "text",
-					"text": "Über das Internet spielst du am einfachsten in der Lobby: Wähle „Mehrspieler“, dann „Lobby“, und leg dir ein Konto an. Dort findest du Mitspieler, offene Partien und einen Chat. Niemand muss etwas am Router einstellen. Partien zu zweit können für die Wertung zählen."
+					"text": "Über das Internet spielst du am einfachsten in der Lobby: Wähle „Mehrspieler“, dann „Lobby“, trag unter „Server“ die Adresse eines Lobby-Servers ein und leg dir ein Konto an. Das Spiel bringt keinen eigenen Server mit; jeder kann einen betreiben. Dort findest du Mitspieler, offene Partien und einen Chat. Niemand muss etwas am Router einstellen. Partien zu zweit können für die Wertung zählen."
 				},
 				{
 					"type": "text",

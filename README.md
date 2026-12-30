@@ -23,7 +23,8 @@ know it from 0 A.D. The rules, values, maps and technologies are the same. Every
 - **84 random maps** and all skirmishes, scenarios, tutorials and the campaign of the original, plus two new random maps
 - **Computer opponents** with all levels and behaviours of the original
 - **Multiplayer** for up to eight people and watchers, with coming back after a lost connection
-- **Online lobby** with accounts, chat, buddies, a list of matches, ratings and moderation. Nobody has to change anything in a router
+- **Online lobby** with accounts, chat, buddies, a list of matches, ratings and moderation, on a server that you or a friend
+  runs. Players do not have to change anything in their routers
 - **Map editor**, replays, saved matches, a summary with curves, a structure tree and an encyclopaedia
 - **The original soundtrack**, new sounds, and spoken answers in eleven languages
 - **English and German**
@@ -40,20 +41,22 @@ What works differently on purpose, because it is more comfortable, stands in
 
 ## Play
 
-1. Download `Zero.Aeterna.1.1.0.Setup.exe` from the [latest release](https://github.com/KronigDev/zero-aeterna/releases/latest).
+1. Download the installer, `Zero.Aeterna.….Setup.exe`, from the [latest release](https://github.com/KronigDev/zero-aeterna/releases/latest).
 2. Start it. Windows warns about unknown programs, because the installer is not signed: *More info* → *Run anyway*.
 3. Choose *Learn to play* → *Tutorial* in the menu, or start a match right away.
 
 You need Windows 10 or 11 (64 bit) and a graphics card with Vulkan 1.2. A GeForce GTX 1050 with 2 GB is enough for
 60 pictures per second at 1920 × 1200. Matches, replays and settings are kept in `%APPDATA%\Zero Aeterna`.
 
-For a match over the internet choose *Multiplayer* → *Lobby*. The players find each other there, and the lobby connects them.
-Without it the host has to open UDP port 20595 in the router and tell the others the address.
+For a match over the internet choose *Multiplayer* → *Lobby* and enter the address of a lobby server under *Server*. The
+players find each other there, and the lobby connects them. The game comes without a server of its own, so somebody among you
+has to [run one](#run-a-lobby-of-your-own). Without a lobby the host has to open UDP port
+20595 in the router and tell the others the address.
 
 ## Run a lobby of your own
 
 The server of the lobby is a small program for Linux, Docker or Windows that needs nothing else, and any computer that is
-always on will do. How to set it up: [docs/lobby-server.md](docs/lobby-server.md). Every player can choose the server in the
+always on will do. How to set it up: [docs/lobby-server.md](docs/lobby-server.md). The players enter its address in the
 game.
 
 ## Build it yourself

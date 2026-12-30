@@ -299,7 +299,7 @@ func _on_closed() -> void:
 		_fail("nobody")
 	else:
 		_seen_certificate = found
-		if Main.app.testing():
+		if Main.app.testing() and not Main.app.options.has("doubt"):
 			trust()
 		else:
 			doubted.emit(fingerprint(found), known != "" or Settings.table("lobby_certificates").has(server))

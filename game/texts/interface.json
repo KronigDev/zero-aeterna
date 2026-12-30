@@ -6696,20 +6696,20 @@
 		"Server"
 	],
 	"lobby.server.tip": [
-		"Use the lobby of another server.",
-		"Die Lobby eines anderen Servers benutzen."
+		"Choose the server whose lobby you want to use.",
+		"Den Server wählen, dessen Lobby du benutzen willst."
 	],
 	"lobby.server.now": [
 		"Server: %s",
 		"Server: %s"
 	],
 	"lobby.server.about": [
-		"Name or address, with the port behind a colon if it is not the usual one. Empty for the server of this version.",
-		"Name oder Adresse, dahinter mit Doppelpunkt der Port, falls es nicht der übliche ist. Leer für den Server dieser Version."
+		"Name or address, with the port behind a colon if it is not the usual one. You get it from whoever runs the server.",
+		"Name oder Adresse, dahinter mit Doppelpunkt der Port, falls es nicht der übliche ist. Du bekommst sie von dem, der den Server betreibt."
 	],
 	"lobby.no_server": [
-		"No server is chosen yet. Enter the address of one.",
-		"Es ist noch kein Server eingestellt. Gib die Adresse eines Servers ein."
+		"No server is chosen yet. Click “Server” below and enter the address of one.",
+		"Es ist noch kein Server eingestellt. Klick unten auf „Server“ und gib die Adresse ein."
 	],
 	"lobby.logging_in": [
 		"Connecting …",
@@ -6852,8 +6852,8 @@
 		"Die Verbindung war zu früh weg."
 	],
 	"lobby.out.no_server": [
-		"No server is chosen yet. Enter the address of one.",
-		"Es ist noch kein Server eingestellt. Gib die Adresse eines Servers ein."
+		"No server is chosen yet. Click “Server” below and enter the address of one.",
+		"Es ist noch kein Server eingestellt. Klick unten auf „Server“ und gib die Adresse ein."
 	],
 	"lobby.out.nobody": [
 		"The server cannot be reached.",
